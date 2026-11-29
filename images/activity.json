@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T12:16:20.889Z",
-  "since": "2026-11-15T12:16:20.889Z",
+  "fetchedAt": "2026-11-29T18:13:55.434Z",
+  "since": "2026-11-15T18:13:55.434Z",
   "partial": false,
   "events": [
     {
@@ -6325,180 +6325,12 @@
       "url": "https://github.com/sema-lisp/pkg/pull/9"
     },
     {
-      "id": "commit:sema-lisp/pkg:5f094d99865c48500dbe167f3f67fb2b67fee0fc",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:08:49.000+01:00",
-      "title": "deps: update rustls 0.23.36 -> 0.23.46",
-      "url": "https://github.com/sema-lisp/pkg/commit/5f094d99865c48500dbe167f3f67fb2b67fee0fc"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:c656a482d5f8362331015a72c6f02d093713067a",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:03:43.000+01:00",
-      "title": "deps: fix open Dependabot alerts (vite, postcss, source-map-js)",
-      "url": "https://github.com/sema-lisp/pkg/commit/c656a482d5f8362331015a72c6f02d093713067a"
-    },
-    {
-      "id": "commit:sema-lisp/workspace:0ba80a491d5a015caf3f04ea3ea1bebbe2ae6467",
-      "kind": "commit",
-      "repo": "sema-lisp/workspace",
-      "at": "2026-11-15T19:03:22.000+01:00",
-      "title": "chore(env): document embedding keys and run-from-root in .env.example",
-      "url": "https://github.com/sema-lisp/workspace/commit/0ba80a491d5a015caf3f04ea3ea1bebbe2ae6467"
-    },
-    {
-      "id": "commit:sema-lisp/sema:840193f454ff853764465a810142f2d2093f38c5",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-15T19:03:17.000+01:00",
-      "title": "chore(env): add .env.example for the live LLM and embedding recipes",
-      "url": "https://github.com/sema-lisp/sema/commit/840193f454ff853764465a810142f2d2093f38c5"
-    },
-    {
-      "id": "commit:sema-lisp/sema:82a07044ed3c332f0f0e1d890db8e0e197c69e00",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-15T19:01:10.000+01:00",
-      "title": "deps: fix open Dependabot alerts",
-      "url": "https://github.com/sema-lisp/sema/commit/82a07044ed3c332f0f0e1d890db8e0e197c69e00"
-    },
-    {
-      "id": "commit:sema-lisp/sema:fbe00aa7b103bf9ce7103b6ea18fa974d630e756",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-15T19:01:10.000+01:00",
-      "title": "refactor: rename atomic fetch_update calls to try_update",
-      "url": "https://github.com/sema-lisp/sema/commit/fbe00aa7b103bf9ce7103b6ea18fa974d630e756"
-    },
-    {
       "id": "pr:sema-lisp/pkg:6",
       "kind": "merge",
       "repo": "sema-lisp/pkg",
       "at": "2026-11-15T18:32:45Z",
       "title": "fix(admin): hide empty sidebar count badges",
       "url": "https://github.com/sema-lisp/pkg/pull/6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:e2b28ef1f6d1d7f03e489d51f6023495befdf5f5",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T16:59:59.000+01:00",
-      "title": "Ignore build output anywhere in the tree",
-      "url": "https://github.com/HelgeSverre/terminal/commit/e2b28ef1f6d1d7f03e489d51f6023495befdf5f5"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a5026ae73ec46ed16680be944e935bef6f4a0687",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T16:31:43.000+01:00",
-      "title": "Keep feeding esctest's output after a repeat finishes",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a5026ae73ec46ed16680be944e935bef6f4a0687"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1fcc8c112f11c0f655f27d0343668b7cb01ebd4d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T16:09:47.000+01:00",
-      "title": "Ignore the iOS build directories",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1fcc8c112f11c0f655f27d0343668b7cb01ebd4d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:8c37d0a539bd08abce119141964c59c7663b299d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T16:08:58.000+01:00",
-      "title": "Show terminals on iOS and in SwiftUI",
-      "url": "https://github.com/HelgeSverre/terminal/commit/8c37d0a539bd08abce119141964c59c7663b299d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a4096ba50a90f91dc98baa4d64daeaeed46587b4",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T15:33:48.000+01:00",
-      "title": "Run esctest against the emulator and fuzz it in CI",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a4096ba50a90f91dc98baa4d64daeaeed46587b4"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1d412eb00bd3e234de4a44fb33c6edb19aa94788",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T15:33:48.000+01:00",
-      "title": "Fuzz the emulator",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1d412eb00bd3e234de4a44fb33c6edb19aa94788"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1255bc9672343eae17a85aa72ee2af03e4b838b2",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T15:22:43.000+01:00",
-      "title": "Add a Sparkle preview using the production app bundle and feed",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1255bc9672343eae17a85aa72ee2af03e4b838b2"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:2dd106c013a92660957f040c7c36ee089026aafe",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T14:33:33.000+01:00",
-      "title": "Play Kitty graphics animations",
-      "url": "https://github.com/HelgeSverre/terminal/commit/2dd106c013a92660957f040c7c36ee089026aafe"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:45c289dbc0574a7ce71854bfe37220bc335070c6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T14:29:59.000+01:00",
-      "title": "Embed versioned release notes in Sparkle updates",
-      "url": "https://github.com/HelgeSverre/terminal/commit/45c289dbc0574a7ce71854bfe37220bc335070c6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:4be9a659731ddd1cdf428127200e74d2ec4f825c",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T14:18:01.000+01:00",
-      "title": "Place Kitty images relative to another placement",
-      "url": "https://github.com/HelgeSverre/terminal/commit/4be9a659731ddd1cdf428127200e74d2ec4f825c"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:c85b7d3c8f155524cfedbbf21b00a012cbe3ade0",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T14:12:12.000+01:00",
-      "title": "Document the three image protocols",
-      "url": "https://github.com/HelgeSverre/terminal/commit/c85b7d3c8f155524cfedbbf21b00a012cbe3ade0"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5529acd6994dbc6e14b13740272b4d7463f36539",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T14:08:01.000+01:00",
-      "title": "Support the rest of Kitty graphics: numbers, files, every delete and Unicode placeholders",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5529acd6994dbc6e14b13740272b4d7463f36539"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:9b2d8c205ce5a5fb334547dd3f2b93e1cd59fc64",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-15T13:51:11.000+01:00",
-      "title": "Install Helge Terminal on Intel Macs and macOS 14",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/9b2d8c205ce5a5fb334547dd3f2b93e1cd59fc64"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a5bb99b2a04c2dbc3cd235053030c4e8fbb5c8e9",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T13:36:17.000+01:00",
-      "title": "Show Sixel pictures and iTerm2 inline images",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a5bb99b2a04c2dbc3cd235053030c4e8fbb5c8e9"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:8ceb5703dd249e10fb5dd23ad64b50e6e8ae18b5",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-15T12:50:26.000Z",
-      "title": "Update Helge Terminal to v0.6.0",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/8ceb5703dd249e10fb5dd23ad64b50e6e8ae18b5"
     },
     {
       "id": "release:HelgeSverre/fsdb:449236333",
@@ -6595,14 +6427,6 @@
       "at": "2026-11-16T10:48:09Z",
       "title": "v0.6.1",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.1"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:446057888",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T12:50:25Z",
-      "title": "v0.6.0",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.0"
     },
     {
       "id": "release:HelgeSverre/helge-launcher:457172402",
