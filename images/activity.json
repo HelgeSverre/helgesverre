@@ -1,9 +1,217 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-28T18:13:40.127Z",
-  "since": "2026-11-14T18:13:40.127Z",
+  "fetchedAt": "2026-11-29T00:35:33.306Z",
+  "since": "2026-11-15T00:35:33.306Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:getcarrier/carrier:68f866879b93d83d0f7b27db113569741ed846c1",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T23:01:10.000+01:00",
+      "title": "Alias the framework's main branch as 0.3.x-dev so the skeleton test uses the checkout",
+      "url": "https://github.com/getcarrier/carrier/commit/68f866879b93d83d0f7b27db113569741ed846c1"
+    },
+    {
+      "id": "commit:getcarrier/carrier:9aae3579f9a7bc83815b70cea282fe3c856265ae",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T22:21:08.000+01:00",
+      "title": "Carrier 0.3.1: the starter project requires framework ^0.3",
+      "url": "https://github.com/getcarrier/carrier/commit/9aae3579f9a7bc83815b70cea282fe3c856265ae"
+    },
+    {
+      "id": "commit:getcarrier/website:5b006540245bdf6be4fd97dd833e2b8c3d8921ff",
+      "kind": "commit",
+      "repo": "getcarrier/website",
+      "at": "2026-11-28T22:15:02.000+01:00",
+      "title": "Demo terminal: download and upload panels for the board's file areas [skip ci]",
+      "url": "https://github.com/getcarrier/website/commit/5b006540245bdf6be4fd97dd833e2b8c3d8921ff"
+    },
+    {
+      "id": "commit:getcarrier/infra:200203b014d691d0f774f15b65a7d4ba6e8d36e7",
+      "kind": "commit",
+      "repo": "getcarrier/infra",
+      "at": "2026-11-28T22:14:59.000+01:00",
+      "title": "Serve file area links: /files/ to the board, demo upload limits, Carrier ^0.3 [skip ci]",
+      "url": "https://github.com/getcarrier/infra/commit/200203b014d691d0f774f15b65a7d4ba6e8d36e7"
+    },
+    {
+      "id": "commit:getcarrier/carrier:8e8b14e66a58db69260894d8d5e5a70ad78e7dab",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T22:14:38.000+01:00",
+      "title": "Carrier 0.3.0",
+      "url": "https://github.com/getcarrier/carrier/commit/8e8b14e66a58db69260894d8d5e5a70ad78e7dab"
+    },
+    {
+      "id": "commit:getcarrier/carrier:944dd55db61e7144c3137bbf20e6706ed95045c0",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T22:14:38.000+01:00",
+      "title": "File areas: browse, download and upload files from local folders or S3",
+      "url": "https://github.com/getcarrier/carrier/commit/944dd55db61e7144c3137bbf20e6706ed95045c0"
+    },
+    {
+      "id": "commit:getcarrier/infra:89d5206e7563fc2e584014140bc4db288e536dc1",
+      "kind": "commit",
+      "repo": "getcarrier/infra",
+      "at": "2026-11-28T21:20:19.000+01:00",
+      "title": "Document which repositories dispatch a deploy, and DEPLOY_TOKEN [skip ci]",
+      "url": "https://github.com/getcarrier/infra/commit/89d5206e7563fc2e584014140bc4db288e536dc1"
+    },
+    {
+      "id": "commit:getcarrier/editor:939071b2a4997d7686f49250122f0820c0468229",
+      "kind": "commit",
+      "repo": "getcarrier/editor",
+      "at": "2026-11-28T21:20:17.000+01:00",
+      "title": "Ask getcarrier/infra to deploy after every push to main [skip ci]",
+      "url": "https://github.com/getcarrier/editor/commit/939071b2a4997d7686f49250122f0820c0468229"
+    },
+    {
+      "id": "commit:getcarrier/website:c48e0bcd1df2bc393ee739052fe4276daf181caf",
+      "kind": "commit",
+      "repo": "getcarrier/website",
+      "at": "2026-11-28T21:20:14.000+01:00",
+      "title": "Ask getcarrier/infra to deploy after every push to main",
+      "url": "https://github.com/getcarrier/website/commit/c48e0bcd1df2bc393ee739052fe4276daf181caf"
+    },
+    {
+      "id": "commit:getcarrier/carrier:70a7c2a997584a7f568f7124c7b7a2cfdb3f5e2c",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T21:20:11.000+01:00",
+      "title": "Ask getcarrier/infra to deploy after a release or a docs change",
+      "url": "https://github.com/getcarrier/carrier/commit/70a7c2a997584a7f568f7124c7b7a2cfdb3f5e2c"
+    },
+    {
+      "id": "commit:getcarrier/carrier:acea9f907e65b538bb647724deaf7ba9fdaa8b4d",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T21:20:11.000+01:00",
+      "title": "Add CHANGELOG.md, backfilled to 0.2.0, and SECURITY.md",
+      "url": "https://github.com/getcarrier/carrier/commit/acea9f907e65b538bb647724deaf7ba9fdaa8b4d"
+    },
+    {
+      "id": "commit:getcarrier/carrier:10d50c9d6e93c4ea8b22da5d1fb3402745093e46",
+      "kind": "commit",
+      "repo": "getcarrier/carrier",
+      "at": "2026-11-28T21:20:11.000+01:00",
+      "title": "Turn listeners off with off, no, false or 0; document what each transport protects",
+      "url": "https://github.com/getcarrier/carrier/commit/10d50c9d6e93c4ea8b22da5d1fb3402745093e46"
+    },
+    {
+      "id": "commit:getcarrier/.github:bcea84a38e09a66a6e7415541e85dd3a2c32e353",
+      "kind": "commit",
+      "repo": "getcarrier/.github",
+      "at": "2026-11-28T21:19:55.000+01:00",
+      "title": "Add an organization-wide security policy",
+      "url": "https://github.com/getcarrier/.github/commit/bcea84a38e09a66a6e7415541e85dd3a2c32e353"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:1387709dd24bbb3c86bc5dbf4154c3343f3bcfc7",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T21:01:47.000+01:00",
+      "title": "Record geographic touch traversal and validity differences",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/1387709dd24bbb3c86bc5dbf4154c3343f3bcfc7"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:135ee6b5c0351a22534c0d46110df2e8c8d340b2",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T20:54:12.000+01:00",
+      "title": "Record whole-block Extension J Unicode 4.0 trigram parity",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/135ee6b5c0351a22534c0d46110df2e8c8d340b2"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:d5569d2279f40f702c0ad051a5ae8373fb5a112d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T20:45:44.000+01:00",
+      "title": "Trace rounded turns in geographic polygon unions",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/d5569d2279f40f702c0ad051a5ae8373fb5a112d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:179907ed0de6b75b684db72ed21a6bbce8e3eefa",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T20:33:03.000+01:00",
+      "title": "Lock mixed-collation drivers before probing their stored keys",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/179907ed0de6b75b684db72ed21a6bbce8e3eefa"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:53c8ce45cb328871e58504ef1dc334261cc467a3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T20:28:03.000+01:00",
+      "title": "Repair full-text commit tracing in the torture harness",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/53c8ce45cb328871e58504ef1dc334261cc467a3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:6e9fe51ea4e6d3e68595216ed49be2831d160f7c",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T20:12:19.000+01:00",
+      "title": "Lock explicit outer keys across mixed collations",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/6e9fe51ea4e6d3e68595216ed49be2831d160f7c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:363cf821f6b9e0bdb5a94457716e64768ecf2426",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T20:00:44.000+01:00",
+      "title": "Lock exact binary, text, and date keys in joined views",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/363cf821f6b9e0bdb5a94457716e64768ecf2426"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:60afeb3b7191f723705830ae06ca500116010f47",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T19:52:58.000+01:00",
+      "title": "Record Extension J general-ci bigram parity",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/60afeb3b7191f723705830ae06ca500116010f47"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:836cb8fd6f97467c8f7301798c9a61437fefaa7f",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T19:49:50.000+01:00",
+      "title": "Lock exact decimal partner keys in joined-view updates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/836cb8fd6f97467c8f7301798c9a61437fefaa7f"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:f740741bdde814cfe1a349903dfd56d369b4026c",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T19:38:19.000+01:00",
+      "title": "Match Linux crossing rounding in geographic polygon differences",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/f740741bdde814cfe1a349903dfd56d369b4026c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:4a001443cac7fc5addae6196f589d9ab6c97f19b",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T19:25:09.000+01:00",
+      "title": "Reproduce blocked rings in geographic symmetric difference",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/4a001443cac7fc5addae6196f589d9ab6c97f19b"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:62ce0738e42bdfcdc78a4fda3b4229effea46e9c",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T19:18:02.000+01:00",
+      "title": "Record Extension J Unicode 4.0 bigram parity",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/62ce0738e42bdfcdc78a4fda3b4229effea46e9c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:79a6e3d80980f191414ef8d2d5ea616ac214bda7",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-11-28T19:18:01.000+01:00",
+      "title": "Preserve index order in correlated top-N equality filters",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/79a6e3d80980f191414ef8d2d5ea616ac214bda7"
+    },
     {
       "id": "commit:HelgeSverre/fsdb:98edb572ebb9ad61e9e633bb3782836f16e32785",
       "kind": "commit",
@@ -6109,150 +6317,6 @@
       "url": "https://github.com/HelgeSverre/homebrew-tap/commit/f82269fa8f5107a4cca807678df7aae26af86b6e"
     },
     {
-      "id": "commit:HelgeSverre/terminal:d83b7af197cdf3b073d66026141705f7eda73acb",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T01:27:51.000+01:00",
-      "title": "Run on Intel Macs and macOS 14",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d83b7af197cdf3b073d66026141705f7eda73acb"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:4a9d76810d3145312af0c70f8e3959bc43bbe8d2",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T23:25:52.000+01:00",
-      "title": "Declare the weak reference in the session test as a variable",
-      "url": "https://github.com/HelgeSverre/terminal/commit/4a9d76810d3145312af0c70f8e3959bc43bbe8d2"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:37dc3e2211c06c635f35d7862a0a480364ffc8fc",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T23:16:18.000+01:00",
-      "title": "Add the release notes for 0.5.0",
-      "url": "https://github.com/HelgeSverre/terminal/commit/37dc3e2211c06c635f35d7862a0a480364ffc8fc"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:9def1991557a0cf7b871a5ac21bc15fa56d8a947",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T23:15:35.000+01:00",
-      "title": "Prepare release 0.5.0",
-      "url": "https://github.com/HelgeSverre/terminal/commit/9def1991557a0cf7b871a5ac21bc15fa56d8a947"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:4b6c5186c66234a4f115a38cc052b7a83bc2a36e",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-14T22:57:16.000Z",
-      "title": "Update Helge Terminal to v0.5.0",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/4b6c5186c66234a4f115a38cc052b7a83bc2a36e"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:198c23257599b18f87a8d4f4f2e8a810bfbf552e",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T22:55:26.000+01:00",
-      "title": "Put the emoji layout in Settings",
-      "url": "https://github.com/HelgeSverre/terminal/commit/198c23257599b18f87a8d4f4f2e8a810bfbf552e"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fc4ec377faa95ba0fbc0919aee961b9d12f62646",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T22:41:41.000+01:00",
-      "title": "Add a font menu with four bundled families and a ligatures setting",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fc4ec377faa95ba0fbc0919aee961b9d12f62646"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:861f47f45f393b1e1606446a20b770d76d1510d5",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T21:49:50.000+01:00",
-      "title": "Draw ligatures when a host asks for them",
-      "url": "https://github.com/HelgeSverre/terminal/commit/861f47f45f393b1e1606446a20b770d76d1510d5"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:bd3535294fbda92cb3e8c5ef8269c5b746977d4a",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T21:46:11.000+01:00",
-      "title": "Add a replay example with a custom transport; build both examples in Swift 6 mode",
-      "url": "https://github.com/HelgeSverre/terminal/commit/bd3535294fbda92cb3e8c5ef8269c5b746977d4a"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:3f14f08d81a8844b1170c2ca96477b90fa40e9af",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T21:39:47.000+01:00",
-      "title": "Let a host send keys without an AppKit event",
-      "url": "https://github.com/HelgeSverre/terminal/commit/3f14f08d81a8844b1170c2ca96477b90fa40e9af"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1f83500cce7e00781b6712f02b4d342bf3b7db66",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T20:42:19.000+01:00",
-      "title": "Make mode 2027 choose between grapheme clusters and code point widths",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1f83500cce7e00781b6712f02b4d342bf3b7db66"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5f40abbbe8ded481307d50d276a400cd82c42323",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T20:25:42.000+01:00",
-      "title": "Let a host decide clipboard writes, paste, set the inset and recolor the chrome",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5f40abbbe8ded481307d50d276a400cd82c42323"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:b33aa1ec1b26dbe9047145909b61e0f05693dfac",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T19:53:02.000+01:00",
-      "title": "Give the headless emulator cells, styles and history",
-      "url": "https://github.com/HelgeSverre/terminal/commit/b33aa1ec1b26dbe9047145909b61e0f05693dfac"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:32b3638cffdf0dd8c58cb20fd586774df152a1d0",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T19:49:10.000+01:00",
-      "title": "Document shell integration and the accessibility identifiers for embedding apps",
-      "url": "https://github.com/HelgeSverre/terminal/commit/32b3638cffdf0dd8c58cb20fd586774df152a1d0"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:d81c94ee2cdf929309cce2676045cd8fd2189a7d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T19:48:39.000+01:00",
-      "title": "Name fonts a Mac has in the font family examples",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d81c94ee2cdf929309cce2676045cd8fd2189a7d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:277c123f8bca6a8ebd98f8b7015cd0440d623077",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T19:44:11.000+01:00",
-      "title": "Let a host choose a view's font family",
-      "url": "https://github.com/HelgeSverre/terminal/commit/277c123f8bca6a8ebd98f8b7015cd0440d623077"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:0f63cd8b4762c43f415f2fa88c032016be6030a6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T19:39:10.000+01:00",
-      "title": "Open search, selection, the find bar, colors and view hooks to embedding apps",
-      "url": "https://github.com/HelgeSverre/terminal/commit/0f63cd8b4762c43f415f2fa88c032016be6030a6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:68df4c5135ca1414b55ca3d53e8c9afc09554ab9",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T19:17:05.000+01:00",
-      "title": "Run a session over a host's transport",
-      "url": "https://github.com/HelgeSverre/terminal/commit/68df4c5135ca1414b55ca3d53e8c9afc09554ab9"
-    },
-    {
       "id": "release:HelgeSverre/fsdb:449236333",
       "kind": "release",
       "repo": "HelgeSverre/fsdb",
@@ -6365,14 +6429,6 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.5.1"
     },
     {
-      "id": "release:HelgeSverre/terminal:445652206",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-14T22:57:14Z",
-      "title": "v0.5.0",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.5.0"
-    },
-    {
       "id": "release:HelgeSverre/helge-launcher:457172402",
       "kind": "release",
       "repo": "HelgeSverre/helge-launcher",
@@ -6395,14 +6451,6 @@
       "at": "2026-11-18T19:02:40Z",
       "title": "v0.1.0",
       "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.1.0"
-    },
-    {
-      "id": "release:HelgeSverre/splash:445501031",
-      "kind": "release",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-11-14T18:25:51Z",
-      "title": "v0.2.4",
-      "url": "https://github.com/HelgeSverre/splash/releases/tag/v0.2.4"
     },
     {
       "id": "release:HelgeSverre/ollama-gui:455256782",
