@@ -1,9 +1,137 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T06:20:08.396Z",
-  "since": "2026-11-15T06:20:08.396Z",
+  "fetchedAt": "2026-11-29T12:16:20.889Z",
+  "since": "2026-11-15T12:16:20.889Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/glue:3241a6b6f2d4cd75f0e8fbb5bd6d30ab84cf40b7",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T12:59:59.000+01:00",
+      "title": "docs(arch): record the live-suite verification results",
+      "url": "https://github.com/HelgeSverre/glue/commit/3241a6b6f2d4cd75f0e8fbb5bd6d30ab84cf40b7"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:6361cc96572b0b63a438a7f98938174b702820b0",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T12:59:40.000+01:00",
+      "title": "test(e2e): search a path that still exists in the grep e2e case",
+      "url": "https://github.com/HelgeSverre/glue/commit/6361cc96572b0b63a438a7f98938174b702820b0"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:d901fe57c210c15d3fc2a7f533ad21cec87ed1a6",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T12:52:32.000+01:00",
+      "title": "docs(plans): mark the harness-layers data model as superseded",
+      "url": "https://github.com/HelgeSverre/glue/commit/d901fe57c210c15d3fc2a7f533ad21cec87ed1a6"
+    },
+    {
+      "id": "pr:HelgeSverre/glue:62",
+      "kind": "merge",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T12:12:59Z",
+      "title": "Architecture governance: one implementation per concept, entropy ratcheted",
+      "url": "https://github.com/HelgeSverre/glue/pull/62"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:e5eee4895c20ade30e3e0b42e2e79c5ef7b86768",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:31:07.000+01:00",
+      "title": "docs(arch): close the task pool",
+      "url": "https://github.com/HelgeSverre/glue/commit/e5eee4895c20ade30e3e0b42e2e79c5ef7b86768"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:0efa21919b2cb58be4f74b23ffbf62cc76782222",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:28:18.000+01:00",
+      "title": "docs: fix stale symbol references after the refactors",
+      "url": "https://github.com/HelgeSverre/glue/commit/0efa21919b2cb58be4f74b23ffbf62cc76782222"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:7b231a1738eacb2ee0c4eb11703ef8d97a17d5e5",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:24:41.000+01:00",
+      "title": "refactor(app): tool-call UI state becomes a registry; close the task pool",
+      "url": "https://github.com/HelgeSverre/glue/commit/7b231a1738eacb2ee0c4eb11703ef8d97a17d5e5"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:7f28dbcfaeb8ea4265c79ee8d88a4b9260e4865b",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:20:56.000+01:00",
+      "title": "refactor(core): name the silent-catch policy as bestEffort",
+      "url": "https://github.com/HelgeSverre/glue/commit/7f28dbcfaeb8ea4265c79ee8d88a4b9260e4865b"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:cf319bc9673bc561fa06698c2f460fcb8cbce9c6",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:20:52.000+01:00",
+      "title": "refactor(slash): resolve /runtime through the adapters, not beside them",
+      "url": "https://github.com/HelgeSverre/glue/commit/cf319bc9673bc561fa06698c2f460fcb8cbce9c6"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:9db380400d51b898abb5c5da4e4ab718fb2ed9e3",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:16:05.000+01:00",
+      "title": "refactor(cli): named exit codes and one --json envelope",
+      "url": "https://github.com/HelgeSverre/glue/commit/9db380400d51b898abb5c5da4e4ab718fb2ed9e3"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:9c1ea67975ff1f9496b7cf31f6adf1665e33de7a",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:16:01.000+01:00",
+      "title": "refactor(llm): one tool-schema encoder set",
+      "url": "https://github.com/HelgeSverre/glue/commit/9c1ea67975ff1f9496b7cf31f6adf1665e33de7a"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:7c928889933dd14b1819944752450b977d2f0652",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T05:15:44.000+01:00",
+      "title": "refactor(observability): one JSONL writer and one JSONL reader",
+      "url": "https://github.com/HelgeSverre/glue/commit/7c928889933dd14b1819944752450b977d2f0652"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:4f01daf0bda4b43d45ec3807a9a1faf394ba348c",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T04:51:07.000+01:00",
+      "title": "docs(arch): final state summary through round 18",
+      "url": "https://github.com/HelgeSverre/glue/commit/4f01daf0bda4b43d45ec3807a9a1faf394ba348c"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:5d5e3daf9cd32b59aaaf8429f805d8cc67db2b7a",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T04:48:06.000+01:00",
+      "title": "refactor(app): ApprovalState owns the approval mode",
+      "url": "https://github.com/HelgeSverre/glue/commit/5d5e3daf9cd32b59aaaf8429f805d8cc67db2b7a"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:265ce9a8dafd2fa7303e04dc889b64d480f25287",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T04:42:12.000+01:00",
+      "title": "refactor(ui): one rectangular-frame renderer",
+      "url": "https://github.com/HelgeSverre/glue/commit/265ce9a8dafd2fa7303e04dc889b64d480f25287"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:a974415dfd4a0d0181dcdd6bb9c939aebc5e17d1",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-29T04:41:55.000+01:00",
+      "title": "ci: pin Dart to 3.14.1 and format with it",
+      "url": "https://github.com/HelgeSverre/glue/commit/a974415dfd4a0d0181dcdd6bb9c939aebc5e17d1"
+    },
     {
       "id": "commit:getcarrier/carrier:68f866879b93d83d0f7b27db113569741ed846c1",
       "kind": "commit",
@@ -533,6 +661,22 @@
       "url": "https://github.com/getcarrier/website/commit/0b35455a0c3145f296f7a718a4c2840230f593f0"
     },
     {
+      "id": "commit:HelgeSverre/glue:c0553fb3068fdefe6e612f07bc4e1a07556efef4",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T12:56:40.000+01:00",
+      "title": "docs(arch): refresh the state summary through round 15",
+      "url": "https://github.com/HelgeSverre/glue/commit/c0553fb3068fdefe6e612f07bc4e1a07556efef4"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:f1fdd6fab9a5b2bcfd6358d7d70f08b513e5f01c",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T12:55:13.000+01:00",
+      "title": "refactor(cli): one column-alignment implementation for command output",
+      "url": "https://github.com/HelgeSverre/glue/commit/f1fdd6fab9a5b2bcfd6358d7d70f08b513e5f01c"
+    },
+    {
       "id": "commit:getcarrier/website:959ee5eed5484fc83cce6d44cccbd8341c4bad5a",
       "kind": "commit",
       "repo": "getcarrier/website",
@@ -547,6 +691,22 @@
       "at": "2026-11-28T12:50:52.000+01:00",
       "title": "Check physical table layouts against consistent read views",
       "url": "https://github.com/HelgeSverre/fsdb/commit/aa784bf6719c3932ccb0b70c503b6ce4d70889a0"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:9524eee6d80c507ca04b25f8baab0224deab92fb",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T12:46:41.000+01:00",
+      "title": "docs(arch): refresh the state summary through round 14",
+      "url": "https://github.com/HelgeSverre/glue/commit/9524eee6d80c507ca04b25f8baab0224deab92fb"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:f27efc517cef5f5a36ac361aec96371a42a0d49b",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T12:46:08.000+01:00",
+      "title": "refactor(build): move build metadata into the CLI that prints it",
+      "url": "https://github.com/HelgeSverre/glue/commit/f27efc517cef5f5a36ac361aec96371a42a0d49b"
     },
     {
       "id": "commit:getcarrier/carrier:e639472c16255ec1b9549f3bfdc1b70e0a3192c3",
@@ -1197,6 +1357,30 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/f47a0b10ef4b37324a5c953715eeef2d6446d033"
     },
     {
+      "id": "commit:HelgeSverre/glue:8f48fbe71d95b476a5b8a9ac2915b69d959fa8df",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T00:22:27.000+01:00",
+      "title": "chore(arch): ratchet the god objects so they can only shrink",
+      "url": "https://github.com/HelgeSverre/glue/commit/8f48fbe71d95b476a5b8a9ac2915b69d959fa8df"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:2adbaa2f08ab2b0ec2c7373957f6ba5c5cdd9a36",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T00:21:52.000+01:00",
+      "title": "refactor(app): extract bash mode into a testable runner",
+      "url": "https://github.com/HelgeSverre/glue/commit/2adbaa2f08ab2b0ec2c7373957f6ba5c5cdd9a36"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:ee3193064bd5fe17716d1488d819df342b0106e1",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-28T00:18:26.000+01:00",
+      "title": "refactor(app)!: extract the transcript model, projection and status line",
+      "url": "https://github.com/HelgeSverre/glue/commit/ee3193064bd5fe17716d1488d819df342b0106e1"
+    },
+    {
       "id": "commit:HelgeSverre/fsdb:d1f14813e552ccc96ee0ecbccf9c0a2d62079dcb",
       "kind": "commit",
       "repo": "HelgeSverre/fsdb",
@@ -1213,12 +1397,92 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/a8a97cbf596d17fdea4f007a6cf886a3f2fc768f"
     },
     {
+      "id": "commit:HelgeSverre/glue:5c6b799c3bd04021d6d41f4bf01a3ab68dfd8c15",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:42:40.000+01:00",
+      "title": "docs(arch): correct the net-diff figures",
+      "url": "https://github.com/HelgeSverre/glue/commit/5c6b799c3bd04021d6d41f4bf01a3ab68dfd8c15"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:dbac29b389e5473e662714b6861f61204e9f387b",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:42:34.000+01:00",
+      "title": "docs(arch): record the governance pass, its verification and what is left",
+      "url": "https://github.com/HelgeSverre/glue/commit/dbac29b389e5473e662714b6861f61204e9f387b"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:94090148b53cb6e46b7015e4c5fe82aa930f7e75",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:35:17.000+01:00",
+      "title": "refactor(app): move the headless driver out of the TUI controller",
+      "url": "https://github.com/HelgeSverre/glue/commit/94090148b53cb6e46b7015e4c5fe82aa930f7e75"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:2ff8428c016d3135d728eb43780c887029a8c253",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:32:31.000+01:00",
+      "title": "refactor(composition): one adapter list, one core-tool list",
+      "url": "https://github.com/HelgeSverre/glue/commit/2ff8428c016d3135d728eb43780c887029a8c253"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:829b39ce9fd233caf60cb1e98ad66e6c1245e191",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:28:50.000+01:00",
+      "title": "refactor(core): one POSIX quoting implementation",
+      "url": "https://github.com/HelgeSverre/glue/commit/829b39ce9fd233caf60cb1e98ad66e6c1245e191"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:5df67cb92668e1e64f91ee42f00029cf070baa94",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:28:45.000+01:00",
+      "title": "refactor(config): one read-edit-validate-write engine for config.yaml",
+      "url": "https://github.com/HelgeSverre/glue/commit/5df67cb92668e1e64f91ee42f00029cf070baa94"
+    },
+    {
       "id": "commit:HelgeSverre/fsdb:ecfb443edb4200b34a82907c344a8cdf7e394d80",
       "kind": "commit",
       "repo": "HelgeSverre/fsdb",
       "at": "2026-11-27T23:27:30.000+01:00",
       "title": "Follow geographic polygon turns at clipping ring starts",
       "url": "https://github.com/HelgeSverre/fsdb/commit/ecfb443edb4200b34a82907c344a8cdf7e394d80"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:b5ac542a0430e22c937d70b203bd8d1f9c87a268",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:24:48.000+01:00",
+      "title": "refactor(session): one session listing and lookup implementation",
+      "url": "https://github.com/HelgeSverre/glue/commit/b5ac542a0430e22c937d70b203bd8d1f9c87a268"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:00cceb169d1549fd873b93a72729aa35678cf71d",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:24:43.000+01:00",
+      "title": "refactor(config): one resolver for the Glue home directory",
+      "url": "https://github.com/HelgeSverre/glue/commit/00cceb169d1549fd873b93a72729aa35678cf71d"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:d5937e09262cf44b59dc7945c37468cdb58a9299",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:22:05.000+01:00",
+      "title": "refactor(deps)!: extract glue_jsonrpc to break the strategies→server inversion",
+      "url": "https://github.com/HelgeSverre/glue/commit/d5937e09262cf44b59dc7945c37468cdb58a9299"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:9736f8ee80ff3a91faefd111bb499f753ce15bf1",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-27T23:17:14.000+01:00",
+      "title": "refactor(core)!: delete the unwired SessionEvent/SessionCommand vocabulary",
+      "url": "https://github.com/HelgeSverre/glue/commit/9736f8ee80ff3a91faefd111bb499f753ce15bf1"
     },
     {
       "id": "commit:HelgeSverre/fsdb:11b31972e7446d5a4b86793b27cfb5a107663013",
@@ -6229,92 +6493,12 @@
       "url": "https://github.com/HelgeSverre/terminal/commit/a5bb99b2a04c2dbc3cd235053030c4e8fbb5c8e9"
     },
     {
-      "id": "commit:HelgeSverre/terminal:51bfc8b7513d668875d36ee24abd875e11797858",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T13:08:35.000+01:00",
-      "title": "Prepare release 0.6.0",
-      "url": "https://github.com/HelgeSverre/terminal/commit/51bfc8b7513d668875d36ee24abd875e11797858"
-    },
-    {
       "id": "commit:HelgeSverre/homebrew-tap:8ceb5703dd249e10fb5dd23ad64b50e6e8ae18b5",
       "kind": "commit",
       "repo": "HelgeSverre/homebrew-tap",
       "at": "2026-11-15T12:50:26.000Z",
       "title": "Update Helge Terminal to v0.6.0",
       "url": "https://github.com/HelgeSverre/homebrew-tap/commit/8ceb5703dd249e10fb5dd23ad64b50e6e8ae18b5"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a308b24257efe00b7667794b53fbc64a1e086106",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T12:49:03.000+01:00",
-      "title": "Name the characters a glyph smoke page lost",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a308b24257efe00b7667794b53fbc64a1e086106"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:e196b239f4ed0d5ac08b6d8f5b03679b02e4b1b7",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T12:30:24.000+01:00",
-      "title": "Give a word selection's slot back when its work is done",
-      "url": "https://github.com/HelgeSverre/terminal/commit/e196b239f4ed0d5ac08b6d8f5b03679b02e4b1b7"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:3a36822e7af6e10fc0a692635bd21fc932fb7014",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T11:59:55.000+01:00",
-      "title": "Create a release from its tag, and make the glyph storage tests run without unified memory",
-      "url": "https://github.com/HelgeSverre/terminal/commit/3a36822e7af6e10fc0a692635bd21fc932fb7014"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:d72b662759ac2c30444fc05e7f9e4c625705a521",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T11:54:21.000+01:00",
-      "title": "Hold the release workflow at the tagged version while 0.5.1 publishes",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d72b662759ac2c30444fc05e7f9e4c625705a521"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:728a2d9bf612dbcbcff2461b98d69b1db3bcbe5d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T11:43:20.000+01:00",
-      "title": "Wait for the child's whole last line in the direct launch test",
-      "url": "https://github.com/HelgeSverre/terminal/commit/728a2d9bf612dbcbcff2461b98d69b1db3bcbe5d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:2661924c86a642563509312a1c5dd6852a50fc64",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T11:28:20.000+01:00",
-      "title": "Build the release for Apple silicon and Intel, from macOS 14",
-      "url": "https://github.com/HelgeSverre/terminal/commit/2661924c86a642563509312a1c5dd6852a50fc64"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:31a5b0356bee6bdcc49bf8d5ac17dfd709ac09b6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T11:10:57.000+01:00",
-      "title": "Start a session's child without the launcher helper",
-      "url": "https://github.com/HelgeSverre/terminal/commit/31a5b0356bee6bdcc49bf8d5ac17dfd709ac09b6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1759c16f724dc03700fa6a731339719820424be2",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T11:03:28.000+01:00",
-      "title": "Prepare release 0.5.1",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1759c16f724dc03700fa6a731339719820424be2"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:f82269fa8f5107a4cca807678df7aae26af86b6e",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-15T10:56:29.000Z",
-      "title": "Update Helge Terminal to v0.5.1",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/f82269fa8f5107a4cca807678df7aae26af86b6e"
     },
     {
       "id": "release:HelgeSverre/fsdb:449236333",
@@ -6419,14 +6603,6 @@
       "at": "2026-11-15T12:50:25Z",
       "title": "v0.6.0",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.0"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:445989793",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-15T10:56:27Z",
-      "title": "v0.5.1",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.5.1"
     },
     {
       "id": "release:HelgeSverre/helge-launcher:457172402",
