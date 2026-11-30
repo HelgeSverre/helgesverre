@@ -1,9 +1,49 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T18:13:55.434Z",
-  "since": "2026-11-15T18:13:55.434Z",
+  "fetchedAt": "2026-11-30T00:36:05.430Z",
+  "since": "2026-11-16T00:36:05.430Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/gravemaskin:be8841afe535fed04bafe415b6c5740fe42b742a",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-29T23:13:54.000+01:00",
+      "title": "docs: mark the Phase 2A snapshot as superseded by 2B",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/be8841afe535fed04bafe415b6c5740fe42b742a"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:47f92ab1c181845189eebca398e6c93717b1c1ff",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-29T23:13:41.000+01:00",
+      "title": "physics: trial-wedge cutting model replaces the folded FEE constants",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/47f92ab1c181845189eebca398e6c93717b1c1ff"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:c2471c957c241307b422b5c3b1c43721ad78b5b7",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-29T22:42:29.000+01:00",
+      "title": "docs: correct the pre-gating readings in the fidelity audit",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/c2471c957c241307b422b5c3b1c43721ad78b5b7"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:2123d07ca5a40420d15cf77917a553489e498ff6",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-29T22:42:07.000+01:00",
+      "title": "physics: tie soil removal and reaction to the machine's cutting force",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/2123d07ca5a40420d15cf77917a553489e498ff6"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:495041db5bd52d793dc7860be108c50d3b679545",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-29T22:24:04.000+01:00",
+      "title": "physics: fidelity audit + headless measurement harness (Phase 0/1)",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/495041db5bd52d793dc7860be108c50d3b679545"
+    },
     {
       "id": "commit:HelgeSverre/glue:3241a6b6f2d4cd75f0e8fbb5bd6d30ab84cf40b7",
       "kind": "commit",
@@ -6187,150 +6227,6 @@
       "at": "2026-11-16T09:39:50.000+01:00",
       "title": "Document Toolbox terminal discovery and image-drop investigation",
       "url": "https://github.com/HelgeSverre/terminal/commit/1b9b52b9927606aa74777663a65b3c03dace0976"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:fb942d93037f7e615e98edccdba258c08de7e240",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T20:44:57.000+01:00",
-      "title": "fix(web): space \"View all versions\" below the sidebar version list",
-      "url": "https://github.com/sema-lisp/pkg/commit/fb942d93037f7e615e98edccdba258c08de7e240"
-    },
-    {
-      "id": "commit:sema-lisp/packages:fa48b17f92b0da600b01ee16839f6d6d55c3ad1f",
-      "kind": "commit",
-      "repo": "sema-lisp/packages",
-      "at": "2026-11-15T20:41:55.000+01:00",
-      "title": "release: sema-cdp, sema-browser, sema-config 0.1.1",
-      "url": "https://github.com/sema-lisp/packages/commit/fa48b17f92b0da600b01ee16839f6d6d55c3ad1f"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:61862471df8feb59b925140805c5265aa2e5391e",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T20:39:48.000+01:00",
-      "title": "docs(deploy): add an Upgrading section with the release-documents backfill",
-      "url": "https://github.com/sema-lisp/pkg/commit/61862471df8feb59b925140805c5265aa2e5391e"
-    },
-    {
-      "id": "commit:sema-lisp/packages:70d655fc34f9d12b163a995ab627ffe30d0f39fa",
-      "kind": "commit",
-      "repo": "sema-lisp/packages",
-      "at": "2026-11-15T20:39:01.000+01:00",
-      "title": "docs: fix broken package and repository links",
-      "url": "https://github.com/sema-lisp/packages/commit/70d655fc34f9d12b163a995ab627ffe30d0f39fa"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:90af6a3de41cffa9dfb9c4ae17f71b1d0e394c05",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T20:26:11.000+01:00",
-      "title": "build(docker): build with Rust 1.98",
-      "url": "https://github.com/sema-lisp/pkg/commit/90af6a3de41cffa9dfb9c4ae17f71b1d0e394c05"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:4a1ad203d33b3b5937d1c8102772e8be1ae9d436",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T20:11:35.000+01:00",
-      "title": "perf(docs): cache highlighted source and highlight off the request thread",
-      "url": "https://github.com/sema-lisp/pkg/commit/4a1ad203d33b3b5937d1c8102772e8be1ae9d436"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:c741dafad68bd6c1687a06987285db287dcb9faf",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T20:09:40.000+01:00",
-      "title": "fix(github): list tag files once and import tags with unusable metadata",
-      "url": "https://github.com/sema-lisp/pkg/commit/c741dafad68bd6c1687a06987285db287dcb9faf"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:4474c057caa0ea5fb3195455c4be9ee4b8828bcb",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:57:22.000+01:00",
-      "title": "fix(migration): create the audit and blob-key indexes only if missing",
-      "url": "https://github.com/sema-lisp/pkg/commit/4474c057caa0ea5fb3195455c4be9ee4b8828bcb"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:0cc747a41a5434ceb07b4bacafcec3524f5c8552",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:55:12.000+01:00",
-      "title": "fix(docs): never fail a publish on API documentation, skip unreadable files",
-      "url": "https://github.com/sema-lisp/pkg/commit/0cc747a41a5434ceb07b4bacafcec3524f5c8552"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:d3f13130b80985017d7728c1d918c7bf8b1737a6",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:53:10.000+01:00",
-      "title": "fix(web): fall back to the package README for uncaptured default releases",
-      "url": "https://github.com/sema-lisp/pkg/commit/d3f13130b80985017d7728c1d918c7bf8b1737a6"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:6138a762b17272736315f5cb97e2aa04dc0cf99d",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:39:56.000+01:00",
-      "title": "docs: restore DEPLOYMENT.md and its references",
-      "url": "https://github.com/sema-lisp/pkg/commit/6138a762b17272736315f5cb97e2aa04dc0cf99d"
-    },
-    {
-      "id": "commit:HelgeSverre/github-narcissist-feed:e7c550669773b8bdaed3a108808fff2f216ce1bd",
-      "kind": "commit",
-      "repo": "HelgeSverre/github-narcissist-feed",
-      "at": "2026-11-15T19:39:11.000+01:00",
-      "title": "Load other owners' repositories with fine-grained tokens",
-      "url": "https://github.com/HelgeSverre/github-narcissist-feed/commit/e7c550669773b8bdaed3a108808fff2f216ce1bd"
-    },
-    {
-      "id": "commit:sema-lisp/pkg:4db460e56921a69d926222f54bc52680933c6a81",
-      "kind": "commit",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:32:45.000+01:00",
-      "title": "fix(admin): hide empty sidebar count badges (#6)",
-      "url": "https://github.com/sema-lisp/pkg/commit/4db460e56921a69d926222f54bc52680933c6a81"
-    },
-    {
-      "id": "commit:sema-lisp/sema:4330624e988e7ee591ab1b91f7eb534ff3f2a1c7",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-15T19:17:51.000+01:00",
-      "title": "build(web): re-vendor the embedded web runtime after the dependency update",
-      "url": "https://github.com/sema-lisp/sema/commit/4330624e988e7ee591ab1b91f7eb534ff3f2a1c7"
-    },
-    {
-      "id": "pr:sema-lisp/pkg:10",
-      "kind": "merge",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:15:18Z",
-      "title": "Show audit context and keep large logs responsive",
-      "url": "https://github.com/sema-lisp/pkg/pull/10"
-    },
-    {
-      "id": "pr:sema-lisp/pkg:11",
-      "kind": "merge",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:15:17Z",
-      "title": "Add source-based package API references",
-      "url": "https://github.com/sema-lisp/pkg/pull/11"
-    },
-    {
-      "id": "pr:sema-lisp/pkg:9",
-      "kind": "merge",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T19:15:16Z",
-      "title": "Add release-specific package pages",
-      "url": "https://github.com/sema-lisp/pkg/pull/9"
-    },
-    {
-      "id": "pr:sema-lisp/pkg:6",
-      "kind": "merge",
-      "repo": "sema-lisp/pkg",
-      "at": "2026-11-15T18:32:45Z",
-      "title": "fix(admin): hide empty sidebar count badges",
-      "url": "https://github.com/sema-lisp/pkg/pull/6"
     },
     {
       "id": "release:HelgeSverre/fsdb:449236333",
