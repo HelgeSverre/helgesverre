@@ -1,9 +1,241 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T06:30:13.650Z",
-  "since": "2026-11-16T06:30:13.650Z",
+  "fetchedAt": "2026-11-30T12:18:39.735Z",
+  "since": "2026-11-16T12:18:39.735Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/glue:e25133e061ac56628394b55d49574487a8c12896",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T11:58:23.000+01:00",
+      "title": "refactor(session): extract transcript replay from SessionManager",
+      "url": "https://github.com/HelgeSverre/glue/commit/e25133e061ac56628394b55d49574487a8c12896"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:024e4f3cb70e9df163e64b89afc2195187949520",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T11:46:07.000+01:00",
+      "title": "cleanup: split telemetry capture, share the machine fixture, drop dead helpers",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/024e4f3cb70e9df163e64b89afc2195187949520"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:d5bdecf35fde76345fa2044029c7d08c2c5d8d34",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T11:42:45.000+01:00",
+      "title": "fix(cli): give headless refusals their own exit codes",
+      "url": "https://github.com/HelgeSverre/glue/commit/d5bdecf35fde76345fa2044029c7d08c2c5d8d34"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:f7f41d5d021c415d2ce6f8c47f182947f4461fac",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-11-30T11:34:01.000+01:00",
+      "title": "Prepare release 0.6.6",
+      "url": "https://github.com/HelgeSverre/terminal/commit/f7f41d5d021c415d2ce6f8c47f182947f4461fac"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:0332fbb963f8e6888a42b59777835996796bcaa0",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-11-30T11:33:37.000+01:00",
+      "title": "chore: trim comments from the pane color popover fix",
+      "url": "https://github.com/HelgeSverre/terminal/commit/0332fbb963f8e6888a42b59777835996796bcaa0"
+    },
+    {
+      "id": "pr:HelgeSverre/glue:67",
+      "kind": "merge",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T11:08:34Z",
+      "title": "Extract transcript replay from SessionManager",
+      "url": "https://github.com/HelgeSverre/glue/pull/67"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:12546c5194c07867bc60ce39cf382ce82051a527",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-11-30T11:03:09.000+01:00",
+      "title": "feat: hand sessions off across relaunches and updates by default",
+      "url": "https://github.com/HelgeSverre/terminal/commit/12546c5194c07867bc60ce39cf382ce82051a527"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:07b23a56cfcd3ff9dccf4bdf21bda932bd029cc1",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-11-30T11:03:08.000+01:00",
+      "title": "fix: keep the pane color popover open when it opens",
+      "url": "https://github.com/HelgeSverre/terminal/commit/07b23a56cfcd3ff9dccf4bdf21bda932bd029cc1"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:068afd96476ce5c07939ebb4d97613c36a234ac3",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-11-30T11:02:12.000Z",
+      "title": "Update Helge Terminal to v0.6.6",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/068afd96476ce5c07939ebb4d97613c36a234ac3"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:e8b5cd7ab48b63e80d56f423932f2839f84480b9",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T10:56:07.000+01:00",
+      "title": "refactor: one PadSession object instead of loose pad mutables",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/e8b5cd7ab48b63e80d56f423932f2839f84480b9"
+    },
+    {
+      "id": "pr:HelgeSverre/glue:66",
+      "kind": "merge",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T10:54:18Z",
+      "title": "Give headless refusals their own exit codes",
+      "url": "https://github.com/HelgeSverre/glue/pull/66"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:5073d55a07620d9e54c33121348de00fa582084c",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T10:34:48.000+01:00",
+      "title": "refactor: idiomatic input edges, pad reading, and cutting-force queries",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/5073d55a07620d9e54c33121348de00fa582084c"
+    },
+    {
+      "id": "commit:sema-lisp/sema:90562c77fc5d343f1c6fe3469d550275cbe1a873",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-30T10:33:18.000+01:00",
+      "title": "release: 2.0.2",
+      "url": "https://github.com/sema-lisp/sema/commit/90562c77fc5d343f1c6fe3469d550275cbe1a873"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:6dd438a9022de6d9642e76c73910553844799250",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T10:29:24.000+01:00",
+      "title": "controls: finish gamepad support, with the mapping as a tested pure function",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/6dd438a9022de6d9642e76c73910553844799250"
+    },
+    {
+      "id": "commit:sema-lisp/sema:c67dbb798ecb2b95ebed1c1b7972d9c659cc1b33",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-30T10:24:09.000+01:00",
+      "title": "perf(vm): move last-use locals across self-tail-calls (#189)",
+      "url": "https://github.com/sema-lisp/sema/commit/c67dbb798ecb2b95ebed1c1b7972d9c659cc1b33"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:2281b320706df52b0dfcd57def61ec8dd441d949",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T10:14:23.000+01:00",
+      "title": "controls: fix inverted swing and bucket axes; gamepad investigation",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/2281b320706df52b0dfcd57def61ec8dd441d949"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:99a3b10e943f236bd17fdba1069a54f05e79dbcc",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T10:04:22.000+01:00",
+      "title": "README: per-track status, add Dart, list planned languages",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/99a3b10e943f236bd17fdba1069a54f05e79dbcc"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:9ed41fdba35525e1a4cba6f0557f9ea4751daa11",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T10:03:34.000+01:00",
+      "title": "Track Nim and Swift sources hidden by unanchored binary ignore rules",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/9ed41fdba35525e1a4cba6f0557f9ea4751daa11"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:181f3806af59340d83ffeaace963cd5dde4c4802",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T09:52:13.000+01:00",
+      "title": "fix(tool): make both checkers platform-correct",
+      "url": "https://github.com/HelgeSverre/glue/commit/181f3806af59340d83ffeaace963cd5dde4c4802"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:339d81b5a6ee5426e09c5378c93d38f21b028513",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T09:47:16.000+01:00",
+      "title": "fix(cli): make --print failures exit non-zero",
+      "url": "https://github.com/HelgeSverre/glue/commit/339d81b5a6ee5426e09c5378c93d38f21b028513"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:fe21b559fe53aa860bc0cabc2924bc67d9f1ab7e",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T09:42:08.000+01:00",
+      "title": "docs: fix the CLI example list and record the end-to-end smoke test",
+      "url": "https://github.com/HelgeSverre/glue/commit/fe21b559fe53aa860bc0cabc2924bc67d9f1ab7e"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:1327774840dce2c970cb2ff1b7f5084dbaab7b9d",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T09:38:44.000+01:00",
+      "title": "readme: the clay-stall claim no longer holds",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/1327774840dce2c970cb2ff1b7f5084dbaab7b9d"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:6fa6b537ee8a474040a30d5f4ce319e32bc3ffde",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T09:35:51.000+01:00",
+      "title": "test(tool): cover the architecture checkers; close a hole they exposed",
+      "url": "https://github.com/HelgeSverre/glue/commit/6fa6b537ee8a474040a30d5f4ce319e32bc3ffde"
+    },
+    {
+      "id": "commit:HelgeSverre/glue:fa051d95ba17c7f342d9a9b54df342f918945ea5",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T09:31:31.000+01:00",
+      "title": "docs(claude): correct stale paths and gate description",
+      "url": "https://github.com/HelgeSverre/glue/commit/fa051d95ba17c7f342d9a9b54df342f918945ea5"
+    },
+    {
+      "id": "pr:sema-lisp/sema:189",
+      "kind": "merge",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-30T09:24:10Z",
+      "title": "perf(vm): move last-use locals across self-tail-calls",
+      "url": "https://github.com/sema-lisp/sema/pull/189"
+    },
+    {
+      "id": "pr:HelgeSverre/glue:65",
+      "kind": "merge",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T09:01:28Z",
+      "title": "Governance follow-ups: test the gates, fix doc drift, de-noise integration",
+      "url": "https://github.com/HelgeSverre/glue/pull/65"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:b1a88b3e9b343fd44fbc5a4a608e7b6c04c5f5ac",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T08:42:56.000+01:00",
+      "title": "docs: regenerate the published baseline at the surcharge commit",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/b1a88b3e9b343fd44fbc5a4a608e7b6c04c5f5ac"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:441ca24d27a01b2c2040aa9208b03d1dc8922f74",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T08:42:04.000+01:00",
+      "title": "physics: surcharge is the measured berm, not a fill multiplier",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/441ca24d27a01b2c2040aa9208b03d1dc8922f74"
+    },
+    {
+      "id": "commit:HelgeSverre/gravemaskin:0dce410a24091193e975224563e9d34eacf449d4",
+      "kind": "commit",
+      "repo": "HelgeSverre/gravemaskin",
+      "at": "2026-11-30T08:36:22.000+01:00",
+      "title": "physics: the bucket holds a volume, and capture follows the sweep",
+      "url": "https://github.com/HelgeSverre/gravemaskin/commit/0dce410a24091193e975224563e9d34eacf449d4"
+    },
     {
       "id": "commit:HelgeSverre/gravemaskin:be8841afe535fed04bafe415b6c5740fe42b742a",
       "kind": "commit",
@@ -6189,44 +6421,60 @@
       "url": "https://github.com/HelgeSverre/terminal/commit/814f7b8050d3500e42afc9cd1cde3660e04e238f"
     },
     {
-      "id": "commit:HelgeSverre/terminal:3ad91fecedff8116f22bc0ec705c0e710405ac28",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:463247949",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T11:26:41.000+01:00",
-      "title": "Prepare release 0.6.1",
-      "url": "https://github.com/HelgeSverre/terminal/commit/3ad91fecedff8116f22bc0ec705c0e710405ac28"
+      "at": "2026-11-30T11:02:10Z",
+      "title": "v0.6.6",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.6"
     },
     {
-      "id": "commit:HelgeSverre/homebrew-tap:ffe4e93651497d635ee8ea4c9c6b588f487d9bdc",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-16T10:48:10.000Z",
-      "title": "Update Helge Terminal to v0.6.1",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/ffe4e93651497d635ee8ea4c9c6b588f487d9bdc"
+      "id": "release:HelgeSverre/terminal:459517235",
+      "kind": "release",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-11-26T14:23:40Z",
+      "title": "v0.6.5",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
     },
     {
-      "id": "commit:HelgeSverre/terminal:ea4d891fb1930cf02cfe9b6ed2dac0fec2e9398a",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:454323058",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T10:30:24.000+01:00",
-      "title": "Record terminal registration and Codex input verification",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ea4d891fb1930cf02cfe9b6ed2dac0fec2e9398a"
+      "at": "2026-11-22T09:05:44Z",
+      "title": "v0.6.4",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.4"
     },
     {
-      "id": "commit:HelgeSverre/terminal:247f364370efab7873c5c3d826d5018faf4a5097",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:452124423",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T10:23:27.000+01:00",
-      "title": "Register terminal file handlers and support command-file launches",
-      "url": "https://github.com/HelgeSverre/terminal/commit/247f364370efab7873c5c3d826d5018faf4a5097"
+      "at": "2026-11-20T00:44:17Z",
+      "title": "v0.6.3",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
     },
     {
-      "id": "commit:HelgeSverre/terminal:1b9b52b9927606aa74777663a65b3c03dace0976",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:449339028",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T09:39:50.000+01:00",
-      "title": "Document Toolbox terminal discovery and image-drop investigation",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1b9b52b9927606aa74777663a65b3c03dace0976"
+      "at": "2026-11-17T23:48:29Z",
+      "title": "v0.6.2",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.2"
+    },
+    {
+      "id": "release:sema-lisp/sema:463196272",
+      "kind": "release",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-30T10:14:49Z",
+      "title": "v2.0.2",
+      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.2"
+    },
+    {
+      "id": "release:sema-lisp/sema:460557550",
+      "kind": "release",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-27T12:11:15Z",
+      "title": "v2.0.1",
+      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
     },
     {
       "id": "release:HelgeSverre/fsdb:449236333",
@@ -6275,54 +6523,6 @@
       "at": "2026-11-27T11:26:57Z",
       "title": "v0.1.2",
       "url": "https://github.com/HelgeSverre/nvmr/releases/tag/v0.1.2"
-    },
-    {
-      "id": "release:sema-lisp/sema:460557550",
-      "kind": "release",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-27T12:11:15Z",
-      "title": "v2.0.1",
-      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:459517235",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:23:40Z",
-      "title": "v0.6.5",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:454323058",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-22T09:05:44Z",
-      "title": "v0.6.4",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.4"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:452124423",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T00:44:17Z",
-      "title": "v0.6.3",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:449339028",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T23:48:29Z",
-      "title": "v0.6.2",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.2"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:446908850",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T10:48:09Z",
-      "title": "v0.6.1",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.1"
     },
     {
       "id": "release:HelgeSverre/helge-launcher:457172402",
