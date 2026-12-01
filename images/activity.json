@@ -1,9 +1,265 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-01T06:29:53.422Z",
-  "since": "2026-11-17T06:29:53.422Z",
+  "fetchedAt": "2026-12-01T12:24:32.907Z",
+  "since": "2026-11-17T12:24:32.907Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/tinyagents:0b277f32b4a5e09beef41cb6f643bca6251c8873",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T12:21:06.000+01:00",
+      "title": "Spec: require termination guards in horizontal scroll and clarify SIGWINCH handling",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/0b277f32b4a5e09beef41cb6f643bca6251c8873"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:f6e71d2e3325550502af1f6a87c41940e5146ced",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T11:44:35.000+01:00",
+      "title": "Decode entries one at a time after a JSON type mismatch",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/f6e71d2e3325550502af1f6a87c41940e5146ced"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:13255c5c0f94775ebe3721770e1b226ad3dedc4f",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T11:37:38.000+01:00",
+      "title": "Promote CHANGELOG to 0.8.1",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/13255c5c0f94775ebe3721770e1b226ad3dedc4f"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:6fc305f1eaa4a9a23f5bbe0d4b6c26344ad64fef",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T11:37:38.000+01:00",
+      "title": "Document the entry.trust_identity_type check",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/6fc305f1eaa4a9a23f5bbe0d4b6c26344ad64fef"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:a8dab12efb16d61b510a218f0afdd3114bade398",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T11:37:37.000+01:00",
+      "title": "Keep non-string trust identities and warn on them",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/a8dab12efb16d61b510a218f0afdd3114bade398"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:863785d08f64126b5e13f37129f08e072668c3d0",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:47:16.000+01:00",
+      "title": "Promote CHANGELOG to 0.8.0",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/863785d08f64126b5e13f37129f08e072668c3d0"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:8409676770d88eec0e3d2d8d666bb45e9f77e53c",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:47:16.000+01:00",
+      "title": "Publish ardvark.no and the docs in ARD v0.91 form",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/8409676770d88eec0e3d2d8d666bb45e9f77e53c"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:4733a12bd47cb396d84989403e933828fa7d8bc8",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:47:16.000+01:00",
+      "title": "Add six ARD publishers to the adopter seeds",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/4733a12bd47cb396d84989403e933828fa7d8bc8"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:f111c6e9b9b9fbf762d828d77cc8ad551469cefd",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:46:50.000+01:00",
+      "title": "Harvest registries through GET /agents and non-empty search text",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/f111c6e9b9b9fbf762d828d77cc8ad551469cefd"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:e419e8f9fd563c00807ae416004672f61e445788",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:41:07.000+01:00",
+      "title": "Use registry referral URLs as complete search endpoints",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/e419e8f9fd563c00807ae416004672f61e445788"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:3ba3f8b75b9c863589fd75c3e678bf7f784fc370",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:41:06.000+01:00",
+      "title": "Ingest standalone ARD entries from in-page JSON-LD",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/3ba3f8b75b9c863589fd75c3e678bf7f784fc370"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:93f304ddfb7cce6fd831f02c201420066600dc9d",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:41:05.000+01:00",
+      "title": "Verify against the ARD v0.91 entry schema and URN grammar",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/93f304ddfb7cce6fd831f02c201420066600dc9d"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:52896f99f1b25b2034c6474881a4d0e9f2aa5d81",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:41:01.000+01:00",
+      "title": "Wire rust, bun, and c tracks into Justfile, track.sh, and README",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/52896f99f1b25b2034c6474881a4d0e9f2aa5d81"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:deaa9fae27e9e8be71ba0d5448d06dcee1dd7ac2",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:41:01.000+01:00",
+      "title": "c: implement tinyagent-c (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/deaa9fae27e9e8be71ba0d5448d06dcee1dd7ac2"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:8f8844e4ae493cb33a305d2ef27924969c1e1294",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:41:01.000+01:00",
+      "title": "bun: implement tinyagent-bun (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/8f8844e4ae493cb33a305d2ef27924969c1e1294"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:cf76f14eb91c0dfe014137363680ff8e7d2e1ab1",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:41:01.000+01:00",
+      "title": "rust: implement tinyagent-rust (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/cf76f14eb91c0dfe014137363680ff8e7d2e1ab1"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:eee177b4fc05c0165f8a01202d2a1d3ec6487e62",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T09:40:31.000+01:00",
+      "title": "Recognize the ARD v0.91 standard media types",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/eee177b4fc05c0165f8a01202d2a1d3ec6487e62"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:6e5fdc75854ef07b9f58dae27706b022910df130",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-01T09:39:31.000+01:00",
+      "title": "Add jt_gate_t and examples/gatehouse: a gated-reverb drum and stab box",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/6e5fdc75854ef07b9f58dae27706b022910df130"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:4d37a17402219fe853a1ecf4d8f57a558ce37a11",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-01T09:39:24.000+01:00",
+      "title": "Add five psy/goa examples: zapbox, rungler, override, bioswarm, spore",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/4d37a17402219fe853a1ecf4d8f57a558ce37a11"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:e928813e2ce03f004592de4f6fdfaa9b266a5ee2",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-01T09:39:16.000+01:00",
+      "title": "Docs: README media in docs/assets, reference photos in docs/references, ideas in docs/ideas",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/e928813e2ce03f004592de4f6fdfaa9b266a5ee2"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:40a1d3a15f0f897616692d98f7a3ce757c977972",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:36:21.000+01:00",
+      "title": "Wire odin, fortran, verilog, make, and prolog tracks into Justfile, track.sh, and README",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/40a1d3a15f0f897616692d98f7a3ce757c977972"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:d211d012f61b020ed993d93e99a04d94735c9ea3",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:36:04.000+01:00",
+      "title": "prolog: implement tinyagent-prolog (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/d211d012f61b020ed993d93e99a04d94735c9ea3"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:3955440f70bbbfbba76bb48e45fe78b015957285",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:36:04.000+01:00",
+      "title": "make: implement tinyagent-make (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/3955440f70bbbfbba76bb48e45fe78b015957285"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:c8f237774ca8afb29c2e591a4afc59057f4975fb",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:36:04.000+01:00",
+      "title": "verilog: implement tinyagent-verilog (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/c8f237774ca8afb29c2e591a4afc59057f4975fb"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:5e566eb6d0b8428a2178fcfc42221a3328aa8fb6",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:36:04.000+01:00",
+      "title": "fortran: implement tinyagent-fortran (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/5e566eb6d0b8428a2178fcfc42221a3328aa8fb6"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:fd888eaa0a76eba48157acf71df1fa5aee3af2cc",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T09:36:04.000+01:00",
+      "title": "odin: implement tinyagent-odin (steps 1-8; 15/15 tui, 25/25 smoke)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/fd888eaa0a76eba48157acf71df1fa5aee3af2cc"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:300fb6d47d08a43b5d2da30e28b2b6a85912b63c",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T08:45:13.000+01:00",
+      "title": "Promote CHANGELOG to 0.7.1",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/300fb6d47d08a43b5d2da30e28b2b6a85912b63c"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:79fe23e50c42f162e87b81a90bd4c39e6efd6d02",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T08:45:12.000+01:00",
+      "title": "Move humanshot.dev to the valid seed group",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/79fe23e50c42f162e87b81a90bd4c39e6efd6d02"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:2e669f2c28dc036772459b33e54eee9cd1c2df42",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T08:45:12.000+01:00",
+      "title": "Bump go-sdk to 1.9.0 and golang.org/x/net and x/text",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/2e669f2c28dc036772459b33e54eee9cd1c2df42"
+    },
+    {
+      "id": "commit:HelgeSverre/ardvark:19f19ef8a7680add8b5b3eae4900f30254650d1b",
+      "kind": "commit",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T08:45:10.000+01:00",
+      "title": "Make the jsonout encoder tests pass on Go 1.27",
+      "url": "https://github.com/HelgeSverre/ardvark/commit/19f19ef8a7680add8b5b3eae4900f30254650d1b"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:a5f2a9d978581e780dd27b64607a2e5c3346bbc2",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-11-30T21:50:14.000+01:00",
+      "title": "Add wavetable synth example with Virus tables and 3D OLED views",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/a5f2a9d978581e780dd27b64607a2e5c3346bbc2"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:76b1a08afb0b1b92681bbcda12710747faf37704",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-11-30T21:29:43.000+01:00",
+      "title": "Add examples/strum: physical-modeled strumplate and autoharp",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/76b1a08afb0b1b92681bbcda12710747faf37704"
+    },
     {
       "id": "commit:HelgeSverre/glue:c24ab13ab670098a14f0bb68f2489a124c539003",
       "kind": "commit",
@@ -6765,220 +7021,28 @@
       "url": "https://github.com/HelgeSverre/jaguar/commit/fd5be845b07b9be7b69399c9679fb3bd71cdb264"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:73d289e3b9354d3c287bc8a409c39af5a1c25284",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T13:01:07.000+01:00",
-      "title": "Release Fsdb 0.1.8",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/73d289e3b9354d3c287bc8a409c39af5a1c25284"
+      "id": "release:HelgeSverre/ardvark:464628419",
+      "kind": "release",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T10:48:17Z",
+      "title": "v0.8.1",
+      "url": "https://github.com/HelgeSverre/ardvark/releases/tag/v0.8.1"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:976081f6e526b2a5f643385b909c20a5530afc2e",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T13:00:31.000+01:00",
-      "title": "Classify shared geographic endpoints before arc sampling",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/976081f6e526b2a5f643385b909c20a5530afc2e"
+      "id": "release:HelgeSverre/ardvark:464498082",
+      "kind": "release",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T08:54:50Z",
+      "title": "v0.8.0",
+      "url": "https://github.com/HelgeSverre/ardvark/releases/tag/v0.8.0"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:2190153c5165b4358104c1d5d555a353a7bb7366",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T12:22:41.000+01:00",
-      "title": "Release Fsdb 0.1.7",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2190153c5165b4358104c1d5d555a353a7bb7366"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:bcb304c84b303727fa8a1a21e320427fea52e597",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T12:19:53.000+01:00",
-      "title": "Reuse eligible immutable ranges across refinement phases",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/bcb304c84b303727fa8a1a21e320427fea52e597"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:7ccdf3f1bf00fbddc17da7fac2828dd4f5f07b2b",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T12:09:21.000+01:00",
-      "title": "Normalize exact numeric DOUBLE ranges and correct benchmark coverage",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/7ccdf3f1bf00fbddc17da7fac2828dd4f5f07b2b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:7573f723742c2b7162ba1b9c0ef1211b22e6f29d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T12:02:25.000+01:00",
-      "title": "Record Kitty real-client and native validation results",
-      "url": "https://github.com/HelgeSverre/terminal/commit/7573f723742c2b7162ba1b9c0ef1211b22e6f29d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a9aa3e574b3de9daefe8ef864abdae80bb9161e7",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T11:55:38.000+01:00",
-      "title": "Fix Kitty frame lifecycle, relative placements and current client transport",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a9aa3e574b3de9daefe8ef864abdae80bb9161e7"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:320d58af5aa01af32afde1ea1b59af3ec50d82f9",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:55:03.000+01:00",
-      "title": "Skip stored-view scan pipelines for empty catalog snapshots",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/320d58af5aa01af32afde1ea1b59af3ec50d82f9"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:10e3fc4620e5231e311a175b9e415b0adb9e2602",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:44:06.000+01:00",
-      "title": "Avoid warning scopes for exact numeric DOUBLE probes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/10e3fc4620e5231e311a175b9e415b0adb9e2602"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:e66852e56510e4ea34ed9c00fdcacfa0cda196bb",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:29:17.000+01:00",
-      "title": "Record rejected correlated range selection reuse experiment",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/e66852e56510e4ea34ed9c00fdcacfa0cda196bb"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:863b285cb8bce571bc2216474dbb782b219ba12d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:23:30.000+01:00",
-      "title": "Measure correlated range planner throughput and allocation regression",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/863b285cb8bce571bc2216474dbb782b219ba12d"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d77873f41d2b8d391242a078efbe25ab4d152fb5",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:18:29.000+01:00",
-      "title": "Plan correlated ranges against estimated ref cardinality",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d77873f41d2b8d391242a078efbe25ab4d152fb5"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:bf57ee65464d79ca41ecc36d188024dcd125e670",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:06:52.000+01:00",
-      "title": "Trace correlated ref estimates and repeated range setup phases",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/bf57ee65464d79ca41ecc36d188024dcd125e670"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9ae56df77588c944f02695728dc5b3f9b18a2cc0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:02:56.000+01:00",
-      "title": "Honor forced projected ranges beyond the cost threshold",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9ae56df77588c944f02695728dc5b3f9b18a2cc0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:bfc7a80bf55d244c6794adae101550428c5017e0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:55:06.000+01:00",
-      "title": "Honor index hints in correlated equality probes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/bfc7a80bf55d244c6794adae101550428c5017e0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b79781ed1bb830561f736e1262374362830001a6",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:48:42.000+01:00",
-      "title": "Suppress LIMIT 0 metadata diagnostics and audit range boundaries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b79781ed1bb830561f736e1262374362830001a6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:c79e56d6a2950b92ebed8e42d815d98c6b38f462",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T10:44:33.000+01:00",
-      "title": "Record clean and cached test speed measurements",
-      "url": "https://github.com/HelgeSverre/terminal/commit/c79e56d6a2950b92ebed8e42d815d98c6b38f462"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:104ee2a434376f930847f41cad7753e00c7df585",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:41:41.000+01:00",
-      "title": "Retain correlated range setup diagnostics without outer rows",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/104ee2a434376f930847f41cad7753e00c7df585"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:13588c1db5a37be9aa8057a4ec0087df3b2e93c3",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:35:10.000+01:00",
-      "title": "Preserve indexed correlated BETWEEN candidate diagnostics",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/13588c1db5a37be9aa8057a4ec0087df3b2e93c3"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:695a094c0318ddb6976b6964c554f611a0a8bf31",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T10:25:43.000+01:00",
-      "title": "Keep the documented unit-test entry point in the headless gate",
-      "url": "https://github.com/HelgeSverre/terminal/commit/695a094c0318ddb6976b6964c554f611a0a8bf31"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:296028ba6859243034eea4e6fc5f67a99b99eb75",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T10:21:57.000+01:00",
-      "title": "Preserve the required CI check across parallel test jobs",
-      "url": "https://github.com/HelgeSverre/terminal/commit/296028ba6859243034eea4e6fc5f67a99b99eb75"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9bcf16fad3bde96d83ba48bf71b844738e35bffc",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:18:08.000+01:00",
-      "title": "Carry selected range access through correlated source candidates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9bcf16fad3bde96d83ba48bf71b844738e35bffc"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:4dde1028c9b5a988bd354dac6ad6e92d31d96901",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T10:16:41.000+01:00",
-      "title": "Reuse verified test build inputs across checkouts and separate CI gates",
-      "url": "https://github.com/HelgeSverre/terminal/commit/4dde1028c9b5a988bd354dac6ad6e92d31d96901"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:fd752da1f58ae91ee2b08a4d05af127571870eb1",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:12:20.000+01:00",
-      "title": "Retain physical access in projected correlated range lookup",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/fd752da1f58ae91ee2b08a4d05af127571870eb1"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:4698a834c1249db870a36a5d9dd733f53c5de7aa",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:06:41.000+01:00",
-      "title": "Separate physical range selection from candidate materialization",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/4698a834c1249db870a36a5d9dd733f53c5de7aa"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fdd5b2c7d05a977c0df9ae5ad43fc898e3c3cf0a",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T10:05:47.000+01:00",
-      "title": "Build the headless test gate from shared SwiftPM products",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fdd5b2c7d05a977c0df9ae5ad43fc898e3c3cf0a"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:1806fffc43d62904f6ac589dc0b9f849c11058e4",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T10:00:51.000+01:00",
-      "title": "Audit nested window outer views against MySQL",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/1806fffc43d62904f6ac589dc0b9f849c11058e4"
+      "id": "release:HelgeSverre/ardvark:464433343",
+      "kind": "release",
+      "repo": "HelgeSverre/ardvark",
+      "at": "2026-12-01T07:49:41Z",
+      "title": "v0.7.1",
+      "url": "https://github.com/HelgeSverre/ardvark/releases/tag/v0.7.1"
     },
     {
       "id": "release:HelgeSverre/splash:463740504",
@@ -7051,22 +7115,6 @@
       "at": "2026-11-17T21:46:17Z",
       "title": "v0.1.9",
       "url": "https://github.com/HelgeSverre/fsdb/releases/tag/v0.1.9"
-    },
-    {
-      "id": "release:HelgeSverre/fsdb:448570781",
-      "kind": "release",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T12:01:30Z",
-      "title": "v0.1.8",
-      "url": "https://github.com/HelgeSverre/fsdb/releases/tag/v0.1.8"
-    },
-    {
-      "id": "release:HelgeSverre/fsdb:448541781",
-      "kind": "release",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T11:33:31Z",
-      "title": "v0.1.7",
-      "url": "https://github.com/HelgeSverre/fsdb/releases/tag/v0.1.7"
     },
     {
       "id": "release:HelgeSverre/speak:460632665",
