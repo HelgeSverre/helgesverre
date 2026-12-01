@@ -1,9 +1,185 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T18:16:56.443Z",
-  "since": "2026-11-16T18:16:56.443Z",
+  "fetchedAt": "2026-12-01T00:46:11.894Z",
+  "since": "2026-11-17T00:46:11.894Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/glue:c24ab13ab670098a14f0bb68f2489a124c539003",
+      "kind": "commit",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T21:17:19.000+01:00",
+      "title": "refactor: split doctor and the session command family",
+      "url": "https://github.com/HelgeSverre/glue/commit/c24ab13ab670098a14f0bb68f2489a124c539003"
+    },
+    {
+      "id": "pr:HelgeSverre/glue:69",
+      "kind": "merge",
+      "repo": "HelgeSverre/glue",
+      "at": "2026-11-30T20:28:19Z",
+      "title": "Split doctor and the session command family",
+      "url": "https://github.com/HelgeSverre/glue/pull/69"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:b0e12d5069ec619520b0107ecc59e12952487b76",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T19:28:28.000+01:00",
+      "title": "ocaml: log the delegate brief as an explorer user message (spec fd782c5); dune test runs the unit test",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/b0e12d5069ec619520b0107ecc59e12952487b76"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:3cbd6a9aa88f7718fe175f5530e1a515d5127cd2",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T19:28:28.000+01:00",
+      "title": "haxe: log the delegate brief as an explorer user message (spec fd782c5)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/3cbd6a9aa88f7718fe175f5530e1a515d5127cd2"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:2ed048bd98327382c731d00b0ff94d60b4e8b012",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T19:28:28.000+01:00",
+      "title": "fsharp: log the delegate brief as an explorer user message (spec fd782c5)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/2ed048bd98327382c731d00b0ff94d60b4e8b012"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:fd782c5c1f22621ac5db9c76310a35e9605707c6",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T19:23:03.000+01:00",
+      "title": "Spec: delegate brief is logged as a sub-agent user message after delegate_start; smoke C checks it",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/fd782c5c1f22621ac5db9c76310a35e9605707c6"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:7f0e82a253b6920e99228ee4657ad612afb25cd1",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T19:22:51.000+01:00",
+      "title": "README: planned languages grouped by paradigm with what each stresses (52)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/7f0e82a253b6920e99228ee4657ad612afb25cd1"
+    },
+    {
+      "id": "commit:HelgeSverre/splash:3519f8413f73bede67b852eeba8884e99afed25a",
+      "kind": "commit",
+      "repo": "HelgeSverre/splash",
+      "at": "2026-11-30T19:21:18.000+01:00",
+      "title": "build: add install, uninstall and reinstall recipes",
+      "url": "https://github.com/HelgeSverre/splash/commit/3519f8413f73bede67b852eeba8884e99afed25a"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:5dab6c99add420d5d6638262a5c66048eef42b0f",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T19:00:59.000+01:00",
+      "title": "tui-test stub drains chunked request bodies (unread body → RST → client lost the stream tail); dart: send Content-Length request bodies",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/5dab6c99add420d5d6638262a5c66048eef42b0f"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:d228abdeb6416a3cda4af7fed7195d28802bbdb6",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:47:58.000+01:00",
+      "title": "sema: prompt line editor (io/tty-raw!, own byte decoder after sema-coder), spec-exact rendering and colors (tui-test 15/15)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/d228abdeb6416a3cda4af7fed7195d28802bbdb6"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:e41079a7bd6835c77c4d9d45c69df7a3604f4db4",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:40:30.000+01:00",
+      "title": "dart: prompt line editor (stty raw, ECHOCTL cleared during turns), spec-exact rendering and colors (tui-test 15/15)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/e41079a7bd6835c77c4d9d45c69df7a3604f4db4"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:28db830d24a18558fa19086fb7a19e4775b8f1bc",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:39:24.000+01:00",
+      "title": "fsharp: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/28db830d24a18558fa19086fb7a19e4775b8f1bc"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:87a8b220efbe735719510f5da30066865c5ec461",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:39:24.000+01:00",
+      "title": "nim: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/87a8b220efbe735719510f5da30066865c5ec461"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:9e65cdd8babb49c709cd38b79b4e70cbf26adddb",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:39:24.000+01:00",
+      "title": "kotlin: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/9e65cdd8babb49c709cd38b79b4e70cbf26adddb"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:e8bcf8ce3ce4cd9ffb7ba496d8183773f5bcae91",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:39:24.000+01:00",
+      "title": "swift: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/e8bcf8ce3ce4cd9ffb7ba496d8183773f5bcae91"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:14fb96a5120afdc763148ea8e1b4c8e7500f5705",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:38:16.000+01:00",
+      "title": "tui-test: reset SIGINT/SIGQUIT in the child so results do not depend on how the harness was launched",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/14fb96a5120afdc763148ea8e1b4c8e7500f5705"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:113b146480a9fab923e208864811fce2765a3d53",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:36:55.000+01:00",
+      "title": "ocaml: prompt line editor (Unix termios + small C stub), spec-exact rendering and colors, resume replay",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/113b146480a9fab923e208864811fce2765a3d53"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:26894508d89612198bb54e4d36521448cb7c3ada",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:35:31.000+01:00",
+      "title": "haxe: prompt line editor (termios via Posix shim), spec-exact rendering and colors",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/26894508d89612198bb54e4d36521448cb7c3ada"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:b1497bdf8e02506e45a4760f244dd70b690add7e",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:32:30.000+01:00",
+      "title": "tui-test: map pyte \"brown\" (SGR 33) to yellow, count only coder user messages; spec: clear ECHOCTL during turns, commands may stay raw",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/b1497bdf8e02506e45a4760f244dd70b690add7e"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:ac748b2c956b1eda9cb8ddeabb0e38e000107ee5",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:20:26.000+01:00",
+      "title": "Move the PHP track out of the repo (to ../tinyagent-php-experiment, to be redone); Justfile: just tui <lang>, just test runs smoke + tui",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/ac748b2c956b1eda9cb8ddeabb0e38e000107ee5"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:a0fe9e777547efbd39bad0eed5892966babdc309",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:20:26.000+01:00",
+      "title": "scripts/tui-test: shared pty + VT-emulator harness with stub provider; 15 scenarios with hand-written golden screens in tests/tui",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/a0fe9e777547efbd39bad0eed5892966babdc309"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:d426a2810dcf72d35b56a8513bafa3d0031fdba5",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:15:26.000+01:00",
+      "title": "Spec: prompt line editor (raw mode only while editing, key table, horizontal scroll, display width), cell-exact rendering and colors, status-line number format, read line counting, tool output not echoed, Ctrl-C at prompt clears",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/d426a2810dcf72d35b56a8513bafa3d0031fdba5"
+    },
     {
       "id": "commit:HelgeSverre/splash:d3a24ca960813b95863ea8d610549e4075182341",
       "kind": "commit",
@@ -19,6 +195,22 @@
       "at": "2026-11-30T18:12:40.000+01:00",
       "title": "feat: add Google Antigravity agent support",
       "url": "https://github.com/HelgeSverre/splash/commit/04044c5a0734da87df0903c7e025fbeefb640aab"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:3ea4405784e587fa6b8a91c0253e618f7973b089",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:05:22.000+01:00",
+      "title": "CLAUDE.md: wording",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/3ea4405784e587fa6b8a91c0253e618f7973b089"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:b2107cef88555fabc2223962d1b8e61a9cbed084",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-11-30T18:05:16.000+01:00",
+      "title": "Justfile: agents group (just <lang> [prompt|flags]), smoke/test, build/install/clean; hidden default; scripts/track.sh; trimmed track Justfile descriptions",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/b2107cef88555fabc2223962d1b8e61a9cbed084"
     },
     {
       "id": "commit:HelgeSverre/tinyagents:5164344d2c12f6d43710908cebf28dda62598b56",
@@ -6787,46 +6979,6 @@
       "at": "2026-11-17T10:00:51.000+01:00",
       "title": "Audit nested window outer views against MySQL",
       "url": "https://github.com/HelgeSverre/fsdb/commit/1806fffc43d62904f6ac589dc0b9f849c11058e4"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:c26d1670469855f4d99916a04a720d857f149152",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T00:36:12.000+01:00",
-      "title": "Record release candidate timing and signature verification",
-      "url": "https://github.com/HelgeSverre/terminal/commit/c26d1670469855f4d99916a04a720d857f149152"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:9a6265145d80824cf913d795e918eddb6777afe9",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T00:15:06.000+01:00",
-      "title": "Prepare 0.6.2 release candidate artifacts",
-      "url": "https://github.com/HelgeSverre/terminal/commit/9a6265145d80824cf913d795e918eddb6777afe9"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:b01de100add38cc839254776b2738ab0ecab8f84",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T00:03:21.000+01:00",
-      "title": "Preserve link previews during cursor refresh",
-      "url": "https://github.com/HelgeSverre/terminal/commit/b01de100add38cc839254776b2738ab0ecab8f84"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:14c880f298b016ae7aaa37fbd622d59778e92ba2",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T23:49:39.000+01:00",
-      "title": "Show link destinations on Command hover",
-      "url": "https://github.com/HelgeSverre/terminal/commit/14c880f298b016ae7aaa37fbd622d59778e92ba2"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:799cc5209539a944e79ace880b19e4125703920e",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-16T23:25:17.000+01:00",
-      "title": "Isolate release signing and exclude diagnostic launch modes",
-      "url": "https://github.com/HelgeSverre/terminal/commit/799cc5209539a944e79ace880b19e4125703920e"
     },
     {
       "id": "release:HelgeSverre/splash:463740504",
