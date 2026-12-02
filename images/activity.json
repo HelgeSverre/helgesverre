@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T00:40:23.270Z",
-  "since": "2026-11-18T00:40:23.270Z",
+  "fetchedAt": "2026-12-02T06:27:45.878Z",
+  "since": "2026-11-18T06:27:45.878Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:sema-lisp/zed-sema:f938f9155356cf203506e30ce125c4e7cf2f2633",
+      "kind": "commit",
+      "repo": "sema-lisp/zed-sema",
+      "at": "2026-12-02T02:25:31.000+01:00",
+      "title": "fix: remove the MCP context server and the theme file",
+      "url": "https://github.com/sema-lisp/zed-sema/commit/f938f9155356cf203506e30ce125c4e7cf2f2633"
+    },
+    {
+      "id": "pr:sema-lisp/zed-sema:5",
+      "kind": "merge",
+      "repo": "sema-lisp/zed-sema",
+      "at": "2026-12-02T01:26:18Z",
+      "title": "fix: remove the MCP context server and the theme file",
+      "url": "https://github.com/sema-lisp/zed-sema/pull/5"
+    },
     {
       "id": "commit:HelgeSverre/token:669ed3d5be2e8f0e2c85ec07ead9428781b76f80",
       "kind": "commit",
@@ -6611,94 +6627,6 @@
       "at": "2026-11-18T11:12:14.000+01:00",
       "title": "feat: rehearse updates signed, through Sparkle's windows and from the published feed; answer a repeated quit",
       "url": "https://github.com/HelgeSverre/terminal/commit/ddd1f8a5418555348ba55a0e275904cb7155f8fa"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2de1b9f9b72f9c2f90d40c02f64e6acfb22b0dd4",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-18T04:31:16.000+01:00",
-      "title": "Record GC and transaction controls for point-read load",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2de1b9f9b72f9c2f90d40c02f64e6acfb22b0dd4"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:268b78d0b5f2c711fb92980322cbe17cdc44ebf1",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-18T04:14:18.000+01:00",
-      "title": "Record spatial lookup before and after literal planning fix",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/268b78d0b5f2c711fb92980322cbe17cdc44ebf1"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:899d38db52e9722f96fae5f30fc364c91785a088",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-18T04:13:57.000+01:00",
-      "title": "Use connection WKT literals in spatial index plans",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/899d38db52e9722f96fae5f30fc364c91785a088"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:136c32b1c728162f82fe50661ed2c819ca08865f",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T04:03:24.000+01:00",
-      "title": "docs: record the Sparkle update rehearsal",
-      "url": "https://github.com/HelgeSverre/terminal/commit/136c32b1c728162f82fe50661ed2c819ca08865f"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ff65cda0ea68273b106759ac3e8a6365c5bbc295",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T03:59:26.000+01:00",
-      "title": "feat: rehearse a Sparkle update locally with running programs (just update-rehearsal)",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ff65cda0ea68273b106759ac3e8a6365c5bbc295"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:004e9c2dd5eaf314a9b86d3ae1a0de67bee0517b",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T03:01:11.000+01:00",
-      "title": "docs: record session handoff runs with real programs",
-      "url": "https://github.com/HelgeSverre/terminal/commit/004e9c2dd5eaf314a9b86d3ae1a0de67bee0517b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5b1a366f9f9aef8b482671f8ef76ee66e6ce81bd",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T02:57:27.000+01:00",
-      "title": "feat: gate session handoff behind a preference, hand off before a Sparkle relaunch, document and test it",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5b1a366f9f9aef8b482671f8ef76ee66e6ce81bd"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:4535e23814da15c6f9d533997eb2e4a0fff3c997",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T02:52:43.000+01:00",
-      "title": "fix: keep wrapped-row breaks, nested split ratios and settled sizes across a handoff",
-      "url": "https://github.com/HelgeSverre/terminal/commit/4535e23814da15c6f9d533997eb2e4a0fff3c997"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:dd2687dfc75a21ee9f785af7a9c88d633d69b920",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T02:41:54.000+01:00",
-      "title": "feat: hand running sessions to a keeper and adopt them at launch (experimental)",
-      "url": "https://github.com/HelgeSverre/terminal/commit/dd2687dfc75a21ee9f785af7a9c88d633d69b920"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:08ca903a12d71d8ab719f53ec4dfaa27a75ff971",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T02:29:40.000+01:00",
-      "title": "feat: let a session give up its child and another adopt it",
-      "url": "https://github.com/HelgeSverre/terminal/commit/08ca903a12d71d8ab719f53ec4dfaa27a75ff971"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:83de87ab9dad189b0c4a5587a15ed3d7b0af7914",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T02:26:03.000+01:00",
-      "title": "feat: capture and restore terminal state for process handoff",
-      "url": "https://github.com/HelgeSverre/terminal/commit/83de87ab9dad189b0c4a5587a15ed3d7b0af7914"
     },
     {
       "id": "release:HelgeSverre/token:465552183",
