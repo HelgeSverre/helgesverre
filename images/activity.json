@@ -1,9 +1,33 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T12:23:49.596Z",
-  "since": "2026-11-18T12:23:49.596Z",
+  "fetchedAt": "2026-12-02T18:21:21.235Z",
+  "since": "2026-11-18T18:21:21.235Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:3a727f64e74550ecaeaf770ab1aab971cb92c987",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T15:07:44.000+01:00",
+      "title": "docs: add quit confirmation to 0.6.8 changelog",
+      "url": "https://github.com/HelgeSverre/terminal/commit/3a727f64e74550ecaeaf770ab1aab971cb92c987"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:ceefa50ef4841d1bcb60db1a031cb49a03cf87a3",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T14:35:49.000+01:00",
+      "title": "feat: confirm before quitting with Command-Q",
+      "url": "https://github.com/HelgeSverre/terminal/commit/ceefa50ef4841d1bcb60db1a031cb49a03cf87a3"
+    },
+    {
+      "id": "commit:HelgeSverre/token:96d17dbf3f15edaa593cb3840d02f6ef798ff3ae",
+      "kind": "commit",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-02T13:55:30.000+01:00",
+      "title": "feat: draw indent guides by block depth",
+      "url": "https://github.com/HelgeSverre/token/commit/96d17dbf3f15edaa593cb3840d02f6ef798ff3ae"
+    },
     {
       "id": "commit:HelgeSverre/terminal:08f938edbdf9334527a89021136b92342d1223cd",
       "kind": "commit",
@@ -6669,14 +6693,6 @@
       "url": "https://github.com/HelgeSverre/homebrew-tap/commit/0dbe7edbccc51a60d528e82b73ebfd5422122076"
     },
     {
-      "id": "commit:HelgeSverre/helge-launcher:58897cf482afbd1b85e701870eb82a3ce90ace28",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T16:02:46.000+01:00",
-      "title": "Helge Launcher 0.1.0",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/58897cf482afbd1b85e701870eb82a3ce90ace28"
-    },
-    {
       "id": "release:HelgeSverre/terminal:465591426",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -6717,14 +6733,6 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
     },
     {
-      "id": "release:HelgeSverre/files:466129357",
-      "kind": "release",
-      "repo": "HelgeSverre/files",
-      "at": "2026-12-02T10:20:38Z",
-      "title": "v0.4.1",
-      "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
-    },
-    {
       "id": "release:HelgeSverre/token:465552183",
       "kind": "release",
       "repo": "HelgeSverre/token",
@@ -6739,6 +6747,14 @@
       "at": "2026-12-01T19:14:34Z",
       "title": "v0.7.0",
       "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.0"
+    },
+    {
+      "id": "release:HelgeSverre/files:466129357",
+      "kind": "release",
+      "repo": "HelgeSverre/files",
+      "at": "2026-12-02T10:20:38Z",
+      "title": "v0.4.1",
+      "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
     },
     {
       "id": "release:HelgeSverre/rust-vst3-host:465089444",
