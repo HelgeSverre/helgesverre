@@ -1,9 +1,73 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T06:27:45.878Z",
-  "since": "2026-11-18T06:27:45.878Z",
+  "fetchedAt": "2026-12-02T12:23:49.596Z",
+  "since": "2026-11-18T12:23:49.596Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:08f938edbdf9334527a89021136b92342d1223cd",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T13:10:35.000+01:00",
+      "title": "docs: add 0.6.8 Sixel changelog",
+      "url": "https://github.com/HelgeSverre/terminal/commit/08f938edbdf9334527a89021136b92342d1223cd"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:baabcbadec9f271f278ab4d752c97ca0d44ac37b",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T11:34:36.000+01:00",
+      "title": "docs: record SIXEL conformance decisions",
+      "url": "https://github.com/HelgeSverre/terminal/commit/baabcbadec9f271f278ab4d752c97ca0d44ac37b"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:d56693babba957e1d7e8570159bc55a8ebfb1bc6",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T11:34:18.000+01:00",
+      "title": "fix: use sixel register 0 for opaque backgrounds",
+      "url": "https://github.com/HelgeSverre/terminal/commit/d56693babba957e1d7e8570159bc55a8ebfb1bc6"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:452d23bd4f0aaab6a1ddafef38bcf127fb2863b6",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T11:28:04.000+01:00",
+      "title": "test: cover sixel macro aspects and P2 background selector",
+      "url": "https://github.com/HelgeSverre/terminal/commit/452d23bd4f0aaab6a1ddafef38bcf127fb2863b6"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:d20bba83a54ddeea5785cb50fafa7e0c5e5fcc3d",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T11:23:23.000+01:00",
+      "title": "feat: support sixel private color register mode",
+      "url": "https://github.com/HelgeSverre/terminal/commit/d20bba83a54ddeea5785cb50fafa7e0c5e5fcc3d"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:0780baa6f8add619985810c394d8980ac8e883fb",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T11:19:32.000+01:00",
+      "title": "fix: cancel sixel repeat across band controls",
+      "url": "https://github.com/HelgeSverre/terminal/commit/0780baa6f8add619985810c394d8980ac8e883fb"
+    },
+    {
+      "id": "commit:HelgeSverre/files:7b8a84b29569b2447e88c250021805601d7c69ce",
+      "kind": "commit",
+      "repo": "HelgeSverre/files",
+      "at": "2026-12-02T11:15:32.000+01:00",
+      "title": "Bump version to 0.4.1",
+      "url": "https://github.com/HelgeSverre/files/commit/7b8a84b29569b2447e88c250021805601d7c69ce"
+    },
+    {
+      "id": "commit:HelgeSverre/files:c9751f73e4e2e568e6d37b4e89c631e99b39d8ba",
+      "kind": "commit",
+      "repo": "HelgeSverre/files",
+      "at": "2026-12-02T11:15:31.000+01:00",
+      "title": "Fix Windows executable markers and symlink targets",
+      "url": "https://github.com/HelgeSverre/files/commit/c9751f73e4e2e568e6d37b4e89c631e99b39d8ba"
+    },
     {
       "id": "commit:sema-lisp/zed-sema:f938f9155356cf203506e30ce125c4e7cf2f2633",
       "kind": "commit",
@@ -6613,38 +6677,6 @@
       "url": "https://github.com/HelgeSverre/helge-launcher/commit/58897cf482afbd1b85e701870eb82a3ce90ace28"
     },
     {
-      "id": "commit:HelgeSverre/terminal:cf8e754251f2ad544f25a46c5da8c89f4b81ff66",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T11:15:50.000+01:00",
-      "title": "docs: record signed, windowed and published-feed update rehearsals",
-      "url": "https://github.com/HelgeSverre/terminal/commit/cf8e754251f2ad544f25a46c5da8c89f4b81ff66"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ddd1f8a5418555348ba55a0e275904cb7155f8fa",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T11:12:14.000+01:00",
-      "title": "feat: rehearse updates signed, through Sparkle's windows and from the published feed; answer a repeated quit",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ddd1f8a5418555348ba55a0e275904cb7155f8fa"
-    },
-    {
-      "id": "release:HelgeSverre/token:465552183",
-      "kind": "release",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T22:39:54Z",
-      "title": "v0.7.1",
-      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.1"
-    },
-    {
-      "id": "release:HelgeSverre/token:465293315",
-      "kind": "release",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T19:14:34Z",
-      "title": "v0.7.0",
-      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.0"
-    },
-    {
       "id": "release:HelgeSverre/terminal:465591426",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -6683,6 +6715,30 @@
       "at": "2026-11-20T00:44:17Z",
       "title": "v0.6.3",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
+    },
+    {
+      "id": "release:HelgeSverre/files:466129357",
+      "kind": "release",
+      "repo": "HelgeSverre/files",
+      "at": "2026-12-02T10:20:38Z",
+      "title": "v0.4.1",
+      "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
+    },
+    {
+      "id": "release:HelgeSverre/token:465552183",
+      "kind": "release",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T22:39:54Z",
+      "title": "v0.7.1",
+      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.1"
+    },
+    {
+      "id": "release:HelgeSverre/token:465293315",
+      "kind": "release",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T19:14:34Z",
+      "title": "v0.7.0",
+      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.0"
     },
     {
       "id": "release:HelgeSverre/rust-vst3-host:465089444",
