@@ -1,9 +1,121 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-01T18:20:27.769Z",
-  "since": "2026-11-17T18:20:27.769Z",
+  "fetchedAt": "2026-12-02T00:40:23.270Z",
+  "since": "2026-11-18T00:40:23.270Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/token:669ed3d5be2e8f0e2c85ec07ead9428781b76f80",
+      "kind": "commit",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T23:57:30.000+01:00",
+      "title": "docs(website): generate the Keybindings page from keymap.yaml",
+      "url": "https://github.com/HelgeSverre/token/commit/669ed3d5be2e8f0e2c85ec07ead9428781b76f80"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:286969004d4db45e028a8e63f8c23ca09d77db4d",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-01T23:39:50.000+01:00",
+      "title": "Prepare release 0.6.7",
+      "url": "https://github.com/HelgeSverre/terminal/commit/286969004d4db45e028a8e63f8c23ca09d77db4d"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:8a71de7069a6bbd2c66f91f900329069bd223946",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-01T23:31:44.000+01:00",
+      "title": "fix: continue scrolled rows into the space below the last whole row",
+      "url": "https://github.com/HelgeSverre/terminal/commit/8a71de7069a6bbd2c66f91f900329069bd223946"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:fc2941fcc74e219159c69eda70f111e0aa8d3202",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-01T23:20:25.000+01:00",
+      "title": "fix: keep rows in place while a row-crossing scroll awaits its snapshot",
+      "url": "https://github.com/HelgeSverre/terminal/commit/fc2941fcc74e219159c69eda70f111e0aa8d3202"
+    },
+    {
+      "id": "commit:HelgeSverre/token:b2b4e9532973ea2305837cd8031c1a5c4fc15d6b",
+      "kind": "commit",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T23:16:19.000+01:00",
+      "title": "fix: create the preview web context with the first webview",
+      "url": "https://github.com/HelgeSverre/token/commit/b2b4e9532973ea2305837cd8031c1a5c4fc15d6b"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:36182ed6470b58c47a37d58243c7e2f59f629c5a",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-01T23:15:43.000+01:00",
+      "title": "Add one-time Full Disk Access prompt and Settings entry",
+      "url": "https://github.com/HelgeSverre/terminal/commit/36182ed6470b58c47a37d58243c7e2f59f629c5a"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:ec6d99a4e414655a2f2544009f8dafdf4d8e051c",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-01T23:15:33.000Z",
+      "title": "Update Helge Terminal to v0.6.7",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/ec6d99a4e414655a2f2544009f8dafdf4d8e051c"
+    },
+    {
+      "id": "commit:HelgeSverre/token:f6d6b8669ff450198655c0092a31b549d56014d4",
+      "kind": "commit",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T23:08:26.000+01:00",
+      "title": "feat: read-only and single-file windows; fix BOM handling, WebView2 profile and CSV grid memory",
+      "url": "https://github.com/HelgeSverre/token/commit/f6d6b8669ff450198655c0092a31b549d56014d4"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:6eac6dab5549e0a3a6b873daf14e980a24662174",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T22:08:55.000+01:00",
+      "title": "Clean up tinyagent-cobol: EVALUATE TRUE, debug-prompt agent, delegate quote truncation",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/6eac6dab5549e0a3a6b873daf14e980a24662174"
+    },
+    {
+      "id": "commit:HelgeSverre/converse-teams:2254a9a045142eb8bb8b02559df8e0f2b708c9d6",
+      "kind": "commit",
+      "repo": "HelgeSverre/converse-teams",
+      "at": "2026-12-01T22:06:08.000+01:00",
+      "title": "Add images, user and channel lookup, and Graph history",
+      "url": "https://github.com/HelgeSverre/converse-teams/commit/2254a9a045142eb8bb8b02559df8e0f2b708c9d6"
+    },
+    {
+      "id": "commit:HelgeSverre/converse-teams:738a42cff72b1b9ef9a0a06d3b19f10981993425",
+      "kind": "commit",
+      "repo": "HelgeSverre/converse-teams",
+      "at": "2026-12-01T20:07:49.000+01:00",
+      "title": "Add Microsoft Teams driver for Laravel Converse",
+      "url": "https://github.com/HelgeSverre/converse-teams/commit/738a42cff72b1b9ef9a0a06d3b19f10981993425"
+    },
+    {
+      "id": "commit:HelgeSverre/token:7d60b783a87bb292d0e079d7cd0c458e8796a377",
+      "kind": "commit",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T20:05:38.000+01:00",
+      "title": "refactor!: remove the native UI gallery and the controls only it used",
+      "url": "https://github.com/HelgeSverre/token/commit/7d60b783a87bb292d0e079d7cd0c458e8796a377"
+    },
+    {
+      "id": "commit:HelgeSverre/token:0ec24b5eb83f44dda509512a68429383fcdd1e1f",
+      "kind": "commit",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T19:49:05.000+01:00",
+      "title": "fix(ci): build Apple Silicon release artifacts on macos-latest",
+      "url": "https://github.com/HelgeSverre/token/commit/0ec24b5eb83f44dda509512a68429383fcdd1e1f"
+    },
+    {
+      "id": "commit:HelgeSverre/tinyagents:c765156120322ae955ec2ebb76ffe65065ce17cc",
+      "kind": "commit",
+      "repo": "HelgeSverre/tinyagents",
+      "at": "2026-12-01T19:32:47.000+01:00",
+      "title": "Add COBOL track (tinyagent-cobol, steps 1-8)",
+      "url": "https://github.com/HelgeSverre/tinyagents/commit/c765156120322ae955ec2ebb76ffe65065ce17cc"
+    },
     {
       "id": "commit:HelgeSverre/token:60594a0f5683f8c79e24bf9d53129971345052cb",
       "kind": "commit",
@@ -6589,580 +6701,60 @@
       "url": "https://github.com/HelgeSverre/terminal/commit/83de87ab9dad189b0c4a5587a15ed3d7b0af7914"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:b5bf78417fdf20652f205ff24bf4c9f515f59e9a",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-18T00:42:27.000+01:00",
-      "title": "Record native MySQL latency and throughput comparison",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b5bf78417fdf20652f205ff24bf4c9f515f59e9a"
+      "id": "release:HelgeSverre/token:465552183",
+      "kind": "release",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T22:39:54Z",
+      "title": "v0.7.1",
+      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.1"
     },
     {
-      "id": "commit:HelgeSverre/terminal:37343b67a1928303ae348d90207a117931569ba5",
-      "kind": "commit",
+      "id": "release:HelgeSverre/token:465293315",
+      "kind": "release",
+      "repo": "HelgeSverre/token",
+      "at": "2026-12-01T19:14:34Z",
+      "title": "v0.7.0",
+      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.0"
+    },
+    {
+      "id": "release:HelgeSverre/terminal:465591426",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T00:23:38.000+01:00",
-      "title": "docs: record removed title reports and queued download offers",
-      "url": "https://github.com/HelgeSverre/terminal/commit/37343b67a1928303ae348d90207a117931569ba5"
+      "at": "2026-12-01T23:15:31Z",
+      "title": "v0.6.7",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.7"
     },
     {
-      "id": "commit:HelgeSverre/terminal:c9b2eca4a63369e8277709512f883e0c9d14e58a",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:463247949",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T00:23:11.000+01:00",
-      "title": "feat: stop reporting titles back to programs and queue download offers per pane",
-      "url": "https://github.com/HelgeSverre/terminal/commit/c9b2eca4a63369e8277709512f883e0c9d14e58a"
+      "at": "2026-11-30T11:02:10Z",
+      "title": "v0.6.6",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.6"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:316b0292493664e56679f79223dbfc6ace5667ac",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-18T00:12:42.000+01:00",
-      "title": "Share geographic ring edge contact checks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/316b0292493664e56679f79223dbfc6ace5667ac"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:d20c7486ba21cf723045e84156861811320a5cf5",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:459517235",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T00:10:34.000+01:00",
-      "title": "docs: record 473 conformance passes and extend the 0.6.2 release notes",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d20c7486ba21cf723045e84156861811320a5cf5"
+      "at": "2026-11-26T14:23:40Z",
+      "title": "v0.6.5",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
     },
     {
-      "id": "commit:HelgeSverre/terminal:25d3add7677f002d63c928ee4d89d812a6a2e7a3",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:454323058",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-18T00:09:46.000+01:00",
-      "title": "feat: report permanently reset for DECRQM modes that can never be set",
-      "url": "https://github.com/HelgeSverre/terminal/commit/25d3add7677f002d63c928ee4d89d812a6a2e7a3"
+      "at": "2026-11-22T09:05:44Z",
+      "title": "v0.6.4",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.4"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:98867972324b368937e60f3028b02f33a784bf1d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T23:51:55.000+01:00",
-      "title": "Reuse validated geographic polygon boundaries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/98867972324b368937e60f3028b02f33a784bf1d"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:d689f75207a1887a32bbe9da8c41e1cde3e733bc",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-17T23:48:30.000Z",
-      "title": "Update Helge Terminal to v0.6.2",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/d689f75207a1887a32bbe9da8c41e1cde3e733bc"
-    },
-    {
-      "id": "commit:HelgeSverre/jaguar:7d3e913b9d5c39aa2b76205dad4265a9f94a05b1",
-      "kind": "commit",
-      "repo": "HelgeSverre/jaguar",
-      "at": "2026-11-17T23:15:20.000+01:00",
-      "title": "Add configurable gamepad support and legacy Xbox USB setup",
-      "url": "https://github.com/HelgeSverre/jaguar/commit/7d3e913b9d5c39aa2b76205dad4265a9f94a05b1"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9f4a2a0bd87075e7e9981dc6e45e0907e4f0f383",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T22:46:11.000+01:00",
-      "title": "Release Fsdb 0.1.9",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9f4a2a0bd87075e7e9981dc6e45e0907e4f0f383"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:fa9bdabaf10a3ccd1fbd833b3e69c39a21552de0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T22:31:59.000+01:00",
-      "title": "Avoid temporary collections in indexed key comparison",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/fa9bdabaf10a3ccd1fbd833b3e69c39a21552de0"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:8bbdb61459e32ec17069215589da06ab5b8cd961",
-      "kind": "commit",
+      "id": "release:HelgeSverre/terminal:452124423",
+      "kind": "release",
       "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:29:20.000+01:00",
-      "title": "docs: reconcile status, protocol and conformance pages with the verified tip",
-      "url": "https://github.com/HelgeSverre/terminal/commit/8bbdb61459e32ec17069215589da06ab5b8cd961"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:14406efa941a18cfc0bacc38f7eb67541845bdc6",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T22:28:23.000+01:00",
-      "title": "Correct resolved geographic validity status in gap summary",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/14406efa941a18cfc0bacc38f7eb67541845bdc6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:71b2d9f7faec38ec3385d5a894d0574e81c927e1",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:24:54.000+01:00",
-      "title": "test: protect 460 verified conformance cases",
-      "url": "https://github.com/HelgeSverre/terminal/commit/71b2d9f7faec38ec3385d5a894d0574e81c927e1"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:556aa5182a118126d3194a8ed2a99e6cc48d1b84",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:23:07.000+01:00",
-      "title": "docs: correct stale automation, usage, terminfo, recovery and index statements",
-      "url": "https://github.com/HelgeSverre/terminal/commit/556aa5182a118126d3194a8ed2a99e6cc48d1b84"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fb5820fa66f0247eef8f902b61b53dd283383263",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:21:39.000+01:00",
-      "title": "fix: retry frames dropped for a stale drawable and keep scroll requests under output",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fb5820fa66f0247eef8f902b61b53dd283383263"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:056da0d432916b0d7eaacc5a977f1fd2fb68ea0e",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:15:23.000+01:00",
-      "title": "feat: add regex counted repetition and shorthand classes; fix search edge cases",
-      "url": "https://github.com/HelgeSverre/terminal/commit/056da0d432916b0d7eaacc5a977f1fd2fb68ea0e"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:8fadf98dbec60cab29d3491ba74c4d085455770c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T22:10:18.000+01:00",
-      "title": "Validate geographic polygons with holes and multipart interiors",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/8fadf98dbec60cab29d3491ba74c4d085455770c"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:e0040baedc9efc5944eda00ff91f440beaae3a82",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:08:40.000+01:00",
-      "title": "fix: keep command navigation across reflow and answer absent-hardware status reports",
-      "url": "https://github.com/HelgeSverre/terminal/commit/e0040baedc9efc5944eda00ff91f440beaae3a82"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:0a161303430586742c3468b45cc4f9169f4b0ba1",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:01:39.000+01:00",
-      "title": "fix: save recovery state under steady output and keep resume offers across saves",
-      "url": "https://github.com/HelgeSverre/terminal/commit/0a161303430586742c3468b45cc4f9169f4b0ba1"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:9ae695837ee6a7dfcc6705c7cd2134cadab2fa38",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T22:00:03.000+01:00",
-      "title": "refactor: split main.swift and build the menu bar from one shortcut table",
-      "url": "https://github.com/HelgeSverre/terminal/commit/9ae695837ee6a7dfcc6705c7cd2134cadab2fa38"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:224e65499f695bf54c67eb08cdbc2132da616228",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T21:55:51.000+01:00",
-      "title": "fix: accept partial desktop configurations and keep profile directories on split",
-      "url": "https://github.com/HelgeSverre/terminal/commit/224e65499f695bf54c67eb08cdbc2132da616228"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c0e707ba4c8814a4cb276439d8be063c401ff6ed",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T21:34:27.000+01:00",
-      "title": "Add adversarial geographic polygon validity oracle corpus",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c0e707ba4c8814a4cb276439d8be063c401ff6ed"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d59b43800046c9390d5c4cf8a444f0f4809fdae2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T21:14:52.000+01:00",
-      "title": "Match geographic long-edge crossings with Sjöberg intersection",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d59b43800046c9390d5c4cf8a444f0f4809fdae2"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:cbb5fb6ee4f7ea7e30565b344f2fe9b4ceaf0f0d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:56:16.000+01:00",
-      "title": "docs: record sanitizer fix and hosted validation findings",
-      "url": "https://github.com/HelgeSverre/terminal/commit/cbb5fb6ee4f7ea7e30565b344f2fe9b4ceaf0f0d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:648a83c3584c197955d969facbb2dfed8359e5f3",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:54:46.000+01:00",
-      "title": "fix: isolate standalone sanitizer probes from embedding wrappers",
-      "url": "https://github.com/HelgeSverre/terminal/commit/648a83c3584c197955d969facbb2dfed8359e5f3"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d809cb0bf360aebd1ea631309f777f96aae49637",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T20:54:43.000+01:00",
-      "title": "Trace long-edge geographic intersection strategy against MySQL",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d809cb0bf360aebd1ea631309f777f96aae49637"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:df3f951630162253c9e8145ea1380ea6f7bd687f",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:47:28.000+01:00",
-      "title": "docs: record passing final gap implementation checks",
-      "url": "https://github.com/HelgeSverre/terminal/commit/df3f951630162253c9e8145ea1380ea6f7bd687f"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5d46b0171436527b969ff62777ca0dc5621ea5e4",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:28:14.000+01:00",
-      "title": "docs: record integrated gap work and verified runtime evidence",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5d46b0171436527b969ff62777ca0dc5621ea5e4"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:129ca48977448cde26bdef52e5cf46f57059d063",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:15:06.000+01:00",
-      "title": "fix: keep child arguments out of recovery state configuration",
-      "url": "https://github.com/HelgeSverre/terminal/commit/129ca48977448cde26bdef52e5cf46f57059d063"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:3caff843f0b823cb9a02742de88fe17f78a81473",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:14:55.000+01:00",
-      "title": "Disambiguate UIKit find next action selector",
-      "url": "https://github.com/HelgeSverre/terminal/commit/3caff843f0b823cb9a02742de88fe17f78a81473"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ac19dfd477bfe93335581d220a0408ed248a8d73",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:14:55.000+01:00",
-      "title": "Filter command-owned paths from synthetic startup document requests",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ac19dfd477bfe93335581d220a0408ed248a8d73"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:224f8aee00e8f39f79e95ca76f7dc4e94794c51b",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:13:07.000+01:00",
-      "title": "test: protect 447 verified conformance cases",
-      "url": "https://github.com/HelgeSverre/terminal/commit/224f8aee00e8f39f79e95ca76f7dc4e94794c51b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:b9456246222a1983abe45c5bc7b9bea6aa225e22",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:05:00.000+01:00",
-      "title": "test: select modern reverse-wrap conformance expectations",
-      "url": "https://github.com/HelgeSverre/terminal/commit/b9456246222a1983abe45c5bc7b9bea6aa225e22"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:306a5926920f361642d2ee56da07640a8190e5c1",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:00:15.000+01:00",
-      "title": "Clear erased wrap connections and support curses tab mode",
-      "url": "https://github.com/HelgeSverre/terminal/commit/306a5926920f361642d2ee56da07640a8190e5c1"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:3df67f69715d3137d33b6ff322a34b650c5d9c01",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T20:00:15.000+01:00",
-      "title": "Draw text decorations after glyph coverage",
-      "url": "https://github.com/HelgeSverre/terminal/commit/3df67f69715d3137d33b6ff322a34b650c5d9c01"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:e3e89fbe2903d690699014b74cd19e3256a7b532",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:59:28.000+01:00",
-      "title": "Document protocol conformance failure dispositions",
-      "url": "https://github.com/HelgeSverre/terminal/commit/e3e89fbe2903d690699014b74cd19e3256a7b532"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5da3cb5242e058888335b2c8de4b38daaf1e97e4",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:55:01.000+01:00",
-      "title": "Restore mixed title stack entries and align conformance colors",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5da3cb5242e058888335b2c8de4b38daaf1e97e4"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5b66360911f8d2cf6dd11e2adead5231ca32bf25",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:55:01.000+01:00",
-      "title": "Index before returning when executing next line",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5b66360911f8d2cf6dd11e2adead5231ca32bf25"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:06b530697449d60a103cdf6a9397fa28408e37ab",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:55:01.000+01:00",
-      "title": "Reset alignment margins and ISO erasure protection",
-      "url": "https://github.com/HelgeSverre/terminal/commit/06b530697449d60a103cdf6a9397fa28408e37ab"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f3457678579f970ae96a3d3283d46772da5f7581",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:55:01.000+01:00",
-      "title": "Evaluate mutating composition test calls before expectations",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f3457678579f970ae96a3d3283d46772da5f7581"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:7a3cd811e13b0aff942ddb1059c4103521637f7f",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:50:56.000+01:00",
-      "title": "Fix graphics test identity and Darwin shared-memory ABI",
-      "url": "https://github.com/HelgeSverre/terminal/commit/7a3cd811e13b0aff942ddb1059c4103521637f7f"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f223b2530927d96bd4171b8f6f7005594c51ae76",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:50:56.000+01:00",
-      "title": "Preserve pinned viewport intent when erasing saved lines",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f223b2530927d96bd4171b8f6f7005594c51ae76"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a38bb06beea1c2d1ed9693bb5762240290780937",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:50:56.000+01:00",
-      "title": "Reveal matched content instead of neighboring search proof rows",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a38bb06beea1c2d1ed9693bb5762240290780937"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:0a928a47f8c345379b04f936d8c4248be7ef3686",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:50:56.000+01:00",
-      "title": "Update protocol and historical capacity test fixtures",
-      "url": "https://github.com/HelgeSverre/terminal/commit/0a928a47f8c345379b04f936d8c4248be7ef3686"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:db12c7a16c177ab38166f41f2dbe12d081c29e20",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:50:56.000+01:00",
-      "title": "test: gate all shared-heap Metal suites through the driver probe",
-      "url": "https://github.com/HelgeSverre/terminal/commit/db12c7a16c177ab38166f41f2dbe12d081c29e20"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:e0f79b34e596a8632d2da58a40437e7eefab174c",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:48:45.000+01:00",
-      "title": "docs: reconcile live status with integrated gap implementations",
-      "url": "https://github.com/HelgeSverre/terminal/commit/e0f79b34e596a8632d2da58a40437e7eefab174c"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:58e3dd6a7c11fd9e5870f2870de5f41b199f39bf",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:48:45.000+01:00",
-      "title": "Reject composition replacements inside UTF-16 surrogate pairs",
-      "url": "https://github.com/HelgeSverre/terminal/commit/58e3dd6a7c11fd9e5870f2870de5f41b199f39bf"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:798da18585bd5d048bd6fddea6e2971d4604dc13",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:48:45.000+01:00",
-      "title": "Invalidate queued download deliveries when the terminal resets",
-      "url": "https://github.com/HelgeSverre/terminal/commit/798da18585bd5d048bd6fddea6e2971d4604dc13"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:7f1c2502ff4bffd53826d57f9172b090808a6e25",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:50.000+01:00",
-      "title": "docs: explain explicit development package mode",
-      "url": "https://github.com/HelgeSverre/terminal/commit/7f1c2502ff4bffd53826d57f9172b090808a6e25"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:0fe942ddf8835af9932d790dfce93b353d141af7",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:50.000+01:00",
-      "title": "Reserve fixed menu shortcuts when validating desktop actions",
-      "url": "https://github.com/HelgeSverre/terminal/commit/0fe942ddf8835af9932d790dfce93b353d141af7"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a1d35cfc75857fc4aa30790c0f30df6ea1ef94df",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:39.000+01:00",
-      "title": "Preserve UIKit preedit on output and keep blank terminals accessible",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a1d35cfc75857fc4aa30790c0f30df6ea1ef94df"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:881bdc7f51a66e6a3e069e2b549ca96e9d73dc59",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:39.000+01:00",
-      "title": "Offer terminal downloads through explicit bounded user saves",
-      "url": "https://github.com/HelgeSverre/terminal/commit/881bdc7f51a66e6a3e069e2b549ca96e9d73dc59"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:d392945295161c54a1ead463b395adae75074ea7",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:29.000+01:00",
-      "title": "Document explicit download ownership and save boundaries",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d392945295161c54a1ead463b395adae75074ea7"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ab5551ec283652252c924514700f675d6f0cbb71",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:29.000+01:00",
-      "title": "Offer bounded OSC 1337 downloads as explicit data requests",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ab5551ec283652252c924514700f675d6f0cbb71"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:830adc527f61b2ee815f2065fc378d005379c189",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:19.000+01:00",
-      "title": "Cover recovery checksum privacy and concurrent capture lifecycle",
-      "url": "https://github.com/HelgeSverre/terminal/commit/830adc527f61b2ee815f2065fc378d005379c189"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:7eef3635d2839411ec3811640ed81630c141987b",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:43:19.000+01:00",
-      "title": "Preserve complete saved terminal state across clear and reset",
-      "url": "https://github.com/HelgeSverre/terminal/commit/7eef3635d2839411ec3811640ed81630c141987b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:8f9f2355352d365ee958e7253bebf1d9e275fe0f",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:40:32.000+01:00",
-      "title": "Keep recovery checkpoint completion and retries live during concurrent reads",
-      "url": "https://github.com/HelgeSverre/terminal/commit/8f9f2355352d365ee958e7253bebf1d9e275fe0f"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:efcdc25dcfd3bc4ff8217302ef631aad17dfcb8c",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:40:17.000+01:00",
-      "title": "Preserve OSC 8 anchor identities through reflow and activation",
-      "url": "https://github.com/HelgeSverre/terminal/commit/efcdc25dcfd3bc4ff8217302ef631aad17dfcb8c"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f42be8e980f5a3e5892e4bc1a24fc87b0272fcc8",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:39:58.000+01:00",
-      "title": "test: evaluate mutating input and recovery assertions before macros",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f42be8e980f5a3e5892e4bc1a24fc87b0272fcc8"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1d8cb5a39ea5224d5539d72a04a2a39ea2deeeea",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:38:05.000+01:00",
-      "title": "Preserve the locked running sentinel across interrupted metadata writes",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1d8cb5a39ea5224d5539d72a04a2a39ea2deeeea"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fc400e7822c56dffec11a03512722341a30be709",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:37:57.000+01:00",
-      "title": "Offer data-driven agent recovery only after an explicit resume action",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fc400e7822c56dffec11a03512722341a30be709"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:30a53506f187d0c51ed3729b8b403ba114ef9022",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:37:42.000+01:00",
-      "title": "test: correct optional readiness and mutating bell assertions",
-      "url": "https://github.com/HelgeSverre/terminal/commit/30a53506f187d0c51ed3729b8b403ba114ef9022"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:8ad0ec2527172accc9ecaf303a394dfc56f1bfb6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:34:12.000+01:00",
-      "title": "Read scripted directory state on the Cocoa scripting main actor",
-      "url": "https://github.com/HelgeSverre/terminal/commit/8ad0ec2527172accc9ecaf303a394dfc56f1bfb6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f04ea3a1cb3145c8b419f99145304217195da8a0",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:32:20.000+01:00",
-      "title": "Resolve merged mouse handler and embedding command arguments",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f04ea3a1cb3145c8b419f99145304217195da8a0"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5da697e30ad427fc53f6e1d6d714adae02a34213",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:32:20.000+01:00",
-      "title": "Reject FIFO recovery files without blocking startup",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5da697e30ad427fc53f6e1d6d714adae02a34213"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:4e11744c6a5c805510894f7bc93662cf6e46a272",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:32:20.000+01:00",
-      "title": "Include the active hit in headless all-match highlights",
-      "url": "https://github.com/HelgeSverre/terminal/commit/4e11744c6a5c805510894f7bc93662cf6e46a272"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:3f142c62b88e995f7139c6ad75755453f3a2aee9",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:32:20.000+01:00",
-      "title": "Seed recovered history after measuring the first terminal grid",
-      "url": "https://github.com/HelgeSverre/terminal/commit/3f142c62b88e995f7139c6ad75755453f3a2aee9"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:b3719d6e49847a41b719960f19c95e8276b7054c",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:30:50.000+01:00",
-      "title": "Separate parser escape mutation from scalar folding",
-      "url": "https://github.com/HelgeSverre/terminal/commit/b3719d6e49847a41b719960f19c95e8276b7054c"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f7ecfb0d39cdda8f21521f134ab8ae4d7e4c9a22",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:30:26.000+01:00",
-      "title": "Support grouped bounded regex with leftmost longest matching",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f7ecfb0d39cdda8f21521f134ab8ae4d7e4c9a22"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:41636981077317de781d22ea974d60830cb5f9d3",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:30:26.000+01:00",
-      "title": "Import Core Animation for the pane bell outline",
-      "url": "https://github.com/HelgeSverre/terminal/commit/41636981077317de781d22ea974d60830cb5f9d3"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:106a87b4b00dce7fe98d35dda10f835c3055df8e",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T19:30:26.000+01:00",
-      "title": "Keep recovery launches independent of configured command profiles",
-      "url": "https://github.com/HelgeSverre/terminal/commit/106a87b4b00dce7fe98d35dda10f835c3055df8e"
+      "at": "2026-11-20T00:44:17Z",
+      "title": "v0.6.3",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
     },
     {
       "id": "release:HelgeSverre/rust-vst3-host:465089444",
@@ -7213,46 +6805,6 @@
       "url": "https://github.com/HelgeSverre/ardvark/releases/tag/v0.7.1"
     },
     {
-      "id": "release:HelgeSverre/terminal:463247949",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-30T11:02:10Z",
-      "title": "v0.6.6",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.6"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:459517235",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:23:40Z",
-      "title": "v0.6.5",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:454323058",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-22T09:05:44Z",
-      "title": "v0.6.4",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.4"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:452124423",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T00:44:17Z",
-      "title": "v0.6.3",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:449339028",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-17T23:48:29Z",
-      "title": "v0.6.2",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.2"
-    },
-    {
       "id": "release:sema-lisp/sema:463196272",
       "kind": "release",
       "repo": "sema-lisp/sema",
@@ -7267,14 +6819,6 @@
       "at": "2026-11-27T12:11:15Z",
       "title": "v2.0.1",
       "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
-    },
-    {
-      "id": "release:HelgeSverre/fsdb:449236333",
-      "kind": "release",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-17T21:46:17Z",
-      "title": "v0.1.9",
-      "url": "https://github.com/HelgeSverre/fsdb/releases/tag/v0.1.9"
     },
     {
       "id": "release:HelgeSverre/speak:460632665",
