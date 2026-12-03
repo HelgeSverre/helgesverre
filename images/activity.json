@@ -1,9 +1,17 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-03T06:28:48.092Z",
-  "since": "2026-11-19T06:28:48.092Z",
+  "fetchedAt": "2026-12-03T12:24:40.066Z",
+  "since": "2026-11-19T12:24:40.066Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/fence:ca61c2e2047ca88931893b380e7d52461015a8e5",
+      "kind": "commit",
+      "repo": "HelgeSverre/fence",
+      "at": "2026-12-03T13:14:16.000+01:00",
+      "title": "chore: bump dependencies within their current ranges",
+      "url": "https://github.com/HelgeSverre/fence/commit/ca61c2e2047ca88931893b380e7d52461015a8e5"
+    },
     {
       "id": "commit:HelgeSverre/terminal:5db8acb81fc7fb84b0f8f1c57ec39b76f3ec6656",
       "kind": "commit",
@@ -6347,62 +6355,6 @@
       "at": "2026-11-20T00:44:19.000Z",
       "title": "Update Helge Terminal to v0.6.3",
       "url": "https://github.com/HelgeSverre/homebrew-tap/commit/3216a89b3e025c3e3ff533611d4fd76dfa0bc56d"
-    },
-    {
-      "id": "commit:HelgeSverre/busted:306e2a35697de4506e836475e430ecf0cbff694d",
-      "kind": "commit",
-      "repo": "HelgeSverre/busted",
-      "at": "2026-11-19T11:52:21.000+01:00",
-      "title": "Add README and MIT license",
-      "url": "https://github.com/HelgeSverre/busted/commit/306e2a35697de4506e836475e430ecf0cbff694d"
-    },
-    {
-      "id": "commit:HelgeSverre/mizzle:4462e0f66b60689b0003a19b1f79f0b25aa67b6d",
-      "kind": "commit",
-      "repo": "HelgeSverre/mizzle",
-      "at": "2026-11-19T11:52:19.000+01:00",
-      "title": "Add README and MIT license",
-      "url": "https://github.com/HelgeSverre/mizzle/commit/4462e0f66b60689b0003a19b1f79f0b25aa67b6d"
-    },
-    {
-      "id": "commit:HelgeSverre/busted:3db4ff2f8892b91e94e26fabbd05470487143c53",
-      "kind": "commit",
-      "repo": "HelgeSverre/busted",
-      "at": "2026-11-19T11:47:19.000+01:00",
-      "title": "Initial commit",
-      "url": "https://github.com/HelgeSverre/busted/commit/3db4ff2f8892b91e94e26fabbd05470487143c53"
-    },
-    {
-      "id": "commit:HelgeSverre/mizzle:acd833d70c580f00af5c557bc348e07a9ea4b886",
-      "kind": "commit",
-      "repo": "HelgeSverre/mizzle",
-      "at": "2026-11-19T11:47:11.000+01:00",
-      "title": "Initial commit",
-      "url": "https://github.com/HelgeSverre/mizzle/commit/acd833d70c580f00af5c557bc348e07a9ea4b886"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:209ea47855697a72274cd23a36e0f8938cc6ee47",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-19T10:17:16.000+01:00",
-      "title": "Site: a formula or cask that won't parse no longer blocks the deploy",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/209ea47855697a72274cd23a36e0f8938cc6ee47"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:08c242355534d4988e1a9c66312ea5f5e23009b5",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-19T09:37:46.000+01:00",
-      "title": "docs: describe process identity, the settle signal and a lost handoff",
-      "url": "https://github.com/HelgeSverre/terminal/commit/08c242355534d4988e1a9c66312ea5f5e23009b5"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fa58d3d415a4c8207f37e01479fda93a3f186732",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-19T09:35:19.000+01:00",
-      "title": "fix: tell an adopted child from a later process with its number; settle adopted sizes on the app's word; end a keeper nothing will claim",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fa58d3d415a4c8207f37e01479fda93a3f186732"
     },
     {
       "id": "release:HelgeSverre/terminal:466888085",
