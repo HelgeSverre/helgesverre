@@ -1,9 +1,41 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T18:21:21.235Z",
-  "since": "2026-11-18T18:21:21.235Z",
+  "fetchedAt": "2026-12-03T06:28:48.092Z",
+  "since": "2026-11-19T06:28:48.092Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:5db8acb81fc7fb84b0f8f1c57ec39b76f3ec6656",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T23:34:55.000+01:00",
+      "title": "Keep sessions after explicitly quitting the app",
+      "url": "https://github.com/HelgeSverre/terminal/commit/5db8acb81fc7fb84b0f8f1c57ec39b76f3ec6656"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:54a427b8ae9d8dbab4efd4317606b80ec50a2c9a",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T22:13:21.000+01:00",
+      "title": "Scope Command-Q confirmation to the active window",
+      "url": "https://github.com/HelgeSverre/terminal/commit/54a427b8ae9d8dbab4efd4317606b80ec50a2c9a"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:ce5c7510a824e5ea2d7b24dd04a3a9c0d0cecdf2",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T21:50:27.000+01:00",
+      "title": "Prepare release 0.6.8",
+      "url": "https://github.com/HelgeSverre/terminal/commit/ce5c7510a824e5ea2d7b24dd04a3a9c0d0cecdf2"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:68bbcab7e2dd05980597ccac367ad91401a6cd4a",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-02T21:02:30.000Z",
+      "title": "Update Helge Terminal to v0.6.8",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/68bbcab7e2dd05980597ccac367ad91401a6cd4a"
+    },
     {
       "id": "commit:HelgeSverre/terminal:3a727f64e74550ecaeaf770ab1aab971cb92c987",
       "kind": "commit",
@@ -6373,324 +6405,12 @@
       "url": "https://github.com/HelgeSverre/terminal/commit/fa58d3d415a4c8207f37e01479fda93a3f186732"
     },
     {
-      "id": "commit:HelgeSverre/homebrew-tap:ff65835a52cc187db63029288fe37d704cb4846d",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-18T22:38:15.000+01:00",
-      "title": "Site test: Helge Terminal and Helge Launcher ship universal builds",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/ff65835a52cc187db63029288fe37d704cb4846d"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:7942585a757f41e0d70d97869fd15f922bbde1b8",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T22:28:04.000+01:00",
-      "title": "Test waits for the pid, not the file",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/7942585a757f41e0d70d97869fd15f922bbde1b8"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:945548fe07b3bc5d34575d87308d5208fee52fec",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T22:25:31.000+01:00",
-      "title": "Release 0.1.1",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/945548fe07b3bc5d34575d87308d5208fee52fec"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:0bd9f0c3d62b6536354fde1357e480bfb7bef4ee",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T22:01:42.000+01:00",
-      "title": "Cleanup document: final verification",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/0bd9f0c3d62b6536354fde1357e480bfb7bef4ee"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:cb90516752ac9941a08573cbd7398935058612e3",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T22:00:09.000+01:00",
-      "title": "Cleanup document: Sweep B verify",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/cb90516752ac9941a08573cbd7398935058612e3"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:f736061d6f430c050b9aaabb39a2aafb32fb5cb8",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:59:43.000+01:00",
-      "title": "Docs: match AI start errors, plugin exit text, icon rule, ⌘W",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/f736061d6f430c050b9aaabb39a2aafb32fb5cb8"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:9e750ea9f2059a2edef92741d8f3cdaa0e4dfeb2",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:57:26.000+01:00",
-      "title": "Sweep B Challenge repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/9e750ea9f2059a2edef92741d8f3cdaa0e4dfeb2"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:c4aa58dd330b3ada170b36977d47ecf780ca4efb",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:55:47.000+01:00",
-      "title": "Side effects are no-ops under test runners",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/c4aa58dd330b3ada170b36977d47ecf780ca4efb"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:94e8987c19b790ec7d1baf92a6212df862a807af",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:51:38.000+01:00",
-      "title": "Lint clean; cleanup document: Sweep B decisions",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/94e8987c19b790ec7d1baf92a6212df862a807af"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:e3266fcccab7c1918a5966e0d3156d76dd059c59",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:51:01.000+01:00",
-      "title": "Sweep B4: comments and formatting",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/e3266fcccab7c1918a5966e0d3156d76dd059c59"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:19ee671426bcf36da4041ec2277303bf0ccecc85",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:48:59.000+01:00",
-      "title": "Sweep B3: items, actions and modes",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/19ee671426bcf36da4041ec2277303bf0ccecc85"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:6898cf73f3d6f58623fc886f00b1d9b598cb72f5",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:45:07.000+01:00",
-      "title": "Sweep B2: app shell owners",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/6898cf73f3d6f58623fc886f00b1d9b598cb72f5"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:7b7738b44be29ab3976f7e770f52a79178d5d161",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:43:02.000+01:00",
-      "title": "Sweep B1: config, pasteboard, 1Password, clipboard and process owners",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/7b7738b44be29ab3976f7e770f52a79178d5d161"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:f545f019a1dc28fef895086b0c58a7378219f6ba",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:34:59.000+01:00",
-      "title": "Cleanup document: Sweep A closed",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/f545f019a1dc28fef895086b0c58a7378219f6ba"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:80653093ee0d77c3a90e7ecc72e32f54b3101980",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:32:31.000+01:00",
-      "title": "Cleanup document: A11",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/80653093ee0d77c3a90e7ecc72e32f54b3101980"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:1cf20a602ccf0cd1b95bef603fb7a1cb0b2de006",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:32:31.000+01:00",
-      "title": "Tests use a private pasteboard",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/1cf20a602ccf0cd1b95bef603fb7a1cb0b2de006"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:9612cd231968882d1c394b86c4d79ad436dd3152",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-18T21:30:44.000Z",
-      "title": "helge-launcher 0.1.1",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/9612cd231968882d1c394b86c4d79ad436dd3152"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:b851c45d6b5d7c10f90c720ed5c1e89ba098bf0d",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:26:27.000+01:00",
-      "title": "Cleanup document: A10 and Verify 5",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/b851c45d6b5d7c10f90c720ed5c1e89ba098bf0d"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:45eee1dfb0b1170b4aea2e518f36d36c15c0cc09",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:26:00.000+01:00",
-      "title": "Sweep A Verify 5 repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/45eee1dfb0b1170b4aea2e518f36d36c15c0cc09"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:036857e5893391f4cadfc02bda586b66c9c66216",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:22:27.000+01:00",
-      "title": "Cleanup document: A9 commit",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/036857e5893391f4cadfc02bda586b66c9c66216"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:66b9118a2662899af25027dc71e3914053cf8ec7",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:22:27.000+01:00",
-      "title": "Sweep A Verify 4 repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/66b9118a2662899af25027dc71e3914053cf8ec7"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:9541a1f9eebf4eabbf49dcce04070aa19b5d37fd",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:18:17.000+01:00",
-      "title": "Cleanup document: revision for A8 statuses",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/9541a1f9eebf4eabbf49dcce04070aa19b5d37fd"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:869ccd0c16c29c9c4fc20f72576f3785a839f5be",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:18:12.000+01:00",
-      "title": "Sweep A Verify 3 repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/869ccd0c16c29c9c4fc20f72576f3785a839f5be"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:7cd7eab457b28cd95aed5a8e2f0d1b426ad331fe",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:13:29.000+01:00",
-      "title": "Sweep A Verify 2 repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/7cd7eab457b28cd95aed5a8e2f0d1b426ad331fe"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:d54bdcfc7ce55606bd7b2074318cce0842715b55",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:09:01.000+01:00",
-      "title": "Cleanup document: Sweep A statuses through Verify 1",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/d54bdcfc7ce55606bd7b2074318cce0842715b55"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:be5177d88e7e2ff41da9bc6ea8428e61d60f019f",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:08:29.000+01:00",
-      "title": "Sweep A Verify repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/be5177d88e7e2ff41da9bc6ea8428e61d60f019f"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:335101709880e397a695c8353d6e05ab7903719b",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:00:24.000+01:00",
-      "title": "Sweep A Challenge repairs",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/335101709880e397a695c8353d6e05ab7903719b"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:ed91cf73f8673ca15b9c0fcf8c7ac8f276c29cd4",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:47:38.000+01:00",
-      "title": "Cleanup document: Sweep A implementation status",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/ed91cf73f8673ca15b9c0fcf8c7ac8f276c29cd4"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:1e7c501766df3ffff8656d9fc95bf20ebb90ba02",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:47:15.000+01:00",
-      "title": "Config reload, clipboard images, menu state",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/1e7c501766df3ffff8656d9fc95bf20ebb90ba02"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:c01dcc4bb11e25345c066f7c7795dfb140eb470c",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:45:07.000+01:00",
-      "title": "Processes, 1Password and snippet secrets",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/c01dcc4bb11e25345c066f7c7795dfb140eb470c"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:52d0cf9067b72549cbd2c13971dde0f1169aabfe",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:42:20.000+01:00",
-      "title": "Launcher: fence plugin results by mode, keep selection by id",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/52d0cf9067b72549cbd2c13971dde0f1169aabfe"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:f96694beeed475a6096309db0f5cdbfea691f64c",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:40:07.000+01:00",
-      "title": "AI: own the opencode server lifecycle and fence conversations",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/f96694beeed475a6096309db0f5cdbfea691f64c"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:52c2f0d6432219485ceb9716648037ea44f49559",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:28:17.000+01:00",
-      "title": "Create the config directory before running a plugin from it",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/52c2f0d6432219485ceb9716648037ea44f49559"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:9dd6488b9139ec0316ff981ee818f93bcfdc38cd",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:26:15.000+01:00",
-      "title": "Docs: plugins, snippets, config, AI; example plugins incl. Sema",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/9dd6488b9139ec0316ff981ee818f93bcfdc38cd"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:a94611b013bce3bc14b4e7fca00380af75fd42f5",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:26:15.000+01:00",
-      "title": "Plugins: exec argument lists, env, prefix jump; more snippet placeholders",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/a94611b013bce3bc14b4e7fca00380af75fd42f5"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:6b5b4b752b27b65861c099730bdcd22bf7f4c11d",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:10:25.000+01:00",
-      "title": "Don't paste the op:// reference when 1Password can't read it",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/6b5b4b752b27b65861c099730bdcd22bf7f4c11d"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:fecbac04b7a80c96fd172027cf39056af30d6257",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:10:05.000+01:00",
-      "title": "Document snippet placeholders and 1Password references",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/fecbac04b7a80c96fd172027cf39056af30d6257"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:1130e238b77d5526776414a5204a53dada8db904",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T20:09:46.000+01:00",
-      "title": "Drop the Kassal command example",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/1130e238b77d5526776414a5204a53dada8db904"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:3a68570f490f948f8b4668c24a53ab558599738f",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T19:56:53.000+01:00",
-      "title": "Build each architecture separately and merge with lipo",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/3a68570f490f948f8b4668c24a53ab558599738f"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:0dbe7edbccc51a60d528e82b73ebfd5422122076",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-18T19:02:41.000Z",
-      "title": "helge-launcher 0.1.0",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/0dbe7edbccc51a60d528e82b73ebfd5422122076"
+      "id": "release:HelgeSverre/terminal:466888085",
+      "kind": "release",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-02T21:02:28Z",
+      "title": "v0.6.8",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.8"
     },
     {
       "id": "release:HelgeSverre/terminal:465591426",
@@ -6851,22 +6571,6 @@
       "at": "2026-11-24T18:28:52Z",
       "title": "v0.2.0",
       "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.2.0"
-    },
-    {
-      "id": "release:HelgeSverre/helge-launcher:450582083",
-      "kind": "release",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T21:30:42Z",
-      "title": "v0.1.1",
-      "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.1.1"
-    },
-    {
-      "id": "release:HelgeSverre/helge-launcher:450428523",
-      "kind": "release",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-18T19:02:40Z",
-      "title": "v0.1.0",
-      "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.1.0"
     },
     {
       "id": "release:HelgeSverre/ollama-gui:455256782",
