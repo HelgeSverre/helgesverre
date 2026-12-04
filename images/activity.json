@@ -1,9 +1,489 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-03T18:17:44.436Z",
-  "since": "2026-11-19T18:17:44.436Z",
+  "fetchedAt": "2026-12-04T00:49:26.955Z",
+  "since": "2026-11-20T00:49:26.955Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/laravel-asm:f45ff0e40a2e1719cf6e9ea52ac7d27761a76480",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T00:56:54.000+01:00",
+      "title": "README: queue throughput on Graviton4 after the batch claim",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/f45ff0e40a2e1719cf6e9ea52ac7d27761a76480"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b9d7aa2bab7f88ba7faf12a98986ff6e892e5f30",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T00:39:36.000+01:00",
+      "title": "QueueTest: a higher-priority job and a delayed job that falls due both go before the rest of the batch",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b9d7aa2bab7f88ba7faf12a98986ff6e892e5f30"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:6e75faa8d92e8ec22bcfea1b15efa7c1dde8b190",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T00:39:36.000+01:00",
+      "title": "SecurityTest: forge REC_id 2^32-1, not 255, which is the new user's own id once 254 users exist",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/6e75faa8d92e8ec22bcfea1b15efa7c1dde8b190"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:7ce23bdd9e7c26e8ead64c26c2d85441e903d6cd",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T00:31:09.000+01:00",
+      "title": "queue:work claims from a sorted batch of up to 4,096 jobs instead of scanning jobs/ for every job",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/7ce23bdd9e7c26e8ead64c26c2d85441e903d6cd"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:1d0b7ee5efefeedb310c01de4a40ae90882d2fe8",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T00:23:26.000+01:00",
+      "title": "README: Graviton run at 1e43242; the SQLite row is labelled as the file without SQL",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/1d0b7ee5efefeedb310c01de4a40ae90882d2fe8"
+    },
+    {
+      "id": "commit:HelgeSverre/sql-splitter:b7374333c7612ebc3b5acd73682bb38c854759f7",
+      "kind": "commit",
+      "repo": "HelgeSverre/sql-splitter",
+      "at": "2026-12-04T00:19:27.000+01:00",
+      "title": "fix: cross-dialect SQL correctness, streaming memory bounds, and parser performance",
+      "url": "https://github.com/HelgeSverre/sql-splitter/commit/b7374333c7612ebc3b5acd73682bb38c854759f7"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:1e43242eeb5e86915b7d37735dce93c4f455198b",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:32:36.000+01:00",
+      "title": "README: Graviton run at f693b04; SQLite /api/users/1 is 4.7x Laravel Rust",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/1e43242eeb5e86915b7d37735dce93c4f455198b"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:8901ca36b6faecdf2b364e934d59649cb34b1531",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:25:30.000+01:00",
+      "title": "README: authentication and queues in the feature list; queue commands and app/Jobs in the console table and tree",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/8901ca36b6faecdf2b364e934d59649cb34b1531"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:5e06f5f4dde3ad1f039da270d335a6c6eb46ef20",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:25:19.000+01:00",
+      "title": "README: responses past the output buffer stream instead of becoming a 507",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/5e06f5f4dde3ad1f039da270d335a6c6eb46ef20"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:df0fb7cc8c81479ae04a4fd850dac8c77810ff07",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:22:16.000+01:00",
+      "title": "README: registration queues the welcome email as well",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/df0fb7cc8c81479ae04a4fd850dac8c77810ff07"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:f693b04bd29f9430b5b92310cfa39b706de2e662",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:22:10.000+01:00",
+      "title": "SqliteTest: the cache test's sqlite3 insert fills password, NOT NULL since auth",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/f693b04bd29f9430b5b92310cfa39b706de2e662"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:68a894f8560a1808205362573fde3a1b8b932f4c",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:22:07.000+01:00",
+      "title": "Registering queues the welcome email too",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/68a894f8560a1808205362573fde3a1b8b932f4c"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:a78a006513fbced87e5b953967245b767bc55ec9",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:20:23.000+01:00",
+      "title": "Tests for streamed responses",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/a78a006513fbced87e5b953967245b767bc55ec9"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:95e7b31fc94dcd373eba00a34df30e8d5698f11f",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:19:41.000+01:00",
+      "title": "README: Queues; the roadmap row is shipped. QueueTest: queue:failed order, queue:retry by ids and by --queue",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/95e7b31fc94dcd373eba00a34df30e8d5698f11f"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:06f243629552964c1b82c70553278e91660c6b1b",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:19:30.000+01:00",
+      "title": "README: the SQLite driver keeps the file and its pages between transactions",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/06f243629552964c1b82c70553278e91660c6b1b"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:0226339fb1b1b0bb9cb989e03f944ac33da1ee86",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:18:59.000+01:00",
+      "title": "Stream a body that outgrows the 1 MiB output buffer",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/0226339fb1b1b0bb9cb989e03f944ac33da1ee86"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:5f98dd5c7673c9d381fbc060421b9087764ca0bf",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:16:51.000+01:00",
+      "title": "README: Authentication; the roadmap row is shipped; the sqlite3 example gives the password column",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/5f98dd5c7673c9d381fbc060421b9087764ca0bf"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:a33044dbeccd973fb8475a565fca105baf97441d",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:15:15.000+01:00",
+      "title": "SQLite: keep the page cache between transactions, validated by the header",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/a33044dbeccd973fb8475a565fca105baf97441d"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:eab52584d10be305c1091a3030727ce6da7a1abf",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:14:45.000+01:00",
+      "title": "tests: a deleted user's session is a guest's; a login rehashes at today's cost, on both drivers",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/eab52584d10be305c1091a3030727ce6da7a1abf"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:67385a374988be7646dfcc34912c2e2f45e0c856",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:14:44.000+01:00",
+      "title": "SQLite: keep the database open between transactions",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/67385a374988be7646dfcc34912c2e2f45e0c856"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:77e8ac09d7819535140684ddf32ab6219eeb5afd",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:12:47.000+01:00",
+      "title": "tests: AuthTest covers bcrypt vectors, htpasswd both ways, Breeze's flows and the throttle",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/77e8ac09d7819535140684ddf32ab6219eeb5afd"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:e2ed4ba8565ca251b232586671ae59f82be6e541",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:10:03.000+01:00",
+      "title": "QueueTest: dispatch, sync, delays, inotify, retries and backoff, faults, 4 workers x 200 jobs, SIGTERM, stale reservations; the worker drops half-written job output, --once looks again after its wait, retry_after in ns",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/e2ed4ba8565ca251b232586671ae59f82be6e541"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:79f0fc359b70689b638bd8167e1bf1af494fb4ee",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:09:39.000+01:00",
+      "title": "README: Graviton run with laravel-asm on SQLite; SQLite leads the comparison",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/79f0fc359b70689b638bd8167e1bf1af494fb4ee"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:20d644398d05ad54e9fd86db5c5da46b2cac503b",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:06:19.000+01:00",
+      "title": "Auth: session guard, registration, login, logout and the auth/guest middleware",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/20d644398d05ad54e9fd86db5c5da46b2cac503b"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:4d22e3a5571f491214bd5f18f974424f4b65cfdf",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:04:52.000+01:00",
+      "title": "research: drop the hand-written wording about this project",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/4d22e3a5571f491214bd5f18f974424f4b65cfdf"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:bf57237b21d10c30b82facd6671b8661c803af7d",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:04:42.000+01:00",
+      "title": "Drop the hand-written claim from the README and research notes",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/bf57237b21d10c30b82facd6671b8661c803af7d"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:605010fe15dcc0006b5202fd3edb84dc0e12ac25",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T23:01:46.000+01:00",
+      "title": "Queues: ENOENT comes from laravel.inc now; queue_digits, as SQLite has a put_digits",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/605010fe15dcc0006b5202fd3edb84dc0e12ac25"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:e981507fc6b23ed43ec93ecf84a994c62aa5faf3",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:59:01.000+01:00",
+      "title": "App\\Jobs\\SendWelcomeEmail, queued when a user signs up; mail:welcome",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/e981507fc6b23ed43ec93ecf84a994c62aa5faf3"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:45a5adaf51503b296b9e0ba34d593b7e7759af1b",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:59:01.000+01:00",
+      "title": "Queues: the file connection, queue:work and the failed-job commands, the log mailer, make:job",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/45a5adaf51503b296b9e0ba34d593b7e7759af1b"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b1bc28641d2e58f2a64e3cd696cc5dd19a98ca2d",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:59:00.000+01:00",
+      "title": "Exceptions: a catch landing (catch_pc/sp/fp) so a throw can be caught; option_value/option_number for --name=value options",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b1bc28641d2e58f2a64e3cd696cc5dd19a98ca2d"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:628e3df4c6657ec888f1f8dcb761e328da3acec9",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:58:49.000+01:00",
+      "title": "Benchmarks: laravel-asm on SQLite as its own row",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/628e3df4c6657ec888f1f8dcb761e328da3acec9"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:ea2c12d19d350afda08131b317f7e764ce86cdac",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:55:59.000+01:00",
+      "title": "armtisan: one image tag after the merge; the dev image carries sqlite3 and htpasswd",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/ea2c12d19d350afda08131b317f7e764ce86cdac"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:81ff4a73505f1f27d6eca88668c95f0f11127de6",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:55:44.000+01:00",
+      "title": "CI: actions/checkout v7 (Node 24); README notes the runners enforce PAC",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/81ff4a73505f1f27d6eca88668c95f0f11127de6"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:0affccb2570643464f0c37ebb1e6475160846d0d",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:54:30.000+01:00",
+      "title": "CI on native AArch64, per driver; the SQLite driver is documented as shipped",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/0affccb2570643464f0c37ebb1e6475160846d0d"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:a9e67451b4007cf4101ef880a2075baac30a6485",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:50:32.000+01:00",
+      "title": "README: no exact test count; it goes stale with every new test",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/a9e67451b4007cf4101ef880a2075baac30a6485"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:8c7f7dac6d48b710b1817c622ef28356f567603e",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:50:29.000+01:00",
+      "title": "README: no exact test count; it goes stale with every new test",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/8c7f7dac6d48b710b1817c622ef28356f567603e"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:a7fc83531a977bfae0d73953e9520406fd09a462",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:48:22.000+01:00",
+      "title": "Console commands install the exception handler",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/a7fc83531a977bfae0d73953e9520406fd09a462"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:5104657a42d4053d8c289cf2238fefb0a0184818",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:47:53.000+01:00",
+      "title": "Model: find() reads through a fd each worker keeps open",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/5104657a42d4053d8c289cf2238fefb0a0184818"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:172382d042859485374081b1eb0637e62e27ddc9",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:45:40.000+01:00",
+      "title": "armtisan: tag the dev image by its Dockerfile; the image gains htpasswd",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/172382d042859485374081b1eb0637e62e27ddc9"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:cd66a2b68ab5ae1ba4ff9335d17800541315fed1",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:45:33.000+01:00",
+      "title": "Console commands install the exception handler",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/cd66a2b68ab5ae1ba4ff9335d17800541315fed1"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:6a4b2d4179b2d83ba2931a0bbc1157328880d69e",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:45:12.000+01:00",
+      "title": "Hashing: bcrypt in AArch64, with Blowfish's pi digits computed by tools/gen-blowfish.mjs",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/6a4b2d4179b2d83ba2931a0bbc1157328880d69e"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:46b8d070955a75a317c86e9f1048897950ce8922",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:44:08.000+01:00",
+      "title": "README: the SQLite driver: configuration, what it supports, its limits, errors and tests; roadmap row shipped",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/46b8d070955a75a317c86e9f1048897950ce8922"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:dbfc3f8e0f7950fecfcb87be4f9068ebc9dabb12",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:41:12.000+01:00",
+      "title": "Benchmarks on Graviton4: the epoll server leads both endpoints",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/dbfc3f8e0f7950fecfcb87be4f9068ebc9dabb12"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b35286ec1c851472d886ebcb77a9298f8aa175d8",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:40:36.000+01:00",
+      "title": "tests: a tree sqlite3 built and pruned is read, pruned further and grown by the app",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b35286ec1c851472d886ebcb77a9298f8aa175d8"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:76b1410797b15b731d79100204ece8c849f2bf25",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:38:35.000+01:00",
+      "title": "tests: SqliteTest checks the driver against the sqlite3 CLI",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/76b1410797b15b731d79100204ece8c849f2bf25"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b5da49f127173811767620d3815eb5451636d21e",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:33:43.000+01:00",
+      "title": "Server: cap the default worker count by the cgroup CPU quota",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b5da49f127173811767620d3815eb5451636d21e"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:92fe1db30d997943ba9c4e78f28bd873ce804c12",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:28:56.000+01:00",
+      "title": "README: the server is an epoll event loop, one worker per CPU",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/92fe1db30d997943ba9c4e78f28bd873ce804c12"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:797a06beaae7a3204ece2e762f80da5228af7c6c",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:27:32.000+01:00",
+      "title": "tests: DB_CONNECTION=sqlite ./armtisan test runs the suite against SQLite",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/797a06beaae7a3204ece2e762f80da5228af7c6c"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:680b29179e5b99fadc37f2a463ca200b189fb70e",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:26:45.000+01:00",
+      "title": "serve: an epoll event loop per CPU instead of a process per connection",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/680b29179e5b99fadc37f2a463ca200b189fb70e"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:5d8245476ca9d05f4039d84f62407b3cf0cac324",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:23:33.000+01:00",
+      "title": "SQLite driver: pager, b-trees, records and the schema; migrate and seed write a real database",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/5d8245476ca9d05f4039d84f62407b3cf0cac324"
+    },
+    {
+      "id": "pr:HelgeSverre/laravel-asm:1",
+      "kind": "merge",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:20:02Z",
+      "title": "Authentication: register, login, logout, throttling, bcrypt",
+      "url": "https://github.com/HelgeSverre/laravel-asm/pull/1"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:af67e7a59d40ac004f50e2589824281fff71a4aa",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:15:15.000+01:00",
+      "title": "README: a straighter voice",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/af67e7a59d40ac004f50e2589824281fff71a4aa"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:1ad8909aad581ca2775d320d753b036a021960cf",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:06:54.000+01:00",
+      "title": "benchmark report: name the EC2 instance type",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/1ad8909aad581ca2775d320d753b036a021960cf"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:990f56199d734f765c1c4af899760ac7b5a001b7",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T22:06:45.000+01:00",
+      "title": "benchmark: name the CPU on arm64 Linux hosts (lscpu, EC2 instance type)",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/990f56199d734f765c1c4af899760ac7b5a001b7"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:5772ddeb9efa98ea3384a74dae39febe3a1d5b2b",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T21:59:59.000+01:00",
+      "title": "Benchmarks: all four frameworks from one run on the current build",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/5772ddeb9efa98ea3384a74dae39febe3a1d5b2b"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:d3f3fe97198c4f031c3a2cea787cde8df5e869f7",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T21:53:42.000+01:00",
+      "title": "armtisan: DEV_IMAGE overrides the dev image; the dev image gains the sqlite3 CLI",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/d3f3fe97198c4f031c3a2cea787cde8df5e869f7"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:eab040b192a3db0b8398cb6c20026a2a480d1cdd",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T21:47:22.000+01:00",
+      "title": "README: document the request timeout, session lottery, 405 Allow, 507 bodies and production errors",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/eab040b192a3db0b8398cb6c20026a2a480d1cdd"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:7478bbff8636da845dfba42aca2675cf794a95ee",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T21:45:56.000+01:00",
+      "title": "Fix the rest of the adversarial findings",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/7478bbff8636da845dfba42aca2675cf794a95ee"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b336715859bc00e072837cfcd812712af35db0bd",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T21:35:16.000+01:00",
+      "title": "Fix the adversarial findings: forged records, header injection, smuggling, JSON input",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b336715859bc00e072837cfcd812712af35db0bd"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:39d76468e8988876a9c2be31171934d663ab9814",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-03T21:30:08.000+01:00",
+      "title": "README: full documentation in Laravel's voice; serve pins the container port",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/39d76468e8988876a9c2be31171934d663ab9814"
+    },
     {
       "id": "commit:HelgeSverre/fence:ca61c2e2047ca88931893b380e7d52461015a8e5",
       "kind": "commit",
@@ -6317,46 +6797,6 @@
       "url": "https://github.com/HelgeSverre/speak/commit/bdb5a9bcec418019f1c141970db17e53e2fcf7a9"
     },
     {
-      "id": "commit:HelgeSverre/terminal:65bf8f7dfce429ee1cab365a2fa6711e0367d44d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T01:22:39.000+01:00",
-      "title": "fix: build every interop C file into the release app",
-      "url": "https://github.com/HelgeSverre/terminal/commit/65bf8f7dfce429ee1cab365a2fa6711e0367d44d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:e8c67faa7013f68a280200435432dc4634b049c7",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T01:04:53.000+01:00",
-      "title": "Prepare release 0.6.3",
-      "url": "https://github.com/HelgeSverre/terminal/commit/e8c67faa7013f68a280200435432dc4634b049c7"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:bd9a6f9d59ccfae6cfd87d405595a932e206eafe",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T01:03:09.000+01:00",
-      "title": "fix: let a keeper be ended whatever signals its starter held back; remove the rehearsal copies' cache and settings file",
-      "url": "https://github.com/HelgeSverre/terminal/commit/bd9a6f9d59ccfae6cfd87d405595a932e206eafe"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ac5449aa54ff66eb2c68a4ce2ad30629ce048162",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T01:00:16.000+01:00",
-      "title": "chore: share the release signing order, have the keeper answer only a claim and remove its socket when ended, clean up after an update rehearsal",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ac5449aa54ff66eb2c68a4ce2ad30629ce048162"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:3216a89b3e025c3e3ff533611d4fd76dfa0bc56d",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-20T00:44:19.000Z",
-      "title": "Update Helge Terminal to v0.6.3",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/3216a89b3e025c3e3ff533611d4fd76dfa0bc56d"
-    },
-    {
       "id": "release:HelgeSverre/terminal:466888085",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -6395,14 +6835,6 @@
       "at": "2026-11-22T09:05:44Z",
       "title": "v0.6.4",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.4"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:452124423",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-20T00:44:17Z",
-      "title": "v0.6.3",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.3"
     },
     {
       "id": "release:HelgeSverre/token:465552183",
