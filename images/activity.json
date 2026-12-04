@@ -1,9 +1,481 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-04T06:21:39.820Z",
-  "since": "2026-11-20T06:21:39.820Z",
+  "fetchedAt": "2026-12-04T18:14:48.453Z",
+  "since": "2026-11-20T18:14:48.453Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:sema-lisp/sema:6541d0889b862a7902f13faf60a1635bee629b62",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T15:49:30.000+01:00",
+      "title": "test: widen the cancel margin in the embed and io reap tests",
+      "url": "https://github.com/sema-lisp/sema/commit/6541d0889b862a7902f13faf60a1635bee629b62"
+    },
+    {
+      "id": "commit:sema-lisp/sema:be1720ddea3470f6481fc7d2c951e4608b2a0293",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T15:14:13.000+01:00",
+      "title": "build(web): re-vendor the embedded web runtime after the eval, embed and docs fixes",
+      "url": "https://github.com/sema-lisp/sema/commit/be1720ddea3470f6481fc7d2c951e4608b2a0293"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:96beac7d33e10acaa30932a20046e14b5df02c7a",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T14:56:38.000+01:00",
+      "title": "README: BTI route guards ship; enforced on Graviton4",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/96beac7d33e10acaa30932a20046e14b5df02c7a"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:66f8a71e46b7316ed5c3272ac2286b5958b2b7eb",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T14:49:37.000+01:00",
+      "title": "BTI: the console kernel enters commands with br, as the router enters controllers",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/66f8a71e46b7316ed5c3272ac2286b5958b2b7eb"
+    },
+    {
+      "id": "commit:sema-lisp/sema:f7dd5eaf7f5e6b4c0f9ce8ee02b2eca5eadb541b",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T14:46:07.000+01:00",
+      "title": "docs: record the rate-limit pacing cause in the sibling-interleaving note",
+      "url": "https://github.com/sema-lisp/sema/commit/f7dd5eaf7f5e6b4c0f9ce8ee02b2eca5eadb541b"
+    },
+    {
+      "id": "commit:sema-lisp/sema:6d4e4f8f5f7a98c129d68194c42e94c97291ee35",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T14:45:56.000+01:00",
+      "title": "test: wait for the host future to start before cancelling it",
+      "url": "https://github.com/sema-lisp/sema/commit/6d4e4f8f5f7a98c129d68194c42e94c97291ee35"
+    },
+    {
+      "id": "commit:sema-lisp/sema:7f2f63d8d32ab9e71d7a7e47df7d74eae67a1443",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T14:45:56.000+01:00",
+      "title": "test: widen the pacing gap in timed-sibling rate-limit tests",
+      "url": "https://github.com/sema-lisp/sema/commit/7f2f63d8d32ab9e71d7a7e47df7d74eae67a1443"
+    },
+    {
+      "id": "commit:sema-lisp/sema:a1579167cd4f9d1b0d5e9705866e176544cc201f",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T14:45:56.000+01:00",
+      "title": "test: prove async overlap by peak in-flight count, not elapsed time",
+      "url": "https://github.com/sema-lisp/sema/commit/a1579167cd4f9d1b0d5e9705866e176544cc201f"
+    },
+    {
+      "id": "commit:sema-lisp/sema:10ed91ef5603f0f89dd6ddbf89634987b35dc770",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T14:45:56.000+01:00",
+      "title": "fix(eval): report the time budget when the deadline stops a parked evaluation",
+      "url": "https://github.com/sema-lisp/sema/commit/10ed91ef5603f0f89dd6ddbf89634987b35dc770"
+    },
+    {
+      "id": "commit:sema-lisp/sema:bc3613fdaf93600034741d58393dd15252dced67",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T14:45:52.000+01:00",
+      "title": "fix(docs): drop the string/to-number alias that shadowed string->number",
+      "url": "https://github.com/sema-lisp/sema/commit/bc3613fdaf93600034741d58393dd15252dced67"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:cb04018679a0cc96de8e5b87235b54da919b9255",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T14:02:17.000+01:00",
+      "title": "BTI route guards: the binary opts into BTI, controllers start with bti j, the router enters them with br",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/cb04018679a0cc96de8e5b87235b54da919b9255"
+    },
+    {
+      "id": "commit:HelgeSverre/sql-splitter:fdc735a6d96a74a1bc453191ec85a10cb8b2066f",
+      "kind": "commit",
+      "repo": "HelgeSverre/sql-splitter",
+      "at": "2026-12-04T13:58:56.000+01:00",
+      "title": "test(glob): locate the binary with CARGO_BIN_EXE_sql-splitter",
+      "url": "https://github.com/HelgeSverre/sql-splitter/commit/fdc735a6d96a74a1bc453191ec85a10cb8b2066f"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:889e24bc0d3db46c66e59a68ac8e177fd5ad21a7",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T13:48:08.000+01:00",
+      "title": "README: BTI is not enforced yet; the binary has no GNU property note",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/889e24bc0d3db46c66e59a68ac8e177fd5ad21a7"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:e1c2b9a177ec62f3d192e397084861c214a1560d",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T13:37:32.000+01:00",
+      "title": "README: Graviton4 benchmark at 2d1b00a, with the full SQL engine",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/e1c2b9a177ec62f3d192e397084861c214a1560d"
+    },
+    {
+      "id": "commit:sema-lisp/sema:b163783e71a17f3cd71d917acdccf2e5fc8d69e1",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:12:16.000+01:00",
+      "title": "docs: give the embedding link on the docs index descriptive text",
+      "url": "https://github.com/sema-lisp/sema/commit/b163783e71a17f3cd71d917acdccf2e5fc8d69e1"
+    },
+    {
+      "id": "commit:sema-lisp/sema:ad0d95270c4f9e6abd52edf5501e2741be417070",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:10:58.000+01:00",
+      "title": "fix(website): redirect trailing-slash forms of guessed section URLs",
+      "url": "https://github.com/sema-lisp/sema/commit/ad0d95270c4f9e6abd52edf5501e2741be417070"
+    },
+    {
+      "id": "commit:sema-lisp/sema:cc3deef1b39934c0ce6093550fd6965bed086aab",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:08:33.000+01:00",
+      "title": "docs: regenerate social preview cards for the new descriptions",
+      "url": "https://github.com/sema-lisp/sema/commit/cc3deef1b39934c0ce6093550fd6965bed086aab"
+    },
+    {
+      "id": "commit:sema-lisp/sema:a5d398cd6fb56614b5b1189257514719df8b85ce",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:08:33.000+01:00",
+      "title": "docs: write a meta description for every page",
+      "url": "https://github.com/sema-lisp/sema/commit/a5d398cd6fb56614b5b1189257514719df8b85ce"
+    },
+    {
+      "id": "commit:sema-lisp/sema:5b7df8ac0796039381bfe31cedd1ddb60d726668",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:08:28.000+01:00",
+      "title": "fix(website): keep * and _ in OG card subtitles",
+      "url": "https://github.com/sema-lisp/sema/commit/5b7df8ac0796039381bfe31cedd1ddb60d726668"
+    },
+    {
+      "id": "commit:sema-lisp/sema:30e2d310d719f4006b88052afe690768a31762af",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:08:28.000+01:00",
+      "title": "fix(website): redirect guessed doc URLs to their pages",
+      "url": "https://github.com/sema-lisp/sema/commit/30e2d310d719f4006b88052afe690768a31762af"
+    },
+    {
+      "id": "commit:sema-lisp/sema:dbd68722e82f2a05b47684aed93a765b4ccbd0a9",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T13:08:28.000+01:00",
+      "title": "feat(website): self-host fonts, add icons, section titles and JSON-LD",
+      "url": "https://github.com/sema-lisp/sema/commit/dbd68722e82f2a05b47684aed93a765b4ccbd0a9"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:2d1b00a3a632489ebfc547451ea8b2425854b439",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T12:51:58.000+01:00",
+      "title": "Build with make -j; strip the benchmark image's binary; README: current sizes and build time",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/2d1b00a3a632489ebfc547451ea8b2425854b439"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:5fd4c5a52a89ccdeac5f7e1ae3ecb3cdb411484e",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T12:38:23.000+01:00",
+      "title": "sqlite.inc: ALTER's new-name length is ST_anlen, not a second ST_alen",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/5fd4c5a52a89ccdeac5f7e1ae3ecb3cdb411484e"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:1c74c0aa5da1dbdd9ae86d00acec0aa679118c00",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T12:24:12.000+01:00",
+      "title": "SQLite: WITH ... SELECT under SHARED, WITH in INSERT, excluded in DO UPDATE subqueries",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/1c74c0aa5da1dbdd9ae86d00acec0aa679118c00"
+    },
+    {
+      "id": "commit:sema-lisp/sema:21212a83272356008d81395a5b685d75839a0a2e",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T12:08:21.000+01:00",
+      "title": "feat(website): add an IndexNow key",
+      "url": "https://github.com/sema-lisp/sema/commit/21212a83272356008d81395a5b685d75839a0a2e"
+    },
+    {
+      "id": "commit:sema-lisp/sema:37fce971f2d8403b089afb99c9fd18742a50fa33",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-04T12:08:21.000+01:00",
+      "title": "docs: refresh social preview badges for 2.0.2",
+      "url": "https://github.com/sema-lisp/sema/commit/37fce971f2d8403b089afb99c9fd18742a50fa33"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:fa85b31c90041b2072b74c97500f26a0e9c78246",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T11:48:04.000+01:00",
+      "title": "SQLite: WITH (non-recursive common table expressions)",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/fa85b31c90041b2072b74c97500f26a0e9c78246"
+    },
+    {
+      "id": "commit:HelgeSverre/sql-splitter:5a098687000989d16ee45bf5011fd9833bbce0dc",
+      "kind": "commit",
+      "repo": "HelgeSverre/sql-splitter",
+      "at": "2026-12-04T11:42:54.000+01:00",
+      "title": "chore(website): rebuild the playground WASM for 1.22.0",
+      "url": "https://github.com/HelgeSverre/sql-splitter/commit/5a098687000989d16ee45bf5011fd9833bbce0dc"
+    },
+    {
+      "id": "commit:HelgeSverre/sql-splitter:1e5a92a7ff7087b409ff0d665ffd38102d0921df",
+      "kind": "commit",
+      "repo": "HelgeSverre/sql-splitter",
+      "at": "2026-12-04T11:42:54.000+01:00",
+      "title": "fix(website): give every page one indexable URL",
+      "url": "https://github.com/HelgeSverre/sql-splitter/commit/1e5a92a7ff7087b409ff0d665ffd38102d0921df"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:34012a733c189489eb332f964a934b0269866f6a",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T11:36:42.000+01:00",
+      "title": "README: the SQL the SQLite driver now supports, its two executors and their limits",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/34012a733c189489eb332f964a934b0269866f6a"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:11c6938d4746cac558fe6b93dda5cbf7f099ed7e",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T11:36:36.000+01:00",
+      "title": "SQLite: UNION, UNION ALL, INTERSECT and EXCEPT",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/11c6938d4746cac558fe6b93dda5cbf7f099ed7e"
+    },
+    {
+      "id": "commit:HelgeSverre/sql-splitter:cba3136197b2843078a1065b3a294962846a8a29",
+      "kind": "commit",
+      "repo": "HelgeSverre/sql-splitter",
+      "at": "2026-12-04T11:34:57.000+01:00",
+      "title": "chore: release v1.22.0",
+      "url": "https://github.com/HelgeSverre/sql-splitter/commit/cba3136197b2843078a1065b3a294962846a8a29"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:2dfcc5ef31f0e53aab73f55f22dcbd9a023cde30",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T11:22:33.000+01:00",
+      "title": "README: transactions, the DB facade, constraints, ALTER TABLE and upserts on SQLite",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/2dfcc5ef31f0e53aab73f55f22dcbd9a023cde30"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:8b7f7cdb79045b78dddccbf930be8f69d44560e1",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T11:17:05.000+01:00",
+      "title": "Lighten dark-mode subtle text to pass 4.5:1 contrast",
+      "url": "https://github.com/HelgeSverre/fedit/commit/8b7f7cdb79045b78dddccbf930be8f69d44560e1"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:22b1c12df63ff3820021fb84e21aeffd1d297499",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T11:15:58.000+01:00",
+      "title": "SQLite: subqueries",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/22b1c12df63ff3820021fb84e21aeffd1d297499"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:e8c9e89bc6d3ec36088074ef9d60941c735cc0f1",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T11:13:55.000+01:00",
+      "title": "SQLite: INSERT OR ..., REPLACE INTO, ON CONFLICT DO NOTHING/DO UPDATE, INSERT ... SELECT, DEFAULT VALUES",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/e8c9e89bc6d3ec36088074ef9d60941c735cc0f1"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:93de37d1bba56b32e063e617a60d1c869f791fd0",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T11:11:01.000+01:00",
+      "title": "Put aria-sort on the keybinding column headers",
+      "url": "https://github.com/HelgeSverre/fedit/commit/93de37d1bba56b32e063e617a60d1c869f791fd0"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b0503119f9ae230cd8352b8ac89daec76afed02a",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T10:56:07.000+01:00",
+      "title": "SQLite: join order by sqlite3's costs, seeks into inner tables, covering-index scans",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b0503119f9ae230cd8352b8ac89daec76afed02a"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:0b9f712d4b2e1028f54f5e9643c28043c9445933",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T10:38:02.000+01:00",
+      "title": "SQLite: ALTER TABLE RENAME TO, RENAME COLUMN, ADD COLUMN and DROP COLUMN",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/0b9f712d4b2e1028f54f5e9643c28043c9445933"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:c844a9195b5f36219a44f5aeb9461db4b959af16",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T10:28:48.000+01:00",
+      "title": "Add structured data and an IndexNow key to the website",
+      "url": "https://github.com/HelgeSverre/fedit/commit/c844a9195b5f36219a44f5aeb9461db4b959af16"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:a64229ff322cb4aa04cf0f747e7dad9f1d212093",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T10:27:50.000+01:00",
+      "title": "SQLite: index and rowid seeks for IN and ranges, and no sort when the order is there",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/a64229ff322cb4aa04cf0f747e7dad9f1d212093"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:5ab844f73a095cf37551ff0e9a29f9101548ce20",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T10:02:53.000+01:00",
+      "title": "Give every website page one indexable URL",
+      "url": "https://github.com/HelgeSverre/fedit/commit/5ab844f73a095cf37551ff0e9a29f9101548ce20"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:aa1c5ddad6f2a3134d7b92a9a87243fe8faf302a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T10:02:21.000+01:00",
+      "title": "Update the documented SDK floor to 10.0.404",
+      "url": "https://github.com/HelgeSverre/fedit/commit/aa1c5ddad6f2a3134d7b92a9a87243fe8faf302a"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:17f2d68d87b4cd934dfd0b5fcbfc92b1a17bf468",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T10:00:06.000+01:00",
+      "title": "SQLite: aggregates, GROUP BY, HAVING and DISTINCT in a general executor",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/17f2d68d87b4cd934dfd0b5fcbfc92b1a17bf468"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:b518232b20a8bb6081046109288a30660dd16d5c",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T09:58:09.000+01:00",
+      "title": "SQLite: foreign keys, CHECK constraints, DEFAULT expressions, PRAGMA foreign_keys/table_info/index_list/foreign_key_list",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/b518232b20a8bb6081046109288a30660dd16d5c"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:a8ba8832a714b879da2e55f5a46ad2098fcd29c9",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:55:50.000+01:00",
+      "title": "Check runner images before tagging a release",
+      "url": "https://github.com/HelgeSverre/fedit/commit/a8ba8832a714b879da2e55f5a46ad2098fcd29c9"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:e806dfee1314c944443a6571c16269aa2bbe7bd3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:41:50.000+01:00",
+      "title": "Build macOS release archives on the macos-26 runner image",
+      "url": "https://github.com/HelgeSverre/fedit/commit/e806dfee1314c944443a6571c16269aa2bbe7bd3"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:18e5dfdeab55a3778f8a9c7bc84d3b5c994a3956",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:35:09.000+01:00",
+      "title": "Teach the dependency-sweep skill to share a working tree",
+      "url": "https://github.com/HelgeSverre/fedit/commit/18e5dfdeab55a3778f8a9c7bc84d3b5c994a3956"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:1187fd997b8449965f2e63d8b792b35c7e0e3e15",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:28:33.000+01:00",
+      "title": "Release 1.10.3: refresh dependencies and rebuild on .NET 10.0.15",
+      "url": "https://github.com/HelgeSverre/fedit/commit/1187fd997b8449965f2e63d8b792b35c7e0e3e15"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:a854017a0e8f50d2c9f99ca81000141bd0f3e491",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:27:15.000+01:00",
+      "title": "Add a dependency-sweep skill for Claude Code",
+      "url": "https://github.com/HelgeSverre/fedit/commit/a854017a0e8f50d2c9f99ca81000141bd0f3e491"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:f69d5b4b72e8179a6ce9c1574296d417028f6731",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:17:12.000+01:00",
+      "title": "Update website dependencies within their current ranges",
+      "url": "https://github.com/HelgeSverre/fedit/commit/f69d5b4b72e8179a6ce9c1574296d417028f6731"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:77a8aca7c72aabfb2e1e2fe60e177444c2f4b20b",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:17:12.000+01:00",
+      "title": "Pin the Markdown formatter that just lint runs",
+      "url": "https://github.com/HelgeSverre/fedit/commit/77a8aca7c72aabfb2e1e2fe60e177444c2f4b20b"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:9eca395e23804e9c7fd2f86df3e618221f1049c9",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:17:12.000+01:00",
+      "title": "Update Fantomas to 8.1.3 and ReportGenerator to 5.6.2",
+      "url": "https://github.com/HelgeSverre/fedit/commit/9eca395e23804e9c7fd2f86df3e618221f1049c9"
+    },
+    {
+      "id": "commit:HelgeSverre/fedit:753c342819a91367f89014fa8bacba85089f557e",
+      "kind": "commit",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:17:12.000+01:00",
+      "title": "Raise the SDK floor to 10.0.404",
+      "url": "https://github.com/HelgeSverre/fedit/commit/753c342819a91367f89014fa8bacba85089f557e"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:ffaaa9c95b9466847194047f56e0a2679d6f5ec4",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T09:10:12.000+01:00",
+      "title": "DB facade: select, selectOne, scalar, insert, update, delete, statement and transactions",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/ffaaa9c95b9466847194047f56e0a2679d6f5ec4"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:8c3c2d56a3e41da19180858d41efc6ce219d5a74",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T09:02:59.000+01:00",
+      "title": "SQLite: expressions, scalar functions, collations and date/time functions",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/8c3c2d56a3e41da19180858d41efc6ce219d5a74"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:43cee1cd95a0ae41e690d439699aaac43ddf7b35",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T08:58:44.000+01:00",
+      "title": "SQLite: SAVEPOINT, RELEASE and ROLLBACK TO, tested against sqlite3",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/43cee1cd95a0ae41e690d439699aaac43ddf7b35"
+    },
+    {
+      "id": "commit:HelgeSverre/laravel-asm:8598905d2ce05cc1c6ca4495c071a26de77a3d5f",
+      "kind": "commit",
+      "repo": "HelgeSverre/laravel-asm",
+      "at": "2026-12-04T08:54:28.000+01:00",
+      "title": "SQLite: BEGIN, COMMIT and ROLLBACK with SQLite's locking",
+      "url": "https://github.com/HelgeSverre/laravel-asm/commit/8598905d2ce05cc1c6ca4495c071a26de77a3d5f"
+    },
+    {
+      "id": "commit:HelgeSverre/sql-splitter:84ea10264327ba0089e6cbb65682390cbcd5b3ed",
+      "kind": "commit",
+      "repo": "HelgeSverre/sql-splitter",
+      "at": "2026-12-04T08:30:35.000+01:00",
+      "title": "refactor: deduplicate binary crate, share SQL lexing, cap writer FDs, stream COPY, and bound shard PK sets",
+      "url": "https://github.com/HelgeSverre/sql-splitter/commit/84ea10264327ba0089e6cbb65682390cbcd5b3ed"
+    },
     {
       "id": "commit:HelgeSverre/laravel-asm:d7cd9d6c07520ac0c2d1dc26b70a8d9e98b0edad",
       "kind": "commit",
@@ -6829,20 +7301,28 @@
       "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/6106c25a8e27ed642f961ec9277b57032d8955c7"
     },
     {
-      "id": "commit:HelgeSverre/speak:93c3f4f974d5c34799f846f96da25e6302119f83",
-      "kind": "commit",
-      "repo": "HelgeSverre/speak",
-      "at": "2026-11-20T13:47:54.000+01:00",
-      "title": "Add \"No Weights, No Net\", an original song",
-      "url": "https://github.com/HelgeSverre/speak/commit/93c3f4f974d5c34799f846f96da25e6302119f83"
+      "id": "release:sema-lisp/sema:463196272",
+      "kind": "release",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-30T10:14:49Z",
+      "title": "v2.0.2",
+      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.2"
     },
     {
-      "id": "commit:HelgeSverre/speak:bdb5a9bcec418019f1c141970db17e53e2fcf7a9",
-      "kind": "commit",
-      "repo": "HelgeSverre/speak",
-      "at": "2026-11-20T13:39:47.000+01:00",
-      "title": "speak: offline text-to-speech with no model inside",
-      "url": "https://github.com/HelgeSverre/speak/commit/bdb5a9bcec418019f1c141970db17e53e2fcf7a9"
+      "id": "release:sema-lisp/sema:460557550",
+      "kind": "release",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-27T12:11:15Z",
+      "title": "v2.0.1",
+      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
+    },
+    {
+      "id": "release:HelgeSverre/fedit:468906566",
+      "kind": "release",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:00:34Z",
+      "title": "v1.10.3",
+      "url": "https://github.com/HelgeSverre/fedit/releases/tag/v1.10.3"
     },
     {
       "id": "release:HelgeSverre/terminal:466888085",
@@ -6955,22 +7435,6 @@
       "at": "2026-12-01T07:49:41Z",
       "title": "v0.7.1",
       "url": "https://github.com/HelgeSverre/ardvark/releases/tag/v0.7.1"
-    },
-    {
-      "id": "release:sema-lisp/sema:463196272",
-      "kind": "release",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-30T10:14:49Z",
-      "title": "v2.0.2",
-      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.2"
-    },
-    {
-      "id": "release:sema-lisp/sema:460557550",
-      "kind": "release",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-27T12:11:15Z",
-      "title": "v2.0.1",
-      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
     },
     {
       "id": "release:HelgeSverre/speak:460632665",
