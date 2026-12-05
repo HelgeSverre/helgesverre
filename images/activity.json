@@ -1,9 +1,49 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-05T00:31:35.994Z",
-  "since": "2026-11-21T00:31:35.994Z",
+  "fetchedAt": "2026-12-05T12:15:59.425Z",
+  "since": "2026-11-21T12:15:59.425Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:sema-lisp/sema:464934fd6038ee08af70febbd02c2fc3ebdb22d8",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-05T08:27:29.000+01:00",
+      "title": "docs: describe what the Zed run button actually does",
+      "url": "https://github.com/sema-lisp/sema/commit/464934fd6038ee08af70febbd02c2fc3ebdb22d8"
+    },
+    {
+      "id": "commit:sema-lisp/sema:fe816e90d194ea5c32e77132fcad6d47d9cf037e",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-05T08:10:52.000+01:00",
+      "title": "docs: correct the Zed extension's comment and MCP support",
+      "url": "https://github.com/sema-lisp/sema/commit/fe816e90d194ea5c32e77132fcad6d47d9cf037e"
+    },
+    {
+      "id": "commit:sema-lisp/packages:b06870747085095202626bbd97f476c78c5a4b07",
+      "kind": "commit",
+      "repo": "sema-lisp/packages",
+      "at": "2026-12-05T08:09:30.000+01:00",
+      "title": "fix(sema-acp): deliver agent requests exactly once, fan out all notifications",
+      "url": "https://github.com/sema-lisp/packages/commit/b06870747085095202626bbd97f476c78c5a4b07"
+    },
+    {
+      "id": "commit:sema-lisp/packages:b3e8c5741ecb99439737ad0eb2b9b16aaccdc0f9",
+      "kind": "commit",
+      "repo": "sema-lisp/packages",
+      "at": "2026-12-05T08:09:30.000+01:00",
+      "title": "feat: add sema-acp, an Agent Client Protocol client",
+      "url": "https://github.com/sema-lisp/packages/commit/b3e8c5741ecb99439737ad0eb2b9b16aaccdc0f9"
+    },
+    {
+      "id": "commit:sema-lisp/packages:ba10f210ef0374979d319fd81d27e10201e1885b",
+      "kind": "commit",
+      "repo": "sema-lisp/packages",
+      "at": "2026-12-05T08:09:30.000+01:00",
+      "title": "docs: plan Token automation SDK and socket prerequisite",
+      "url": "https://github.com/sema-lisp/packages/commit/ba10f210ef0374979d319fd81d27e10201e1885b"
+    },
     {
       "id": "commit:sema-lisp/sema:6541d0889b862a7902f13faf60a1635bee629b62",
       "kind": "commit",
