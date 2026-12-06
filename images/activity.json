@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-06T06:19:26.565Z",
-  "since": "2026-11-22T06:19:26.565Z",
+  "fetchedAt": "2026-12-06T12:15:36.083Z",
+  "since": "2026-11-22T12:15:36.083Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:sema-lisp/sema:827a671f20bd1a5be8f7cd2bb73e480de5267e15",
+      "kind": "commit",
+      "repo": "sema-lisp/sema",
+      "at": "2026-12-06T11:14:08.000+01:00",
+      "title": "docs: give the real Zed install path and drop the run-task setup",
+      "url": "https://github.com/sema-lisp/sema/commit/827a671f20bd1a5be8f7cd2bb73e480de5267e15"
+    },
+    {
+      "id": "pr:sema-lisp/zed-sema:6",
+      "kind": "merge",
+      "repo": "sema-lisp/zed-sema",
+      "at": "2026-12-06T10:12:07Z",
+      "title": "fix: bundle the sema-run task so the ▶ works without setup",
+      "url": "https://github.com/sema-lisp/zed-sema/pull/6"
+    },
     {
       "id": "commit:sema-lisp/sema:464934fd6038ee08af70febbd02c2fc3ebdb22d8",
       "kind": "commit",
@@ -11,6 +27,14 @@
       "at": "2026-12-05T08:27:29.000+01:00",
       "title": "docs: describe what the Zed run button actually does",
       "url": "https://github.com/sema-lisp/sema/commit/464934fd6038ee08af70febbd02c2fc3ebdb22d8"
+    },
+    {
+      "id": "commit:sema-lisp/zed-sema:d1bf7f19cd73b299d65bd01d67a03638e0359a85",
+      "kind": "commit",
+      "repo": "sema-lisp/zed-sema",
+      "at": "2026-12-05T08:27:17.000+01:00",
+      "title": "fix: bundle the sema-run task so the ▶ works without setup",
+      "url": "https://github.com/sema-lisp/zed-sema/commit/d1bf7f19cd73b299d65bd01d67a03638e0359a85"
     },
     {
       "id": "commit:sema-lisp/sema:fe816e90d194ea5c32e77132fcad6d47d9cf037e",
@@ -7149,150 +7173,6 @@
       "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/5f468fb4075d58b88121a835fc55fae066e91b7b"
     },
     {
-      "id": "commit:HelgeSverre/jt4000-sdk:fc3bf5661dbefd1f72532e4c6d052f2e3e0afc64",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-22T12:32:13.000+01:00",
-      "title": "justfile: shorter descriptions",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/fc3bf5661dbefd1f72532e4c6d052f2e3e0afc64"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:e358a03372088e3f0dac5fcd725ae94befd6a021",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-22T12:31:50.000+01:00",
-      "title": "Four new apps, a host build, and a window that looks like the synth",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/e358a03372088e3f0dac5fcd725ae94befd6a021"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:5b20bafa4cc94635aeb043ca33b5e96ebe6c3635",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T12:25:14.000+01:00",
-      "title": "Tint the hovered lane with the accent instead of lightening it",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/5b20bafa4cc94635aeb043ca33b5e96ebe6c3635"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:2029132e54c690acde932cdcfd4414638103f59d",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T12:20:08.000+01:00",
-      "title": "Keep the slot row divider unchanged on hover",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/2029132e54c690acde932cdcfd4414638103f59d"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:d8db7275492abd22c8b26ba9bbd404e8ca681d60",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T12:19:42.000+01:00",
-      "title": "Read and Send groups with pattern, bank and all; new slot rows",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/d8db7275492abd22c8b26ba9bbd404e8ca681d60"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:3be19c19f8d1368539afd128a82fa7f7d0c0e71f",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T12:06:31.000+01:00",
-      "title": "Start with an empty project; add Send all; fix editing after a cancelled read",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/3be19c19f8d1368539afd128a82fa7f7d0c0e71f"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:e7f9f99b5c0637d1694f41358abc2b2192c982a9",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T11:59:20.000+01:00",
-      "title": "Keep the patterns already received when a full read is cancelled",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/e7f9f99b5c0637d1694f41358abc2b2192c982a9"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:e2dc7166bbc61449fec5ccafe8e18f13f7716fec",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T11:50:20.000+01:00",
-      "title": "Add MIT licence; document cancelling and the wider send verification",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/e2dc7166bbc61449fec5ccafe8e18f13f7716fec"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:65690a6d877eb8bd38241a0e02c06bc94ba8ad07",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T11:40:07.000+01:00",
-      "title": "Read and send patterns over MIDI, transfer view, toolbar and skins",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/65690a6d877eb8bd38241a0e02c06bc94ba8ad07"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:40a7364bb2cf070af0d4a33b36fe0e24a39b736c",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T10:40:41.000+01:00",
-      "title": "Skins, pan and zoom, multi-note editing, and a fuller README",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/40a7364bb2cf070af0d4a33b36fe0e24a39b736c"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:f884bf6d6af410ab57fee9f2301eb67747f44f1d",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-22T10:37:54.000+01:00",
-      "title": "Add examples/speak: a talking typewriter",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/f884bf6d6af410ab57fee9f2301eb67747f44f1d"
-    },
-    {
-      "id": "commit:HelgeSverre/keystep2-editor:2f57bdeb8d4ff66450bba53288ecdeff2a9ac33b",
-      "kind": "commit",
-      "repo": "HelgeSverre/keystep2-editor",
-      "at": "2026-11-22T10:01:52.000+01:00",
-      "title": "KeyStep mk2 pattern editor and corrected file format",
-      "url": "https://github.com/HelgeSverre/keystep2-editor/commit/2f57bdeb8d4ff66450bba53288ecdeff2a9ac33b"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:827b711f3576a36511a1d643f9b7e5aeabae7686",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-22T09:53:37.000+01:00",
-      "title": "tools: one-line errors instead of tracebacks",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/827b711f3576a36511a1d643f9b7e5aeabae7686"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fd9749a75f16b98cc8d6b3145d7336f8b316670f",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-22T09:50:44.000+01:00",
-      "title": "Prepare release 0.6.4",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fd9749a75f16b98cc8d6b3145d7336f8b316670f"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:090e3c9664e65a755853db140a1b50218371751f",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-22T09:46:38.000+01:00",
-      "title": "flash.py: tell a stale bootloader port from a bootloader that is still running",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/090e3c9664e65a755853db140a1b50218371751f"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:e51d32ae68ce747f5ca74808a0fda10d3e6306a8",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-22T09:43:09.000+01:00",
-      "title": "flash.py: verify the bootloader before erasing, confirm the app started",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/e51d32ae68ce747f5ca74808a0fda10d3e6306a8"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f689e94417bdc04ab623209336c418e53c04a2e3",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-22T09:42:20.000+01:00",
-      "title": "fix: open a new window as a window, not a tab, unless the system prefers tabs",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f689e94417bdc04ab623209336c418e53c04a2e3"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:29fc88011342bd543f07523eb3b4eb8c99de4c3f",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-22T09:05:46.000Z",
-      "title": "Update Helge Terminal to v0.6.4",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/29fc88011342bd543f07523eb3b4eb8c99de4c3f"
-    },
-    {
       "id": "release:sema-lisp/sema:463196272",
       "kind": "release",
       "repo": "sema-lisp/sema",
@@ -7347,14 +7227,6 @@
       "at": "2026-11-26T14:23:40Z",
       "title": "v0.6.5",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:454323058",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-22T09:05:44Z",
-      "title": "v0.6.4",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.4"
     },
     {
       "id": "release:HelgeSverre/token:465552183",
