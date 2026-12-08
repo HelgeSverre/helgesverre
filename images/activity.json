@@ -1,9 +1,73 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-07T00:34:20.834Z",
-  "since": "2026-11-23T00:34:20.834Z",
+  "fetchedAt": "2026-12-08T00:30:54.508Z",
+  "since": "2026-11-24T00:30:54.508Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/ollama-gui:17dea5abc30062c5f0e0868d49c896f761f44dee",
+      "kind": "commit",
+      "repo": "HelgeSverre/ollama-gui",
+      "at": "2026-12-07T15:52:35.000+01:00",
+      "title": "ci: run Dependabot at 04:00 Oslo time on Mondays",
+      "url": "https://github.com/HelgeSverre/ollama-gui/commit/17dea5abc30062c5f0e0868d49c896f761f44dee"
+    },
+    {
+      "id": "commit:HelgeSverre/ollama-gui:cc9a213492e58a82ad2189ef38bae429e47a0578",
+      "kind": "commit",
+      "repo": "HelgeSverre/ollama-gui",
+      "at": "2026-12-07T15:51:22.000+01:00",
+      "title": "ci: publish the Docker image on release tags only",
+      "url": "https://github.com/HelgeSverre/ollama-gui/commit/cc9a213492e58a82ad2189ef38bae429e47a0578"
+    },
+    {
+      "id": "commit:HelgeSverre/ollama-gui:cbbc15c0af19540fef34ca704a44e1cceaf8a414",
+      "kind": "commit",
+      "repo": "HelgeSverre/ollama-gui",
+      "at": "2026-12-07T15:46:52.000+01:00",
+      "title": "chore: bump dependencies, refresh model catalog, release 2.0.8",
+      "url": "https://github.com/HelgeSverre/ollama-gui/commit/cbbc15c0af19540fef34ca704a44e1cceaf8a414"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:c25519343a982dedf5d0563736745fe451fb2396",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-07T01:50:32.000+01:00",
+      "title": "Docs: the performance redesign in the design, the guide and its page; native display previews",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/c25519343a982dedf5d0563736745fe451fb2396"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:c713482f32c0ca7e69d1ca8a93f3553fc6a7381c",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-07T01:50:31.000+01:00",
+      "title": "Performance redesign: looper takes, four-track overview, waiting changes",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/c713482f32c0ca7e69d1ca8a93f3553fc6a7381c"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:744df7ddc902bfc513bcf6d9b15028fb00c58f69",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-07T01:28:45.000+01:00",
+      "title": "Display previews at native size; build with the stock fonts to compare",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/744df7ddc902bfc513bcf6d9b15028fb00c58f69"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:6093fc657f632a2500997bdf87590f8ae890c506",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-07T00:28:59.000+01:00",
+      "title": "Transport: Play while playing changes nothing; pattern changes at the next bar; Chain phrase",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/6093fc657f632a2500997bdf87590f8ae890c506"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:df7b28c33b5091733beb75b34689d318b26b3b45",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-07T00:23:38.000+01:00",
+      "title": "Engine song clock and queued changes; 128 steps; store format 3",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/df7b28c33b5091733beb75b34689d318b26b3b45"
+    },
     {
       "id": "commit:sema-lisp/sema:827a671f20bd1a5be8f7cd2bb73e480de5267e15",
       "kind": "commit",
@@ -7005,134 +7069,6 @@
       "url": "https://github.com/HelgeSverre/helge-launcher/commit/f0e0d413cc6a40e6efc533ec601f6c927eaa6e92"
     },
     {
-      "id": "commit:HelgeSverre/helge-launcher:007d56791035d0d89dba60007538b834a6af5ca2",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-23T23:50:21.000+01:00",
-      "title": "Key caps: one cap per key in the system font",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/007d56791035d0d89dba60007538b834a6af5ca2"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:7e377911525cf3e1f81857df243677594ee8cc29",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-23T22:01:38.000+01:00",
-      "title": "Calculator engine, richer AI chat, Apple emoji names",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/7e377911525cf3e1f81857df243677594ee8cc29"
-    },
-    {
-      "id": "commit:HelgeSverre/sql-splitter:f3327664376d9f1b520001f9114064e0a6774a4b",
-      "kind": "commit",
-      "repo": "HelgeSverre/sql-splitter",
-      "at": "2026-11-23T14:30:19.000+01:00",
-      "title": "ci: expire non-release artifacts after 7 days",
-      "url": "https://github.com/HelgeSverre/sql-splitter/commit/f3327664376d9f1b520001f9114064e0a6774a4b"
-    },
-    {
-      "id": "commit:HelgeSverre/sourcefour:e79c230cb26a155ef041719dbbec62a6ddb05027",
-      "kind": "commit",
-      "repo": "HelgeSverre/sourcefour",
-      "at": "2026-11-23T14:30:16.000+01:00",
-      "title": "ci: expire non-release artifacts after 7 days",
-      "url": "https://github.com/HelgeSverre/sourcefour/commit/e79c230cb26a155ef041719dbbec62a6ddb05027"
-    },
-    {
-      "id": "commit:HelgeSverre/token:f2e1369c6517e0aeae780de9f3e7fd7f0665ae63",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-11-23T14:30:13.000+01:00",
-      "title": "ci: expire non-release artifacts after 7 days",
-      "url": "https://github.com/HelgeSverre/token/commit/f2e1369c6517e0aeae780de9f3e7fd7f0665ae63"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:89c1c73e6be35c401e77a16c4245edcdbc665a5e",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-23T14:30:10.000+01:00",
-      "title": "ci: expire non-release artifacts after 7 days",
-      "url": "https://github.com/HelgeSverre/glue/commit/89c1c73e6be35c401e77a16c4245edcdbc665a5e"
-    },
-    {
-      "id": "commit:HelgeSverre/codemagic-skill:6eaf364b0206f5d902c4dd2bfa7424be0d868d81",
-      "kind": "commit",
-      "repo": "HelgeSverre/codemagic-skill",
-      "at": "2026-11-23T14:30:06.000+01:00",
-      "title": "ci: expire non-release artifacts after 7 days",
-      "url": "https://github.com/HelgeSverre/codemagic-skill/commit/6eaf364b0206f5d902c4dd2bfa7424be0d868d81"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:19288ebbd5550d673a01fe64f5b42ad637f5a304",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-11-23T13:52:40.000+01:00",
-      "title": "ci: expire non-tag package artifacts after 7 days",
-      "url": "https://github.com/HelgeSverre/splash/commit/19288ebbd5550d673a01fe64f5b42ad637f5a304"
-    },
-    {
-      "id": "commit:sema-lisp/sema:51389ac2e43683a4a272c768e50682c7542649de",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-23T11:48:27.000+01:00",
-      "title": "fix(playground): renew WebMCP token and follow the current WebMCP API (#185)",
-      "url": "https://github.com/sema-lisp/sema/commit/51389ac2e43683a4a272c768e50682c7542649de"
-    },
-    {
-      "id": "commit:HelgeSverre/ollama-gui:f8cc0734b54aa5153fb3efa0ff3b86b7ab12450a",
-      "kind": "commit",
-      "repo": "HelgeSverre/ollama-gui",
-      "at": "2026-11-23T11:15:39.000+01:00",
-      "title": "chore: release 2.0.7",
-      "url": "https://github.com/HelgeSverre/ollama-gui/commit/f8cc0734b54aa5153fb3efa0ff3b86b7ab12450a"
-    },
-    {
-      "id": "commit:HelgeSverre/ollama-gui:0982033be287072f6aac6d02232387f4703ca1ba",
-      "kind": "commit",
-      "repo": "HelgeSverre/ollama-gui",
-      "at": "2026-11-23T11:15:32.000+01:00",
-      "title": "chore: refresh Ollama model catalog",
-      "url": "https://github.com/HelgeSverre/ollama-gui/commit/0982033be287072f6aac6d02232387f4703ca1ba"
-    },
-    {
-      "id": "commit:HelgeSverre/ollama-gui:d6fdd6dd5e86072200594b246a80195aecd2f343",
-      "kind": "commit",
-      "repo": "HelgeSverre/ollama-gui",
-      "at": "2026-11-23T11:15:32.000+01:00",
-      "title": "ci: stop running the model catalog refresh on a schedule",
-      "url": "https://github.com/HelgeSverre/ollama-gui/commit/d6fdd6dd5e86072200594b246a80195aecd2f343"
-    },
-    {
-      "id": "commit:HelgeSverre/ollama-gui:a4bf1ae8887f68daf057c68e8e7999f4de4a6c9a",
-      "kind": "commit",
-      "repo": "HelgeSverre/ollama-gui",
-      "at": "2026-11-23T11:15:32.000+01:00",
-      "title": "chore(deps-dev): bump jsdom from 30.1.3 to 31.0.1",
-      "url": "https://github.com/HelgeSverre/ollama-gui/commit/a4bf1ae8887f68daf057c68e8e7999f4de4a6c9a"
-    },
-    {
-      "id": "pr:sema-lisp/sema:185",
-      "kind": "merge",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-23T10:48:28Z",
-      "title": "fix(playground): renew WebMCP token and follow the current WebMCP API",
-      "url": "https://github.com/sema-lisp/sema/pull/185"
-    },
-    {
-      "id": "commit:HelgeSverre/dbdump:3cea0e025769a7d0d3f893acf7608304969eaf20",
-      "kind": "commit",
-      "repo": "HelgeSverre/dbdump",
-      "at": "2026-11-23T10:40:56.000+01:00",
-      "title": "chore(release): prepare v1.5.1",
-      "url": "https://github.com/HelgeSverre/dbdump/commit/3cea0e025769a7d0d3f893acf7608304969eaf20"
-    },
-    {
-      "id": "commit:HelgeSverre/dbdump:2a74d7ef90bf3793a0015534676b5088467885f5",
-      "kind": "commit",
-      "repo": "HelgeSverre/dbdump",
-      "at": "2026-11-23T10:40:56.000+01:00",
-      "title": "chore(deps): bump klauspost/compress to 1.20.5",
-      "url": "https://github.com/HelgeSverre/dbdump/commit/2a74d7ef90bf3793a0015534676b5088467885f5"
-    },
-    {
       "id": "release:sema-lisp/sema:463196272",
       "kind": "release",
       "repo": "sema-lisp/sema",
@@ -7291,30 +7227,6 @@
       "at": "2026-11-24T18:28:52Z",
       "title": "v0.2.0",
       "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.2.0"
-    },
-    {
-      "id": "release:HelgeSverre/ollama-gui:455256782",
-      "kind": "release",
-      "repo": "HelgeSverre/ollama-gui",
-      "at": "2026-11-23T10:15:43Z",
-      "title": "v2.0.7",
-      "url": "https://github.com/HelgeSverre/ollama-gui/releases/tag/v2.0.7"
-    },
-    {
-      "id": "release:HelgeSverre/ollama-gui:455266912",
-      "kind": "release",
-      "repo": "HelgeSverre/ollama-gui",
-      "at": "2026-11-23T10:26:02Z",
-      "title": "v2.0.6",
-      "url": "https://github.com/HelgeSverre/ollama-gui/releases/tag/v2.0.6"
-    },
-    {
-      "id": "release:HelgeSverre/dbdump:455223751",
-      "kind": "release",
-      "repo": "HelgeSverre/dbdump",
-      "at": "2026-11-23T09:43:00Z",
-      "title": "v1.5.1",
-      "url": "https://github.com/HelgeSverre/dbdump/releases/tag/v1.5.1"
     }
   ]
 }
