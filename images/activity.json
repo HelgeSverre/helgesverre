@@ -1,9 +1,41 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T12:18:03.789Z",
-  "since": "2026-11-24T12:18:03.789Z",
+  "fetchedAt": "2026-12-08T18:16:09.592Z",
+  "since": "2026-11-24T18:16:09.592Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:84c94f67b9c218a879cd12d46ab03a08dc5c0584",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-08T15:21:48.000+01:00",
+      "title": "Prepare release 0.6.9",
+      "url": "https://github.com/HelgeSverre/terminal/commit/84c94f67b9c218a879cd12d46ab03a08dc5c0584"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:540975c83f1c17d478db74924c84f99adf4cf2ad",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-08T15:11:55.000+01:00",
+      "title": "feat: widen the grab area of split dividers",
+      "url": "https://github.com/HelgeSverre/terminal/commit/540975c83f1c17d478db74924c84f99adf4cf2ad"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:071bbdb9a0973d245f749f991a9f4d31fff9b29f",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-08T15:11:55.000+01:00",
+      "title": "perf: build the accessibility projection on demand",
+      "url": "https://github.com/HelgeSverre/terminal/commit/071bbdb9a0973d245f749f991a9f4d31fff9b29f"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:c8dba8e8981306dc09e38ec6d7b32696cef62952",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-08T14:39:53.000Z",
+      "title": "Update Helge Terminal to v0.6.9",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/c8dba8e8981306dc09e38ec6d7b32696cef62952"
+    },
     {
       "id": "commit:HelgeSverre/speak:3852bf0762e115d5458122ccb939b22255c4d9c6",
       "kind": "commit",
@@ -7061,14 +7093,6 @@
       "url": "https://github.com/HelgeSverre/helge-launcher/commit/a525a7587567f04a057caf78a0bdf9bc3f6880a0"
     },
     {
-      "id": "commit:HelgeSverre/helge-launcher:330a04c261d355fe767328443e8144ffca782a03",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-24T19:12:25.000+01:00",
-      "title": "Usage Statistics command",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/330a04c261d355fe767328443e8144ffca782a03"
-    },
-    {
       "id": "commit:HelgeSverre/homebrew-tap:5b50e05ee2127f06ffddf103445d7d9363381a48",
       "kind": "commit",
       "repo": "HelgeSverre/homebrew-tap",
@@ -7077,44 +7101,12 @@
       "url": "https://github.com/HelgeSverre/homebrew-tap/commit/5b50e05ee2127f06ffddf103445d7d9363381a48"
     },
     {
-      "id": "commit:HelgeSverre/helge-launcher:f0e0d413cc6a40e6efc533ec601f6c927eaa6e92",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-24T16:22:32.000+01:00",
-      "title": "Numbers as 1 000 000.00, right-aligned answers, <details> in chat",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/f0e0d413cc6a40e6efc533ec601f6c927eaa6e92"
-    },
-    {
-      "id": "release:HelgeSverre/speak:460632665",
+      "id": "release:HelgeSverre/terminal:473871550",
       "kind": "release",
-      "repo": "HelgeSverre/speak",
-      "at": "2026-11-27T13:25:13Z",
-      "title": "v0.1.0",
-      "url": "https://github.com/HelgeSverre/speak/releases/tag/v0.1.0"
-    },
-    {
-      "id": "release:sema-lisp/sema:463196272",
-      "kind": "release",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-30T10:14:49Z",
-      "title": "v2.0.2",
-      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.2"
-    },
-    {
-      "id": "release:sema-lisp/sema:460557550",
-      "kind": "release",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-27T12:11:15Z",
-      "title": "v2.0.1",
-      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
-    },
-    {
-      "id": "release:HelgeSverre/fedit:468906566",
-      "kind": "release",
-      "repo": "HelgeSverre/fedit",
-      "at": "2026-12-04T09:00:34Z",
-      "title": "v1.10.3",
-      "url": "https://github.com/HelgeSverre/fedit/releases/tag/v1.10.3"
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-08T14:39:51Z",
+      "title": "v0.6.9",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.9"
     },
     {
       "id": "release:HelgeSverre/terminal:466888085",
@@ -7147,6 +7139,38 @@
       "at": "2026-11-26T14:23:40Z",
       "title": "v0.6.5",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
+    },
+    {
+      "id": "release:HelgeSverre/speak:460632665",
+      "kind": "release",
+      "repo": "HelgeSverre/speak",
+      "at": "2026-11-27T13:25:13Z",
+      "title": "v0.1.0",
+      "url": "https://github.com/HelgeSverre/speak/releases/tag/v0.1.0"
+    },
+    {
+      "id": "release:sema-lisp/sema:463196272",
+      "kind": "release",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-30T10:14:49Z",
+      "title": "v2.0.2",
+      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.2"
+    },
+    {
+      "id": "release:sema-lisp/sema:460557550",
+      "kind": "release",
+      "repo": "sema-lisp/sema",
+      "at": "2026-11-27T12:11:15Z",
+      "title": "v2.0.1",
+      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.1"
+    },
+    {
+      "id": "release:HelgeSverre/fedit:468906566",
+      "kind": "release",
+      "repo": "HelgeSverre/fedit",
+      "at": "2026-12-04T09:00:34Z",
+      "title": "v1.10.3",
+      "url": "https://github.com/HelgeSverre/fedit/releases/tag/v1.10.3"
     },
     {
       "id": "release:HelgeSverre/token:465552183",
