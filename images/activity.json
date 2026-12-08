@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T06:21:15.161Z",
-  "since": "2026-11-24T06:21:15.161Z",
+  "fetchedAt": "2026-12-08T12:18:03.789Z",
+  "since": "2026-11-24T12:18:03.789Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/speak:3852bf0762e115d5458122ccb939b22255c4d9c6",
+      "kind": "commit",
+      "repo": "HelgeSverre/speak",
+      "at": "2026-12-08T11:05:00.000+01:00",
+      "title": "Build on the stable toolchain; fix the clippy lint stable 1.100 adds",
+      "url": "https://github.com/HelgeSverre/speak/commit/3852bf0762e115d5458122ccb939b22255c4d9c6"
+    },
+    {
+      "id": "pr:HelgeSverre/speak:1",
+      "kind": "merge",
+      "repo": "HelgeSverre/speak",
+      "at": "2026-12-08T10:05:01Z",
+      "title": "Build on the stable toolchain; fix the clippy lint stable 1.100 adds",
+      "url": "https://github.com/HelgeSverre/speak/pull/1"
+    },
     {
       "id": "commit:HelgeSverre/ollama-gui:17dea5abc30062c5f0e0868d49c896f761f44dee",
       "kind": "commit",
@@ -7069,6 +7085,14 @@
       "url": "https://github.com/HelgeSverre/helge-launcher/commit/f0e0d413cc6a40e6efc533ec601f6c927eaa6e92"
     },
     {
+      "id": "release:HelgeSverre/speak:460632665",
+      "kind": "release",
+      "repo": "HelgeSverre/speak",
+      "at": "2026-11-27T13:25:13Z",
+      "title": "v0.1.0",
+      "url": "https://github.com/HelgeSverre/speak/releases/tag/v0.1.0"
+    },
+    {
       "id": "release:sema-lisp/sema:463196272",
       "kind": "release",
       "repo": "sema-lisp/sema",
@@ -7195,14 +7219,6 @@
       "at": "2026-12-01T07:49:41Z",
       "title": "v0.7.1",
       "url": "https://github.com/HelgeSverre/ardvark/releases/tag/v0.7.1"
-    },
-    {
-      "id": "release:HelgeSverre/speak:460632665",
-      "kind": "release",
-      "repo": "HelgeSverre/speak",
-      "at": "2026-11-27T13:25:13Z",
-      "title": "v0.1.0",
-      "url": "https://github.com/HelgeSverre/speak/releases/tag/v0.1.0"
     },
     {
       "id": "release:HelgeSverre/nvmr:460586303",
