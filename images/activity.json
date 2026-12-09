@@ -1,9 +1,25 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T00:30:49.741Z",
-  "since": "2026-11-25T00:30:49.741Z",
+  "fetchedAt": "2026-12-09T12:21:05.404Z",
+  "since": "2026-11-25T12:21:05.404Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:b7c37285799a5664f86be42999b039f7cf5006c4",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-09T11:38:04.000+01:00",
+      "title": "chore(deps): update serde_json to 1.0.157 for RUSTSEC-2026-0649, -0650 and -0659",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/b7c37285799a5664f86be42999b039f7cf5006c4"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:94548588e4b6a9fa8c36facbdcbd7f443dcaafbe",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-09T11:27:18.000+01:00",
+      "title": "release: vst3-host 0.11.3",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/94548588e4b6a9fa8c36facbdcbd7f443dcaafbe"
+    },
     {
       "id": "commit:HelgeSverre/resume:440216b369ab80f69ff87648878788d28c39af72",
       "kind": "commit",
@@ -7141,28 +7157,20 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/a98b726bca5ee08fda05cb94239bb1d4a60a01a6"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:e8bebd1051ee8b466dbe7a2a6b8a3cb8e28e61d0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T13:01:18.000+01:00",
-      "title": "Benchmark native MySQL protocol OLTP peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/e8bebd1051ee8b466dbe7a2a6b8a3cb8e28e61d0"
+      "id": "release:HelgeSverre/rust-vst3-host:475011366",
+      "kind": "release",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-09T10:28:16Z",
+      "title": "v0.11.3",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.3"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:8f55e71c82acda6fc00f40a70f414dd46447a9d1",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T12:38:29.000+01:00",
-      "title": "Measure sustained CLI throughput with Server GC",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/8f55e71c82acda6fc00f40a70f414dd46447a9d1"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:412cf6df5c81e221dfd15571812ec1af5fe421dd",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-25T02:12:41.000+01:00",
-      "title": "Processes, Ports, Leftovers and Storage",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/412cf6df5c81e221dfd15571812ec1af5fe421dd"
+      "id": "release:HelgeSverre/rust-vst3-host:465089444",
+      "kind": "release",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-01T16:54:07Z",
+      "title": "v0.11.2",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.2"
     },
     {
       "id": "release:HelgeSverre/resume:474416702",
@@ -7267,14 +7275,6 @@
       "at": "2026-12-02T10:20:38Z",
       "title": "v0.4.1",
       "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
-    },
-    {
-      "id": "release:HelgeSverre/rust-vst3-host:465089444",
-      "kind": "release",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T16:54:07Z",
-      "title": "v0.11.2",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.2"
     },
     {
       "id": "release:HelgeSverre/splash:463740504",
