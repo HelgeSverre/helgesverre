@@ -1,9 +1,97 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T18:16:09.592Z",
-  "since": "2026-11-24T18:16:09.592Z",
+  "fetchedAt": "2026-12-09T00:30:49.741Z",
+  "since": "2026-11-25T00:30:49.741Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/resume:440216b369ab80f69ff87648878788d28c39af72",
+      "kind": "commit",
+      "repo": "HelgeSverre/resume",
+      "at": "2026-12-08T23:33:34.000+01:00",
+      "title": "Create GitHub release automatically in release workflow",
+      "url": "https://github.com/HelgeSverre/resume/commit/440216b369ab80f69ff87648878788d28c39af72"
+    },
+    {
+      "id": "commit:HelgeSverre/resume:e499ebf25030834e3b65f4ed60a53bb0ff99bce1",
+      "kind": "commit",
+      "repo": "HelgeSverre/resume",
+      "at": "2026-12-08T23:25:20.000+01:00",
+      "title": "Release 1.2.0",
+      "url": "https://github.com/HelgeSverre/resume/commit/e499ebf25030834e3b65f4ed60a53bb0ff99bce1"
+    },
+    {
+      "id": "commit:HelgeSverre/resume:dbd52fdc793be31a556f1297da8847d0fbd3687b",
+      "kind": "commit",
+      "repo": "HelgeSverre/resume",
+      "at": "2026-12-08T23:25:20.000+01:00",
+      "title": "Add Home/End navigation, newest-first streaming, and permission-mode resume flags",
+      "url": "https://github.com/HelgeSverre/resume/commit/dbd52fdc793be31a556f1297da8847d0fbd3687b"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:1c773e1907ff89153dd9a29bbbb60153608b700c",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-08T22:47:14.000+01:00",
+      "title": "Guide page: looping and programs in the headline, the channel layer and Memory",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/1c773e1907ff89153dd9a29bbbb60153608b700c"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:15b7d44c2b9aee5a48514d5a6a1ba9acc56dfc85",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-08T22:37:11.000+01:00",
+      "title": "Docs: program select is on the unit",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/15b7d44c2b9aee5a48514d5a6a1ba9acc56dfc85"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:b1ce25691df55c905987461ea365cc5f9f31e752",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-08T22:31:56.000+01:00",
+      "title": "Docs: what is on the unit now; README lists the looper, programs and oledshot",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/b1ce25691df55c905987461ea365cc5f9f31e752"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:940e2646c4018c7e6a130c3e1c46cdbb8ed581ef",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-08T22:22:48.000+01:00",
+      "title": "Docs: program and bank select, with what the best-selling synths and the Virus take",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/940e2646c4018c7e6a130c3e1c46cdbb8ed581ef"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:03534cb6ea6b42accbc2daf2f582b0424ce44b7e",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-08T22:22:48.000+01:00",
+      "title": "Program and bank select per track, held on a clash",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/03534cb6ea6b42accbc2daf2f582b0424ce44b7e"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:a5d24e47bd567a2f57ed856d91de8277bba16550",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-08T22:19:42.000+01:00",
+      "title": "acid: saved patterns with a sound each, MIDI clock, channel, transpose and CCs",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/a5d24e47bd567a2f57ed856d91de8277bba16550"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:0042acb59d1d30436c7ad8958ca60297e64ac6b2",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-08T22:19:42.000+01:00",
+      "title": "Window: the EEPROM survives the power switch, and --script takes midi=",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/0042acb59d1d30436c7ad8958ca60297e64ac6b2"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:7f9f3502d956fcd835fc409414fe9c159730fe83",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-08T21:36:39.000+01:00",
+      "title": "Length in bars and steps with a ruler; Clear automation spelled out",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/7f9f3502d956fcd835fc409414fe9c159730fe83"
+    },
     {
       "id": "commit:HelgeSverre/terminal:84c94f67b9c218a879cd12d46ab03a08dc5c0584",
       "kind": "commit",
@@ -7077,28 +7165,12 @@
       "url": "https://github.com/HelgeSverre/helge-launcher/commit/412cf6df5c81e221dfd15571812ec1af5fe421dd"
     },
     {
-      "id": "commit:HelgeSverre/jt4000-sdk:7189e982b9fc044fab9fc064f8897f9b1bc0c19d",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-24T21:59:00.000+01:00",
-      "title": "JT-4000M support: board detection, its display pin and MIDI socket, simulator --board m, flasher and fetch for both synths",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/7189e982b9fc044fab9fc064f8897f9b1bc0c19d"
-    },
-    {
-      "id": "commit:HelgeSverre/helge-launcher:a525a7587567f04a057caf78a0bdf9bc3f6880a0",
-      "kind": "commit",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-24T19:24:53.000+01:00",
-      "title": "Release 0.2.0",
-      "url": "https://github.com/HelgeSverre/helge-launcher/commit/a525a7587567f04a057caf78a0bdf9bc3f6880a0"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:5b50e05ee2127f06ffddf103445d7d9363381a48",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-24T18:28:53.000Z",
-      "title": "helge-launcher 0.2.0",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/5b50e05ee2127f06ffddf103445d7d9363381a48"
+      "id": "release:HelgeSverre/resume:474416702",
+      "kind": "release",
+      "repo": "HelgeSverre/resume",
+      "at": "2026-12-08T22:28:20Z",
+      "title": "v1.2.0",
+      "url": "https://github.com/HelgeSverre/resume/releases/tag/v1.2.0"
     },
     {
       "id": "release:HelgeSverre/terminal:473871550",
@@ -7259,14 +7331,6 @@
       "at": "2026-11-27T11:26:57Z",
       "title": "v0.1.2",
       "url": "https://github.com/HelgeSverre/nvmr/releases/tag/v0.1.2"
-    },
-    {
-      "id": "release:HelgeSverre/helge-launcher:457172402",
-      "kind": "release",
-      "repo": "HelgeSverre/helge-launcher",
-      "at": "2026-11-24T18:28:52Z",
-      "title": "v0.2.0",
-      "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.2.0"
     }
   ]
 }
