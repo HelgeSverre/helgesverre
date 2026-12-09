@@ -1,9 +1,33 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T12:21:05.404Z",
-  "since": "2026-11-25T12:21:05.404Z",
+  "fetchedAt": "2026-12-09T18:15:55.480Z",
+  "since": "2026-11-25T18:15:55.480Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:99ada1f3030816dbcac39cdfc758395128bc9bbb",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-09T16:42:08.000+01:00",
+      "title": "web: stock firmware explains why it does not play or flash to the simulated synth; link to the repo",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/99ada1f3030816dbcac39cdfc758395128bc9bbb"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:eddd6f336900309d0c9b77184fe7f9fbc11f7bc1",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-09T16:35:46.000+01:00",
+      "title": "web: run the examples in the page, and deploy to jt4000.vercel.app",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/eddd6f336900309d0c9b77184fe7f9fbc11f7bc1"
+    },
+    {
+      "id": "commit:HelgeSverre/jt4000-sdk:3c7a8e818c04f4c8cd0da57d120256e3f166beee",
+      "kind": "commit",
+      "repo": "HelgeSverre/jt4000-sdk",
+      "at": "2026-12-09T16:14:18.000+01:00",
+      "title": "Add web/: a browser flasher and image checker with the example library",
+      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/3c7a8e818c04f4c8cd0da57d120256e3f166beee"
+    },
     {
       "id": "commit:HelgeSverre/rust-vst3-host:b7c37285799a5664f86be42999b039f7cf5006c4",
       "kind": "commit",
@@ -6867,294 +6891,6 @@
       "at": "2026-11-25T19:17:18.000+01:00",
       "title": "Record latest native database peer benchmarks",
       "url": "https://github.com/HelgeSverre/fsdb/commit/a0d579c2a9af6a57f34be31e786df26db062c59b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:b7507ba8af199673d34554432d45bc122967ff6a",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-25T19:09:08.000+01:00",
-      "title": "chore: fix iOS Swift 6 build and eliminate all compiler warnings and deprecations",
-      "url": "https://github.com/HelgeSverre/terminal/commit/b7507ba8af199673d34554432d45bc122967ff6a"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:64f67e1fb21cfbc532db58692f276fd6a51cc8e8",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T19:07:57.000+01:00",
-      "title": "Lock lower-isolation joined partner ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/64f67e1fb21cfbc532db58692f276fd6a51cc8e8"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:fa76702ca892af30f38d69650c795d3f4b59b9df",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T18:51:46.000+01:00",
-      "title": "Reuse partner range claims inside joined view updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/fa76702ca892af30f38d69650c795d3f4b59b9df"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c15c04122f8c02695ebfb5a6762afabb52fba7b4",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T18:40:00.000+01:00",
-      "title": "Match MySQL UTF-8 full-text word boundaries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c15c04122f8c02695ebfb5a6762afabb52fba7b4"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:44027dec7499dd6e85e5b3976c5b67b9caa5a02f",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T18:25:10.000+01:00",
-      "title": "Support overlays on geographic point collections",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/44027dec7499dd6e85e5b3976c5b67b9caa5a02f"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:5b24b39477a6d5e611e83d676845b98bbce89457",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T18:10:24.000+01:00",
-      "title": "Count one-sided correlated integer index ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/5b24b39477a6d5e611e83d676845b98bbce89457"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:46b804ee9bde76151c2d6776581047bc500b7089",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T18:01:34.000+01:00",
-      "title": "Compare Fsdb with native peers and ARM64 Percona",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/46b804ee9bde76151c2d6776581047bc500b7089"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d3b25c8acdaa8faf3e59449a79846f087b4e65a0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T17:46:07.000+01:00",
-      "title": "Use pinned MySQL case maps for legacy full-text postings",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d3b25c8acdaa8faf3e59449a79846f087b4e65a0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d54281b35e6c4087e65ead69de60e56da2c56317",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T17:34:17.000+01:00",
-      "title": "Use collation lowercase boundaries in Boolean ngram queries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d54281b35e6c4087e65ead69de60e56da2c56317"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b15730220e4ed78b414aaee04c0669f2c1db4849",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T17:24:34.000+01:00",
-      "title": "Use pinned Chinese 0900 weights for full-text postings",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b15730220e4ed78b414aaee04c0669f2c1db4849"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:96ac9df19960230d368b393afb41dab808bd59b2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T17:16:22.000+01:00",
-      "title": "Use nonlocking joined update partner reads at lower isolation levels",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/96ac9df19960230d368b393afb41dab808bd59b2"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:6651e2ed682ee49661d719936e9c30d04fd667e6",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T17:09:10.000+01:00",
-      "title": "Wait for qualifying inserts into joined update read ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/6651e2ed682ee49661d719936e9c30d04fd667e6"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:70268ada350d05b44a6e9e83660226d531a1a912",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T16:57:54.000+01:00",
-      "title": "Use joined update ranges when preparing partner read locks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/70268ada350d05b44a6e9e83660226d531a1a912"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d3e48cbd2a0ced15973d3ecbbfdd16b6b343796c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T16:44:18.000+01:00",
-      "title": "Use composite range probes for joined view updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d3e48cbd2a0ced15973d3ecbbfdd16b6b343796c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b347b3a54b7b265da904f75a6fc1e34ca3539a33",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T16:36:04.000+01:00",
-      "title": "Explain selected index prefixes for joined view updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b347b3a54b7b265da904f75a6fc1e34ca3539a33"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:eeb9a42b5f61974b41d85156b1cd03050261bba0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T16:26:54.000+01:00",
-      "title": "Benchmark native peers after joined update prefix probes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/eeb9a42b5f61974b41d85156b1cd03050261bba0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c894409b88328713b2c706b7e1eee31a76f48d9d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T16:09:08.000+01:00",
-      "title": "Use selective index prefixes for joined update sources",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c894409b88328713b2c706b7e1eee31a76f48d9d"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:76ad342899b4666eb4dfabf7fa64a8ce0855ee18",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T16:01:26.000+01:00",
-      "title": "Show primary probes for bound joined-view updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/76ad342899b4666eb4dfabf7fa64a8ce0855ee18"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d36375e7ce408ea77e1dcc0c79c1906a75acaeac",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T15:47:35.000+01:00",
-      "title": "Use MySQL weights for Chinese 0900 SQL collation",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d36375e7ce408ea77e1dcc0c79c1906a75acaeac"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2fa923d2ddcbc79fd6cdb06e29afe178060fc9ca",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T15:35:11.000+01:00",
-      "title": "Record Chinese collation impact on tied full-text scores",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2fa923d2ddcbc79fd6cdb06e29afe178060fc9ca"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:8174e0b26c7fd58fc4c4e10f33dbc5e8607b31c2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T15:35:11.000+01:00",
-      "title": "Narrow joined update locks to bound target keys",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/8174e0b26c7fd58fc4c4e10f33dbc5e8607b31c2"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f1c483819663f4e6be4af9e13d3017b79402f5d2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T15:28:23.000+01:00",
-      "title": "Probe primary keys for bound joined updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f1c483819663f4e6be4af9e13d3017b79402f5d2"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:68b3271d0705b6f25a4bcb4b77a4a73064574546",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T15:18:07.000+01:00",
-      "title": "Match MySQL geographic point predicate precision",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/68b3271d0705b6f25a4bcb4b77a4a73064574546"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f092662b73349ea1e22fae4fe77808e9cb6c32c2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T15:03:26.000+01:00",
-      "title": "Benchmark native peers under hot-row contention",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f092662b73349ea1e22fae4fe77808e9cb6c32c2"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5f87b062198c7d58768ca8341f014a82d8620563",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-25T15:01:36.000+01:00",
-      "title": "docs: archive historical ledgers, condense status to 0.6.4, update README, BUGS, AGENTS, and conformance",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5f87b062198c7d58768ca8341f014a82d8620563"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:18ab67d4d418f96027e16eaf6a0a56b9e4cbb4dc",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-25T15:01:36.000+01:00",
-      "title": "feat: adopt Swift 6 language mode across all targets and tooling",
-      "url": "https://github.com/HelgeSverre/terminal/commit/18ab67d4d418f96027e16eaf6a0a56b9e4cbb4dc"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:cdc1a2d0ee268217104e45a2f06a017a0a0f0ff3",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T14:47:39.000+01:00",
-      "title": "Support geographic point-set overlays",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/cdc1a2d0ee268217104e45a2f06a017a0a0f0ff3"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f934a47947d8913bbf9c2229573e1815baf78ce0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T14:32:52.000+01:00",
-      "title": "Narrow joined view deletes to bound primary keys",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f934a47947d8913bbf9c2229573e1815baf78ce0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:5e43bad0aa0978378bf1ae26655fc9ae6a559e3f",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T14:22:26.000+01:00",
-      "title": "Keep indexed MATCH scores in joined view deletes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/5e43bad0aa0978378bf1ae26655fc9ae6a559e3f"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:35d681d2e4ae0d23149ec72a79f57be952e61dd9",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-25T14:20:41.000+01:00",
-      "title": "refactor: split TerminalEmulator and TerminalSession, add DECRQSS DECSNLS/DECSLPP and Metal Kitty pixel oracle",
-      "url": "https://github.com/HelgeSverre/terminal/commit/35d681d2e4ae0d23149ec72a79f57be952e61dd9"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:570bc6f38d80c0e1d8d19d161d259c5bb70fda9d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T14:15:30.000+01:00",
-      "title": "Delete through mergeable views in multi-table joins",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/570bc6f38d80c0e1d8d19d161d259c5bb70fda9d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:77c5ea77fe7b8d5925db8a08606284f83b9d9e6a",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-25T14:01:20.000+01:00",
-      "title": "perf: pack snapshot colors/kinds, reuse renderer buffers, use byte OSC buffer and KERN_PROCARGS2, extract RecoveryCoordinator",
-      "url": "https://github.com/HelgeSverre/terminal/commit/77c5ea77fe7b8d5925db8a08606284f83b9d9e6a"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d839bc553000c353f3738849496c04150987c34d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T14:00:33.000+01:00",
-      "title": "Match MySQL joined DELETE view and CTE semantics",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d839bc553000c353f3738849496c04150987c34d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:80a8e08e3bdb9141ed751f301179cb295ec3d82b",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-25T13:47:36.000+01:00",
-      "title": "chore: fix library boundary, UIKit selection/AX, DEC lookup, and build/CI hygiene",
-      "url": "https://github.com/HelgeSverre/terminal/commit/80a8e08e3bdb9141ed751f301179cb295ec3d82b"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:38532f0e83da2c2c71ef3c4c848f4cd351bb4708",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T13:45:21.000+01:00",
-      "title": "Count correlated integer ranges from composite indexes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/38532f0e83da2c2c71ef3c4c848f4cd351bb4708"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:a98b726bca5ee08fda05cb94239bb1d4a60a01a6",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-25T13:33:56.000+01:00",
-      "title": "Benchmark correlated and feature SQL across native peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/a98b726bca5ee08fda05cb94239bb1d4a60a01a6"
     },
     {
       "id": "release:HelgeSverre/rust-vst3-host:475011366",
