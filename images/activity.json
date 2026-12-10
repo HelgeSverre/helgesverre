@@ -1,9 +1,281 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-10T00:35:32.872Z",
-  "since": "2026-11-26T00:35:32.872Z",
+  "fetchedAt": "2026-12-10T18:19:55.357Z",
+  "since": "2026-11-26T18:19:55.357Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:fb270e04171a36826b4065a9e31a6b413c144960",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:18:14.000+01:00",
+      "title": "test(rt): route a deferred MIDI learn through the control link's rebuild",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/fb270e04171a36826b4065a9e31a6b413c144960"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:aaac6eee53a792493d826456b9d817748decb08b",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:17:51.000+01:00",
+      "title": "test(editor): run the link smoke with the Plugin lock held elsewhere",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/aaac6eee53a792493d826456b9d817748decb08b"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:2ea8613a552f816475b16f4b040c909272abfa44",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:14:23.000+01:00",
+      "title": "feat(editor): ControlLink::service_run_loop drives a Linux editor's run loop",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/2ea8613a552f816475b16f4b040c909272abfa44"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:720b6f75298f2e8f4c3317d6f843abc92a0c7422",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:12:54.000+01:00",
+      "title": "docs(window): say Windows still opens a with_link editor under the Plugin lock",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/720b6f75298f2e8f4c3317d6f843abc92a0c7422"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:f04a16bfce5d32e87b093a66ffe3ad8a042f7e13",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:12:15.000+01:00",
+      "title": "fix(editor): size the macOS editor window before the view is attached",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/f04a16bfce5d32e87b093a66ffe3ad8a042f7e13"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:53a8fcad4fe74b99e702a55e730c644f6aa543c9",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:08:21.000+01:00",
+      "title": "feat: Parameter and PluginUnit implement Default",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/53a8fcad4fe74b99e702a55e730c644f6aa543c9"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:8aa53ca1f021dcfd08d7187790ec071b2f619f14",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:07:22.000+01:00",
+      "title": "feat: re-export ControlLink from the crate root",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/8aa53ca1f021dcfd08d7187790ec071b2f619f14"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:59035c94370182cccb0e013726e566edc6ef2619",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:06:59.000+01:00",
+      "title": "fix(rt): a rebuild dropped before its install leaves its tables stale",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/59035c94370182cccb0e013726e566edc6ef2619"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:d0a8c403204929296f03ac106e15c671e3e336dc",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:04:58.000+01:00",
+      "title": "perf(units): get_units takes the stale mark a control link leaves",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/d0a8c403204929296f03ac106e15c671e3e336dc"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:5f594a060be31e7e71ca4f4ac9bc9cbcdd900c7e",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T12:03:08.000+01:00",
+      "title": "fix(rt): service_host_requests applies the latency and IO restarts a control link took",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/5f594a060be31e7e71ca4f4ac9bc9cbcdd900c7e"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:34e69fcc65ed2f830adb281bb3667f660eac7158",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:55:20.000+01:00",
+      "title": "docs(readme): show the library in use, document concepts, platforms and features",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/34e69fcc65ed2f830adb281bb3667f660eac7158"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:5834631bb3e4fd9692ec5029f19dd25cf83dddaf",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T11:47:29.000+01:00",
+      "title": "ci: build the release tools in Swift 6 mode, as the justfile does",
+      "url": "https://github.com/HelgeSverre/terminal/commit/5834631bb3e4fd9692ec5029f19dd25cf83dddaf"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:40bdaf4a196ad7953c26fdd1f1ed9051c6008126",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:39:29.000+01:00",
+      "title": "docs(changelog): link contributor names to their GitHub profiles",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/40bdaf4a196ad7953c26fdd1f1ed9051c6008126"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:225856d130d7aced0b424cfac6eb979d03d7ab67",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:36:49.000+01:00",
+      "title": "docs(changelog): credit the fork contributors by name",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/225856d130d7aced0b424cfac6eb979d03d7ab67"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:e8e6d63a5985a8357cc76ee10e5a60f960815f59",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T11:26:13.000+01:00",
+      "title": "Prepare release 0.7.0",
+      "url": "https://github.com/HelgeSverre/terminal/commit/e8e6d63a5985a8357cc76ee10e5a60f960815f59"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:866b5e5d2bbbc8bf3284e5529adc2d26745f4b54",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T11:24:39.000+01:00",
+      "title": "test: stress and time pane drags over a mosaic of streaming panes",
+      "url": "https://github.com/HelgeSverre/terminal/commit/866b5e5d2bbbc8bf3284e5529adc2d26745f4b54"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:6919d735651f8c824f323876dcd0c82fceebae87",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:18:46.000+01:00",
+      "title": "docs(changelog): record the changes ported from community forks",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/6919d735651f8c824f323876dcd0c82fceebae87"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:0099102bf7133428de5887968de0f6390f08e91e",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:18:31.000+01:00",
+      "title": "test: run the editor, preset and table rebuild through the control link against real plugins",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/0099102bf7133428de5887968de0f6390f08e91e"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:6a65c98230806a947a0962c92a420994a6b6daa7",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:07:00.000+01:00",
+      "title": "fix(buses): a main bus the plugin refuses at load stays inactive",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/6a65c98230806a947a0962c92a420994a6b6daa7"
+    },
+    {
+      "id": "commit:HelgeSverre/rust-vst3-host:5ee6885becbd54093de4d4377a8cc806a41b1813",
+      "kind": "commit",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T11:00:49.000+01:00",
+      "title": "fix: map an X11 editor window after fitting it to the editor",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/5ee6885becbd54093de4d4377a8cc806a41b1813"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:ca9910e6ef9a9696b8f9a9fa59ce5cce35e35aef",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-10T10:44:46.000Z",
+      "title": "Update Helge Terminal to v0.7.0",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/ca9910e6ef9a9696b8f9a9fa59ce5cce35e35aef"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:efd95d97447e49a373ec11954cbb5eab09a473d7",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T10:38:03.000+01:00",
+      "title": "refactor: let the drag controller own the pane grab gesture",
+      "url": "https://github.com/HelgeSverre/terminal/commit/efd95d97447e49a373ec11954cbb5eab09a473d7"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:aefbf442d5e59c4f575cc3a4bcea14b1e7ffab82",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T10:21:07.000+01:00",
+      "title": "feat: a dragged pane follows the pointer as a live miniature",
+      "url": "https://github.com/HelgeSverre/terminal/commit/aefbf442d5e59c4f575cc3a4bcea14b1e7ffab82"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:957ed8250a157dc93c44c99ba29053ae2f3a7f29",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T07:53:46.000+01:00",
+      "title": "test: cover pane moves in the pane lifecycle smoke",
+      "url": "https://github.com/HelgeSverre/terminal/commit/957ed8250a157dc93c44c99ba29053ae2f3a7f29"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:4e38de9b127b53af8d0829b09c79aecf182c4b3f",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T07:53:45.000+01:00",
+      "title": "feat: drag a pane to a new place in a split",
+      "url": "https://github.com/HelgeSverre/terminal/commit/4e38de9b127b53af8d0829b09c79aecf182c4b3f"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:de64c2257a9f1cc36db8e9245b60fe695e16f9bf",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T07:30:41.000+01:00",
+      "title": "feat: move a pane within a pane layout",
+      "url": "https://github.com/HelgeSverre/terminal/commit/de64c2257a9f1cc36db8e9245b60fe695e16f9bf"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:69b75819b47a72ea890f5fa9d9617468c0be5994",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T07:29:13.000+01:00",
+      "title": "refactor: remove the unreachable marked-text branch and atlasPressure switch",
+      "url": "https://github.com/HelgeSverre/terminal/commit/69b75819b47a72ea890f5fa9d9617468c0be5994"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:1d597511c9cbcb1e559829674d48fc67b1e30a6f",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T07:09:04.000+01:00",
+      "title": "fix: run the glyph and atlas smokes behind other windows",
+      "url": "https://github.com/HelgeSverre/terminal/commit/1d597511c9cbcb1e559829674d48fc67b1e30a6f"
+    },
+    {
+      "id": "commit:acidvegas/farming:d39b905521f179d0722ae9b88390bfd49029f28a",
+      "kind": "commit",
+      "repo": "acidvegas/farming",
+      "at": "2026-12-10T01:12:04.000Z",
+      "title": "Track new repo: HelgeSverre/jt4000-sdk",
+      "url": "https://github.com/acidvegas/farming/commit/d39b905521f179d0722ae9b88390bfd49029f28a"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:e33ccc46f429d891445cb3c288b67b7509d63f88",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-09T23:26:33.000+01:00",
+      "title": "docs: remove obsolete docs/status.md and update links",
+      "url": "https://github.com/HelgeSverre/terminal/commit/e33ccc46f429d891445cb3c288b67b7509d63f88"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:5d863ecee12ab25d2bce2e900a546ccff00c4e5e",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-09T23:26:18.000+01:00",
+      "title": "perf: batch glyph draw calls and replace 16 MiB legacy atlas with 1x1 white texture",
+      "url": "https://github.com/HelgeSverre/terminal/commit/5d863ecee12ab25d2bce2e900a546ccff00c4e5e"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:6d678f2fafec34511ef29ec90d9eb3ce9b57ad71",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-09T23:22:34.000+01:00",
+      "title": "refactor: move diagnostic and smoke harnesses into Sources/Terminal/Diagnostics",
+      "url": "https://github.com/HelgeSverre/terminal/commit/6d678f2fafec34511ef29ec90d9eb3ce9b57ad71"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:d13e3bf1a38eb84787fe76f1733514342b398a8c",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-09T23:21:35.000+01:00",
+      "title": "refactor: split large emulator, graphics, session, canvas, and renderer files",
+      "url": "https://github.com/HelgeSverre/terminal/commit/d13e3bf1a38eb84787fe76f1733514342b398a8c"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:7439d9a1660231fa3980199d7587151ca7762ac6",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-09T23:14:06.000+01:00",
+      "title": "refactor: call TerminalEmulator directly from HeadlessTerminal and TerminalSession",
+      "url": "https://github.com/HelgeSverre/terminal/commit/7439d9a1660231fa3980199d7587151ca7762ac6"
+    },
     {
       "id": "commit:HelgeSverre/jt4000-sdk:969710ab8fd542249ded7f0ee7ec5142e8c03d3a",
       "kind": "commit",
@@ -5773,838 +6045,6 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/980be9f18f0fa7450706289f59649ccad0709503"
     },
     {
-      "id": "commit:HelgeSverre/fsdb:b466570acf5c3bc1cab07d01f3f90f6f1a95c9a1",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T19:14:29.000+01:00",
-      "title": "Bind joined DELETE targets before join predicates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b466570acf5c3bc1cab07d01f3f90f6f1a95c9a1"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:ef5b22254c8766956b4f4f280cd5ed9032ab5815",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T18:59:34.000+01:00",
-      "title": "Match MySQL ngram phrase parsing and relevance",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/ef5b22254c8766956b4f4f280cd5ed9032ab5815"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:da01457b037bd9720d42fa586f53b57cd549ccc3",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T18:45:12.000+01:00",
-      "title": "Implement discrete Frechet distance for line strings",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/da01457b037bd9720d42fa586f53b57cd549ccc3"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:33557b91153c2fd3becf2fc657ef1b7defa8d2cb",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T18:29:43.000+01:00",
-      "title": "Group matching-collation correlated text keys once",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/33557b91153c2fd3becf2fc657ef1b7defa8d2cb"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2d38edcab4ea2518350c63387e09c3cdcbb169dc",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T18:04:31.000+01:00",
-      "title": "Reopen queued explicit lock lists after concurrent DDL",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2d38edcab4ea2518350c63387e09c3cdcbb169dc"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:e1aaad06f92068e1968629e0f5699eee0439d7f0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T17:12:18.000+01:00",
-      "title": "Honor transaction metadata when acquiring explicit table locks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/e1aaad06f92068e1968629e0f5699eee0439d7f0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:a4355f35133c5003239c3aeded313e35e94a60ad",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T16:54:08.000+01:00",
-      "title": "Keep table metadata locks across XA prepare and recovery",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/a4355f35133c5003239c3aeded313e35e94a60ad"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:899b506e77dc8d6f6cf49f69f47882f61dda41c7",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T16:42:19.000+01:00",
-      "title": "Record TablePlus administration and query cancellation findings",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/899b506e77dc8d6f6cf49f69f47882f61dda41c7"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:29a281ba024d38aebf05c164501ab7476bcf51c2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T16:28:10.000+01:00",
-      "title": "Retain metadata after statements fail on opened tables",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/29a281ba024d38aebf05c164501ab7476bcf51c2"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:5b9827b76b3ecafabd1d90ec6c35bd589ab491a0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T16:19:05.000+01:00",
-      "title": "Release eligible metadata locks on savepoint rollback",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/5b9827b76b3ecafabd1d90ec6c35bd589ab491a0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b0ceb27ab090f9990a1a752926d5aeb22e983a5a",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T16:06:39.000+01:00",
-      "title": "Prioritize queued table metadata writers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b0ceb27ab090f9990a1a752926d5aeb22e983a5a"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:18db0564433a384a6fa1e2541a7a0af88910e515",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T15:51:12.000+01:00",
-      "title": "Hold table metadata for ordinary transactions",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/18db0564433a384a6fa1e2541a7a0af88910e515"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:69c0c215da48efa3d51434e2e571e7b65f90c577",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T15:36:44.000+01:00",
-      "title": "Isolate primary range locks from replaced table snapshots",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/69c0c215da48efa3d51434e2e571e7b65f90c577"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:16d71bb1b3a03c4573d8d8aec48e9a2e76db1786",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T15:25:14.000+01:00",
-      "title": "Match MySQL locking for reverse composite primary ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/16d71bb1b3a03c4573d8d8aec48e9a2e76db1786"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:e0239e5668e82fafd9b8cef28ee78a17dd4f6516",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T15:13:55.000+01:00",
-      "title": "Lock reverse serializable scans on composite equality prefixes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/e0239e5668e82fafd9b8cef28ee78a17dd4f6516"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:a993cf5a04e34b05f14caf28dcc1759f49552480",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T15:08:10.000+01:00",
-      "title": "Verify TablePlus backup and restore against MySQL",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/a993cf5a04e34b05f14caf28dcc1759f49552480"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:75d94c6abe9bbf32e7d0018396057d5b6bd2ec05",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:59:32.000+01:00",
-      "title": "ci: drop the sanitizer fuzz job from CI; fuzzing stays a local just fuzz run",
-      "url": "https://github.com/HelgeSverre/terminal/commit/75d94c6abe9bbf32e7d0018396057d5b6bd2ec05"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2257848bcb27c36b55bb6a6cbca788799ebcfa17",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T14:55:27.000+01:00",
-      "title": "Match reverse serializable locks on single-column primary ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2257848bcb27c36b55bb6a6cbca788799ebcfa17"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:1758218950320c237a24f58e97527b4c928b762e",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T14:46:58.000+01:00",
-      "title": "Lock the visited prefix of forward serializable range scans",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/1758218950320c237a24f58e97527b4c928b762e"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:8892ac166009c76a635b5944373e5bad6b95dfaf",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T14:35:30.000+01:00",
-      "title": "Lock limited serializable primary-key lookups",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/8892ac166009c76a635b5944373e5bad6b95dfaf"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:6b7a737fdd67e15e8db677395eb10dcc5cd85123",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:27:31.000+01:00",
-      "title": "ci: pin Xcode 26.3 to match the local Swift 6.2.4 toolchain",
-      "url": "https://github.com/HelgeSverre/terminal/commit/6b7a737fdd67e15e8db677395eb10dcc5cd85123"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:9234a672cad0c0c585afaccb81bc9b717f85dfbb",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-26T14:23:41.000Z",
-      "title": "Update Helge Terminal to v0.6.5",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/9234a672cad0c0c585afaccb81bc9b717f85dfbb"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:026dcfc4dc5877dc01fcec8b82bca394d04ccdaa",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T14:20:57.000+01:00",
-      "title": "Record TablePlus client compatibility and dump gaps",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/026dcfc4dc5877dc01fcec8b82bca394d04ccdaa"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:5c944dd746607e94d187e09eef0a83cfd1f87072",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:20:04.000+01:00",
-      "title": "Revert \"fix: import ScreenCaptureKit with @preconcurrency so Xcode 16.4 CI builds RenderingCapture\"",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5c944dd746607e94d187e09eef0a83cfd1f87072"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ccf5a9bb7be299cacdd3c777a1d0c22fa6ea1251",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:20:04.000+01:00",
-      "title": "Revert \"fix: use explicit self in nested search closure for the Swift 6.1 CI compiler\"",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ccf5a9bb7be299cacdd3c777a1d0c22fa6ea1251"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:1b10afddf59b7d0d31a07869b6ff5ba6115d624f",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:20:04.000+01:00",
-      "title": "ci: build and release on macos-26 with Xcode 26 to match the local Swift 6.2 toolchain",
-      "url": "https://github.com/HelgeSverre/terminal/commit/1b10afddf59b7d0d31a07869b6ff5ba6115d624f"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f200472af825e0c962e3425ccd07b8ec591ab1b9",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:15:29.000+01:00",
-      "title": "fix: use explicit self in nested search closure for the Swift 6.1 CI compiler",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f200472af825e0c962e3425ccd07b8ec591ab1b9"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:a9ea2f3172a4f872950bb02c0427210c17899bfb",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:09:38.000+01:00",
-      "title": "Prepare release 0.6.5",
-      "url": "https://github.com/HelgeSverre/terminal/commit/a9ea2f3172a4f872950bb02c0427210c17899bfb"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ecf1eb093ed62971ad30cd491c454999bcaa9d98",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:09:32.000+01:00",
-      "title": "fix: import ScreenCaptureKit with @preconcurrency so Xcode 16.4 CI builds RenderingCapture",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ecf1eb093ed62971ad30cd491c454999bcaa9d98"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:5fe3040456b6da548d089508db0e7baa6893591e",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T13:54:05.000+01:00",
-      "title": "Record durable benchmarks against five MySQL-compatible peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/5fe3040456b6da548d089508db0e7baa6893591e"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:500ce06b19b46fbad26d78f8b513982270778501",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T13:49:36.000+01:00",
-      "title": "feat: add interactive feature-check TUI recipe and draft 0.6.5 release notes",
-      "url": "https://github.com/HelgeSverre/terminal/commit/500ce06b19b46fbad26d78f8b513982270778501"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:789a3519587392417caaa558bb2dacb07958c273",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T13:27:37.000+01:00",
-      "title": "Lock descending and composite serializable primary-key ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/789a3519587392417caaa558bb2dacb07958c273"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:e21875f9f81257b35c1ffaebd6519727838188b2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T13:15:48.000+01:00",
-      "title": "Lock ascending primary-key ranges in serializable reads",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/e21875f9f81257b35c1ffaebd6519727838188b2"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:b7ae7d03ec9dca7f34db836acd9b3ae602b0c484",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T13:12:31.000+01:00",
-      "title": "chore: remove accidentally committed frozen/ benchmark bundles",
-      "url": "https://github.com/HelgeSverre/terminal/commit/b7ae7d03ec9dca7f34db836acd9b3ae602b0c484"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:578a4d93db364e59f289760365d315d56f523cf6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T13:09:28.000+01:00",
-      "title": "perf: split cluster texts from OSC 8 links in TerminalRowPayloads and tighten UTF-8/cluster printing",
-      "url": "https://github.com/HelgeSverre/terminal/commit/578a4d93db364e59f289760365d315d56f523cf6"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:7b9e382c33d5192488fe5799d17ae35bf04ff0cf",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T13:01:20.000+01:00",
-      "title": "Lock exact primary-key reads in serializable transactions",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/7b9e382c33d5192488fe5799d17ae35bf04ff0cf"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ced9b3161480d5b6a94ae464128f70c5301cedfe",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T12:55:04.000+01:00",
-      "title": "perf: add direct in-process PNG decoder fast path for 8-bit RGB/RGBA Kitty images",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ced9b3161480d5b6a94ae464128f70c5301cedfe"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:fef0863927f4723780023c0d660b0007ca80272d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T12:50:18.000+01:00",
-      "title": "Retain prepared XA write locks in memory mode",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/fef0863927f4723780023c0d660b0007ca80272d"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f3659c79494d29f60de2d6286fd769ff4b3febe6",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T12:39:13.000+01:00",
-      "title": "Protect joined-view gaps in unsigned integer primary keys",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f3659c79494d29f60de2d6286fd769ff4b3febe6"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f720ef7928b900c034927a4a53ac8165494ecb4c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T12:29:06.000+01:00",
-      "title": "Use cross-platform MySQL results for geographic regressions",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f720ef7928b900c034927a4a53ac8165494ecb4c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2a85e005a7c2e7e82beea008870e1d6a01bd7733",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T12:19:32.000+01:00",
-      "title": "Reject rounded geographic overlay cuts beyond geodesic bounds",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2a85e005a7c2e7e82beea008870e1d6a01bd7733"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:800276bf6b75e05d06545c805c6d7b92c5512e97",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T12:07:22.000+01:00",
-      "title": "chore: move DistributionTests into DevTests and use SwiftPM TerminfoProbe",
-      "url": "https://github.com/HelgeSverre/terminal/commit/800276bf6b75e05d06545c805c6d7b92c5512e97"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:59cc0f803bd27dc6f270721ba312dd8ade11581d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T12:07:22.000+01:00",
-      "title": "perf: fast canonical Kitty base64 decoder, bulk APC scan, and zero-append Unicode printBatch",
-      "url": "https://github.com/HelgeSverre/terminal/commit/59cc0f803bd27dc6f270721ba312dd8ade11581d"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c429fe184c3a4012b0501b3efdcde5fb307a1c69",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T12:07:02.000+01:00",
-      "title": "Translate shifted keys into correlated composite index bounds",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c429fe184c3a4012b0501b3efdcde5fb307a1c69"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:3659d1fd2e10d4d1dd00d8110d794300b61a5130",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T11:53:37.000+01:00",
-      "title": "Keep composite ranges through bounded computed projections",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/3659d1fd2e10d4d1dd00d8110d794300b61a5130"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c4e04ec42382b2ad4f82d808b5b0640e09f1e8b8",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T11:41:52.000+01:00",
-      "title": "Keep solver radians through geographic overlay coverage",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c4e04ec42382b2ad4f82d808b5b0640e09f1e8b8"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d0e88e83e5731eb4d9f87e97a7c4f6ec8f592c01",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T11:32:22.000+01:00",
-      "title": "Retain rounded source endpoints in geographic intersections",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d0e88e83e5731eb4d9f87e97a7c4f6ec8f592c01"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b8fcf017a9de8adb89ad3e9e5d13673841b88193",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T11:25:02.000+01:00",
-      "title": "Reject rounded endpoints in geographic overlay crossings",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b8fcf017a9de8adb89ad3e9e5d13673841b88193"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d6d85da4fc7338faf8c8fd6b3adaddf8590ac340",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T11:17:37.000+01:00",
-      "title": "Preserve rounded geographic overlay vertices and source order",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d6d85da4fc7338faf8c8fd6b3adaddf8590ac340"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:03b3a0a2f9b75c6568792ff92af511c90fa0ca22",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T11:03:04.000+01:00",
-      "title": "Repeat durable database peer benchmarks with geographic overlays",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/03b3a0a2f9b75c6568792ff92af511c90fa0ca22"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:78c40bbef44f05ae78bc65ccb528fdfb21667e80",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T10:43:33.000+01:00",
-      "title": "Classify geographic overlay intervals from directed turns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/78c40bbef44f05ae78bc65ccb528fdfb21667e80"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:1ea5def4c1b63428e715c24ac090352563b2d9de",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T10:34:04.000+01:00",
-      "title": "Refresh geographic line relation parity evidence",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/1ea5def4c1b63428e715c24ac090352563b2d9de"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:004b67eb50deb01bd24ee735d805f37e67048e44",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T10:34:04.000+01:00",
-      "title": "Honor destination gap locks in cross-database updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/004b67eb50deb01bd24ee735d805f37e67048e44"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:008608a2196a24d7a65526c6b52aea94ff2888dd",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T10:21:56.000+01:00",
-      "title": "Let joined-view gaps widen after a predecessor is purged",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/008608a2196a24d7a65526c6b52aea94ff2888dd"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f352bde86e51959f0e7736bd19743bd44f05ce51",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T10:13:47.000+01:00",
-      "title": "Honor session lock wait timeouts for storage writes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f352bde86e51959f0e7736bd19743bd44f05ce51"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:056f7c5d3e7c8d67db14a58872a06b1416ba9c3e",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T10:07:54.000+01:00",
-      "title": "Protect missing primary-key gaps in joined-view updates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/056f7c5d3e7c8d67db14a58872a06b1416ba9c3e"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:0ab5ee53b8bae6c1455150eafc72741469119ab1",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T09:53:22.000+01:00",
-      "title": "Check how read views pin joined-update gap boundaries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/0ab5ee53b8bae6c1455150eafc72741469119ab1"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:67498a214d13ab38e881dcd6ac8c1bffddd901c6",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T09:52:58.000+01:00",
-      "title": "Share the deadlock-aware lock wait across monitors",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/67498a214d13ab38e881dcd6ac8c1bffddd901c6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:43ec70ee2ab329e1e3ae0739e0bf645174728e27",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T09:48:27.000+01:00",
-      "title": "feat: support Kitty indexed animation frames, composition, playback, and frame promotion",
-      "url": "https://github.com/HelgeSverre/terminal/commit/43ec70ee2ab329e1e3ae0739e0bf645174728e27"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:eeec271a192757052050bf908f21a3ec7acd4061",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T09:46:31.000+01:00",
-      "title": "Release locks when preparing an empty XA branch",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/eeec271a192757052050bf908f21a3ec7acd4061"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:7b248f521d96ba98bc318bb3f4d419528b3f9507",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T09:42:39.000+01:00",
-      "title": "Refresh native Fsdb benchmarks against database peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/7b248f521d96ba98bc318bb3f4d419528b3f9507"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:baf72b20696e664b31ffe751ebfe03572c5c056b",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T09:14:42.000+01:00",
-      "title": "Keep signed WHERE filters on correlated composite ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/baf72b20696e664b31ffe751ebfe03572c5c056b"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9ae6848b99c9fb56a778935b67cb96074851ecda",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T09:05:21.000+01:00",
-      "title": "Keep signed source filters on correlated composite ranges",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9ae6848b99c9fb56a778935b67cb96074851ecda"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b8ad0c8a3fa6da75c219d9ff6e26f13129325f82",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T08:55:25.000+01:00",
-      "title": "Honor cached posting segment bounds in ngram ranking",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b8ad0c8a3fa6da75c219d9ff6e26f13129325f82"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:00470fbac8355db8f7c8c11b9e4a8278d2d4ad90",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T08:46:23.000+01:00",
-      "title": "Include word indexes in shared full-text cache pressure",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/00470fbac8355db8f7c8c11b9e4a8278d2d4ad90"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2c4d7ad26d33d996a0167741daed36c215119c09",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T08:36:34.000+01:00",
-      "title": "Benchmark durable Fsdb against native database peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2c4d7ad26d33d996a0167741daed36c215119c09"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:ac7d4a6730870ff3327a93ad866adbb8b2fc096c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T08:23:08.000+01:00",
-      "title": "Honor server-wide ngram cache pressure on indexed writes",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/ac7d4a6730870ff3327a93ad866adbb8b2fc096c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d2ad0ca1c380314e7877de68334bd06bb66e1849",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T08:07:08.000+01:00",
-      "title": "Sync ngram posting caches under per-table pressure",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d2ad0ca1c380314e7877de68334bd06bb66e1849"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:45279ab6fd837162675fde364c1604d783078a77",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T07:52:36.000+01:00",
-      "title": "Add differential oracle for automatic ngram cache pressure",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/45279ab6fd837162675fde364c1604d783078a77"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:905b41bf805f7998840e92887b63bc0c582d0512",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T07:41:33.000+01:00",
-      "title": "Match deleted ngram frequencies in natural and expanded searches",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/905b41bf805f7998840e92887b63bc0c582d0512"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:dce9caa6d9b88aa0c98b51b5b50fb5252fcc9fca",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T07:34:23.000+01:00",
-      "title": "Retain deleted ngram postings for Boolean ranking",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/dce9caa6d9b88aa0c98b51b5b50fb5252fcc9fca"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:8a98b37cfcee4d07c4a502eb5f19922e2a522042",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T07:23:04.000+01:00",
-      "title": "Refresh durable native database peer benchmarks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/8a98b37cfcee4d07c4a502eb5f19922e2a522042"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:ddbd4602e291bcfe765ba65a5994fc172585858b",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T07:05:33.000+01:00",
-      "title": "Flush cached ngram postings on orderly shutdown",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/ddbd4602e291bcfe765ba65a5994fc172585858b"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9ae24022cd7e9fe8b3cc3ac6fa55b488e021e85c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T06:54:05.000+01:00",
-      "title": "Count disjoint ngram phrase postings by source",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9ae24022cd7e9fe8b3cc3ac6fa55b488e021e85c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c3db6f7ea2e453dd783a29f58ab795f7f4a76da0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T06:46:20.000+01:00",
-      "title": "Match cached ngram prefix traversal order",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c3db6f7ea2e453dd783a29f58ab795f7f4a76da0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b1572cee282993406258537120d7ac18f9bcfcf3",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T06:31:06.000+01:00",
-      "title": "Distinguish cached and flushed ngram prefix postings",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b1572cee282993406258537120d7ac18f9bcfcf3"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f8ef8c9bac4309dc4cc3f3d97cfa4de0665dcdd0",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T06:20:53.000+01:00",
-      "title": "Add a differential oracle for the ngram cache lifecycle",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f8ef8c9bac4309dc4cc3f3d97cfa4de0665dcdd0"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:77519dc31bfdbea8940451729278ff17fc3f8d97",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T06:11:35.000+01:00",
-      "title": "Accumulate Boolean ngram ranks in InnoDB term order",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/77519dc31bfdbea8940451729278ff17fc3f8d97"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:7c258b9afb3cbe7379d3012bc15391c2c7507ae4",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T06:02:28.000+01:00",
-      "title": "Preserve required ngram posting bounds across Boolean groups",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/7c258b9afb3cbe7379d3012bc15391c2c7507ae4"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:abd338e601798021df75f4e255305134b0455763",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T05:59:33.000+01:00",
-      "title": "Refresh durable spatial and CJK benchmarks against MySQL",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/abd338e601798021df75f4e255305134b0455763"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:f7c47dd7fb1785a3b857acd7df35c6327e3b0f19",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T05:41:25.000+01:00",
-      "title": "Preserve zero relevance for weighted CJK ngram matches",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/f7c47dd7fb1785a3b857acd7df35c6327e3b0f19"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:1f5a91cab740bb28c92b5e8640113ac1e624ce0c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T05:32:27.000+01:00",
-      "title": "Classify geographic turns at rounded polygon vertices",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/1f5a91cab740bb28c92b5e8640113ac1e624ce0c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:b6ab2bca5e9c538d2704f10d2bbbdec128b99052",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T05:22:08.000+01:00",
-      "title": "Preserve near-coincident geographic turn distances",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/b6ab2bca5e9c538d2704f10d2bbbdec128b99052"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d35f484e4ceabe4bfb3edca201329fdef2dbf1fe",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T05:15:34.000+01:00",
-      "title": "Recognize geographic crossings between ordered boundary turns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d35f484e4ceabe4bfb3edca201329fdef2dbf1fe"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:46d962ce400d799c0330d9a1fa9f57870153caa1",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T05:07:46.000+01:00",
-      "title": "Preserve reduced-latitude precision in geographic turns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/46d962ce400d799c0330d9a1fa9f57870153caa1"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:6ae78296a913e568c2a6580331b5201db8b6106e",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T04:57:28.000+01:00",
-      "title": "Benchmark current Fsdb against native database peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/6ae78296a913e568c2a6580331b5201db8b6106e"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:cc2cb5f65f4f024ae0df99f9b23ffb8433c0a76a",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T04:40:09.000+01:00",
-      "title": "Classify ordered proper and rounded geographic turns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/cc2cb5f65f4f024ae0df99f9b23ffb8433c0a76a"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:544f8745acc12024cd425c1c911b3b021ee7b2ea",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T04:31:23.000+01:00",
-      "title": "Recognize paired rounded geographic boundary contacts",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/544f8745acc12024cd425c1c911b3b021ee7b2ea"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9c99d75fbf0e6975ffe601a2e85850ef227d441c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T04:20:29.000+01:00",
-      "title": "Match rounded geographic line-area turn handling",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9c99d75fbf0e6975ffe601a2e85850ef227d441c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:fd05001dd64b00be928f42f5c715b713b2aadb67",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T04:04:39.000+01:00",
-      "title": "Refine geographic line-area relations with directed turns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/fd05001dd64b00be928f42f5c715b713b2aadb67"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:572c261134b22623b0c6cddb7bc8768df3ad6ad2",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:51:38.000+01:00",
-      "title": "Trace the incoming side of geographic line-area turns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/572c261134b22623b0c6cddb7bc8768df3ad6ad2"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:81295724c55bbbcee25acdd411888e03e5465833",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:51:38.000+01:00",
-      "title": "Support point overlays against mixed geographic collections",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/81295724c55bbbcee25acdd411888e03e5465833"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:35b5f3c915c5480f76229b59bcc50a42b29e4bc7",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:42:18.000+01:00",
-      "title": "Refresh durable native database peer benchmarks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/35b5f3c915c5480f76229b59bcc50a42b29e4bc7"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d11c7f654ae5a58c0d5fc0bfc5bc37946d4a1699",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:24:56.000+01:00",
-      "title": "Audit CJK Extension A tail against MySQL",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d11c7f654ae5a58c0d5fc0bfc5bc37946d4a1699"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:9b09e4acf2dbbaf293db71e3fb36434cb93e6c7c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:24:56.000+01:00",
-      "title": "Match MySQL ngram Boolean modifier boundaries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/9b09e4acf2dbbaf293db71e3fb36434cb93e6c7c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:ec2284f735fc42a32df7617b2e72434761c8397b",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:14:29.000+01:00",
-      "title": "Retain joined-view materialized scan row locks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/ec2284f735fc42a32df7617b2e72434761c8397b"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:5263349dd0cf1ad7b0ad4bc43649171cd4fc0827",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T03:01:05.000+01:00",
-      "title": "Retain joined-view read locks through physical projections",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/5263349dd0cf1ad7b0ad4bc43649171cd4fc0827"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c28cdfd50afc58ea785bf8798e1c0a73461d07de",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T02:50:57.000+01:00",
-      "title": "Measure joined-view missing-key lock intervals",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c28cdfd50afc58ea785bf8798e1c0a73461d07de"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:4d7bc9792d9533b830e307f0eed17bcd13cd628c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T02:50:57.000+01:00",
-      "title": "Reuse successful derived aggregate bindings per scope",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/4d7bc9792d9533b830e307f0eed17bcd13cd628c"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:93e993b8fcabe8f5e0d5ff90301cbfdc44639cf9",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T02:42:20.000+01:00",
-      "title": "Benchmark projected ranges and durable database peers",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/93e993b8fcabe8f5e0d5ff90301cbfdc44639cf9"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:2e54f0c78499f50f36b74df6ef1b51a7e7a99f79",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T02:32:48.000+01:00",
-      "title": "Match projected scalar aggregate wire metadata",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/2e54f0c78499f50f36b74df6ef1b51a7e7a99f79"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:57b06a0bf8b88a2f7e93b76e2c42324b45a5d923",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T02:19:04.000+01:00",
-      "title": "Use composite correlated ranges through projections",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/57b06a0bf8b88a2f7e93b76e2c42324b45a5d923"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:af712139730ba26a25a47e7aff8ab8866f209ffb",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T01:59:54.000+01:00",
-      "title": "Index additional MBR spatial predicates",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/af712139730ba26a25a47e7aff8ab8866f209ffb"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:41ab65dacb61ea4c87b2d6e4bb2bcee07efab9d9",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-11-26T01:40:29.000+01:00",
-      "title": "Use spatial indexes for geographic MBR queries",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/41ab65dacb61ea4c87b2d6e4bb2bcee07efab9d9"
-    },
-    {
       "id": "release:HelgeSverre/rust-vst3-host:475011366",
       "kind": "release",
       "repo": "HelgeSverre/rust-vst3-host",
@@ -6621,12 +6061,12 @@
       "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.2"
     },
     {
-      "id": "release:HelgeSverre/resume:474416702",
+      "id": "release:HelgeSverre/terminal:476518052",
       "kind": "release",
-      "repo": "HelgeSverre/resume",
-      "at": "2026-12-08T22:28:20Z",
-      "title": "v1.2.0",
-      "url": "https://github.com/HelgeSverre/resume/releases/tag/v1.2.0"
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-10T10:44:45Z",
+      "title": "v0.7.0",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.7.0"
     },
     {
       "id": "release:HelgeSverre/terminal:473871550",
@@ -6661,12 +6101,12 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.6"
     },
     {
-      "id": "release:HelgeSverre/terminal:459517235",
+      "id": "release:HelgeSverre/resume:474416702",
       "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-26T14:23:40Z",
-      "title": "v0.6.5",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.5"
+      "repo": "HelgeSverre/resume",
+      "at": "2026-12-08T22:28:20Z",
+      "title": "v1.2.0",
+      "url": "https://github.com/HelgeSverre/resume/releases/tag/v1.2.0"
     },
     {
       "id": "release:HelgeSverre/speak:460632665",
