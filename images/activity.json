@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T06:22:34.502Z",
-  "since": "2026-11-29T06:22:34.502Z",
+  "fetchedAt": "2026-12-13T18:16:13.687Z",
+  "since": "2026-11-29T18:16:13.687Z",
   "partial": false,
   "events": [
     {
@@ -3459,38 +3459,6 @@
       "at": "2026-11-29T22:24:04.000+01:00",
       "title": "physics: fidelity audit + headless measurement harness (Phase 0/1)",
       "url": "https://github.com/HelgeSverre/gravemaskin/commit/495041db5bd52d793dc7860be108c50d3b679545"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:3241a6b6f2d4cd75f0e8fbb5bd6d30ab84cf40b7",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-29T12:59:59.000+01:00",
-      "title": "docs(arch): record the live-suite verification results",
-      "url": "https://github.com/HelgeSverre/glue/commit/3241a6b6f2d4cd75f0e8fbb5bd6d30ab84cf40b7"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:6361cc96572b0b63a438a7f98938174b702820b0",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-29T12:59:40.000+01:00",
-      "title": "test(e2e): search a path that still exists in the grep e2e case",
-      "url": "https://github.com/HelgeSverre/glue/commit/6361cc96572b0b63a438a7f98938174b702820b0"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:d901fe57c210c15d3fc2a7f533ad21cec87ed1a6",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-29T12:52:32.000+01:00",
-      "title": "docs(plans): mark the harness-layers data model as superseded",
-      "url": "https://github.com/HelgeSverre/glue/commit/d901fe57c210c15d3fc2a7f533ad21cec87ed1a6"
-    },
-    {
-      "id": "pr:HelgeSverre/glue:62",
-      "kind": "merge",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-29T12:12:59Z",
-      "title": "Architecture governance: one implementation per concept, entropy ratcheted",
-      "url": "https://github.com/HelgeSverre/glue/pull/62"
     },
     {
       "id": "release:HelgeSverre/rust-vst3-host:477305904",
