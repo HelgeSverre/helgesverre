@@ -1,9 +1,49 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-14T12:21:43.477Z",
-  "since": "2026-11-30T12:21:43.477Z",
+  "fetchedAt": "2026-12-14T18:16:18.592Z",
+  "since": "2026-11-30T18:16:18.592Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:f7260548ea31d0bbbecd182bf65be9817ce6c238",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T15:49:17.000+01:00",
+      "title": "Prepare release 0.7.1",
+      "url": "https://github.com/HelgeSverre/terminal/commit/f7260548ea31d0bbbecd182bf65be9817ce6c238"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:fc77cb5962739af68dbfcda1b0976e892751e8c4",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-14T15:12:53.000Z",
+      "title": "Update Helge Terminal to v0.7.1",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/fc77cb5962739af68dbfcda1b0976e892751e8c4"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:ef1a19bf5308d508add954179fe9c6fc02c93f49",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T14:45:52.000+01:00",
+      "title": "refactor: drop dead C-ABI symbols and inline SnapshotBridge",
+      "url": "https://github.com/HelgeSverre/terminal/commit/ef1a19bf5308d508add954179fe9c6fc02c93f49"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:3aebada391f9a3d81f600b0783be4f6202433028",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T14:45:22.000+01:00",
+      "title": "perf: bucket glyph quads by texture and drop whiteTexture with solidPipeline",
+      "url": "https://github.com/HelgeSverre/terminal/commit/3aebada391f9a3d81f600b0783be4f6202433028"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:c5c128540e0a79d3accf5c361e6166a2ad398f20",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T14:45:22.000+01:00",
+      "title": "fix: unify pane drag state machine and lifecycle cleanup",
+      "url": "https://github.com/HelgeSverre/terminal/commit/c5c128540e0a79d3accf5c361e6166a2ad398f20"
+    },
     {
       "id": "commit:HelgeSverre/terminal:e96974b4b67f2c5cd5cbeb23a6d95f5fdf5d8b3a",
       "kind": "commit",
@@ -2741,252 +2781,12 @@
       "url": "https://github.com/HelgeSverre/splash/commit/3519f8413f73bede67b852eeba8884e99afed25a"
     },
     {
-      "id": "commit:HelgeSverre/tinyagents:5dab6c99add420d5d6638262a5c66048eef42b0f",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T19:00:59.000+01:00",
-      "title": "tui-test stub drains chunked request bodies (unread body → RST → client lost the stream tail); dart: send Content-Length request bodies",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/5dab6c99add420d5d6638262a5c66048eef42b0f"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:d228abdeb6416a3cda4af7fed7195d28802bbdb6",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:47:58.000+01:00",
-      "title": "sema: prompt line editor (io/tty-raw!, own byte decoder after sema-coder), spec-exact rendering and colors (tui-test 15/15)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/d228abdeb6416a3cda4af7fed7195d28802bbdb6"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:e41079a7bd6835c77c4d9d45c69df7a3604f4db4",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:40:30.000+01:00",
-      "title": "dart: prompt line editor (stty raw, ECHOCTL cleared during turns), spec-exact rendering and colors (tui-test 15/15)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/e41079a7bd6835c77c4d9d45c69df7a3604f4db4"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:28db830d24a18558fa19086fb7a19e4775b8f1bc",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:39:24.000+01:00",
-      "title": "fsharp: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/28db830d24a18558fa19086fb7a19e4775b8f1bc"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:87a8b220efbe735719510f5da30066865c5ec461",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:39:24.000+01:00",
-      "title": "nim: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/87a8b220efbe735719510f5da30066865c5ec461"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:9e65cdd8babb49c709cd38b79b4e70cbf26adddb",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:39:24.000+01:00",
-      "title": "kotlin: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/9e65cdd8babb49c709cd38b79b4e70cbf26adddb"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:e8bcf8ce3ce4cd9ffb7ba496d8183773f5bcae91",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:39:24.000+01:00",
-      "title": "swift: prompt line editor, spec-exact rendering and colors (tui-test 15/15)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/e8bcf8ce3ce4cd9ffb7ba496d8183773f5bcae91"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:14fb96a5120afdc763148ea8e1b4c8e7500f5705",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:38:16.000+01:00",
-      "title": "tui-test: reset SIGINT/SIGQUIT in the child so results do not depend on how the harness was launched",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/14fb96a5120afdc763148ea8e1b4c8e7500f5705"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:113b146480a9fab923e208864811fce2765a3d53",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:36:55.000+01:00",
-      "title": "ocaml: prompt line editor (Unix termios + small C stub), spec-exact rendering and colors, resume replay",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/113b146480a9fab923e208864811fce2765a3d53"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:26894508d89612198bb54e4d36521448cb7c3ada",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:35:31.000+01:00",
-      "title": "haxe: prompt line editor (termios via Posix shim), spec-exact rendering and colors",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/26894508d89612198bb54e4d36521448cb7c3ada"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:b1497bdf8e02506e45a4760f244dd70b690add7e",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:32:30.000+01:00",
-      "title": "tui-test: map pyte \"brown\" (SGR 33) to yellow, count only coder user messages; spec: clear ECHOCTL during turns, commands may stay raw",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/b1497bdf8e02506e45a4760f244dd70b690add7e"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:ac748b2c956b1eda9cb8ddeabb0e38e000107ee5",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:20:26.000+01:00",
-      "title": "Move the PHP track out of the repo (to ../tinyagent-php-experiment, to be redone); Justfile: just tui <lang>, just test runs smoke + tui",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/ac748b2c956b1eda9cb8ddeabb0e38e000107ee5"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:a0fe9e777547efbd39bad0eed5892966babdc309",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:20:26.000+01:00",
-      "title": "scripts/tui-test: shared pty + VT-emulator harness with stub provider; 15 scenarios with hand-written golden screens in tests/tui",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/a0fe9e777547efbd39bad0eed5892966babdc309"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:d426a2810dcf72d35b56a8513bafa3d0031fdba5",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:15:26.000+01:00",
-      "title": "Spec: prompt line editor (raw mode only while editing, key table, horizontal scroll, display width), cell-exact rendering and colors, status-line number format, read line counting, tool output not echoed, Ctrl-C at prompt clears",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/d426a2810dcf72d35b56a8513bafa3d0031fdba5"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:d3a24ca960813b95863ea8d610549e4075182341",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-11-30T18:12:42.000+01:00",
-      "title": "chore: release Splash 0.2.5",
-      "url": "https://github.com/HelgeSverre/splash/commit/d3a24ca960813b95863ea8d610549e4075182341"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:04044c5a0734da87df0903c7e025fbeefb640aab",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-11-30T18:12:40.000+01:00",
-      "title": "feat: add Google Antigravity agent support",
-      "url": "https://github.com/HelgeSverre/splash/commit/04044c5a0734da87df0903c7e025fbeefb640aab"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:3ea4405784e587fa6b8a91c0253e618f7973b089",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:05:22.000+01:00",
-      "title": "CLAUDE.md: wording",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/3ea4405784e587fa6b8a91c0253e618f7973b089"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:b2107cef88555fabc2223962d1b8e61a9cbed084",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:05:16.000+01:00",
-      "title": "Justfile: agents group (just <lang> [prompt|flags]), smoke/test, build/install/clean; hidden default; scripts/track.sh; trimmed track Justfile descriptions",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/b2107cef88555fabc2223962d1b8e61a9cbed084"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:5164344d2c12f6d43710908cebf28dda62598b56",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T18:00:14.000+01:00",
-      "title": "Spec: manifest \"dropped\" scope, read_history <who>, idle-timeout measurement, delegate error propagation; README toolchain column",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/5164344d2c12f6d43710908cebf28dda62598b56"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:848854d7577acf5aba708fb68265fbb041bcacfc",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:59:48.000+01:00",
-      "title": "ocaml, nim, kotlin, sema: connect/idle timeouts, task/read_history semantics, bash is_error, manifest wording, delegate/loop-cap lines; nim: drop /agent, lazy session file, read_history nil-field segfault",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/848854d7577acf5aba708fb68265fbb041bcacfc"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:34327f70de5761b97276e20b31ce56793266ed79",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:58:18.000+01:00",
-      "title": "fsharp: connect/idle timeouts, task/read_history semantics, bash is_error, manifest wording, delegate/loop-cap lines",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/34327f70de5761b97276e20b31ce56793266ed79"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:8ad9208408816972ca899612ba292f84c85ab38b",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:58:18.000+01:00",
-      "title": "haxe: connect/idle timeouts (watchdog), task/read_history semantics, bash is_error, manifest wording, delegate/loop-cap lines",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/8ad9208408816972ca899612ba292f84c85ab38b"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:6ccc48b3c8e8a47fecc8e5d4ac80c6399e44a44c",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:56:52.000+01:00",
-      "title": "dart: connect/idle timeouts, task archive/list semantics, read_history offset+format, bash is_error, manifest wording, delegate/loop-cap lines",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/6ccc48b3c8e8a47fecc8e5d4ac80c6399e44a44c"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:b0452bab2089cf244342522880b6e52c92520999",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:56:52.000+01:00",
-      "title": "swift: idle timeout, task archive/list semantics, read_history format, bash is_error, manifest wording, delegate/loop-cap lines",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/b0452bab2089cf244342522880b6e52c92520999"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:6b7442636a917801dda2634ceaf099e3aab5cb27",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:55:26.000+01:00",
-      "title": "smoke.sh: run T8 after T3 so T3 checks the REPL output",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/6b7442636a917801dda2634ceaf099e3aab5cb27"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:67306889c33454330ef9f84f2c44412a3b753445",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T17:55:12.000+01:00",
-      "title": "refactor(env): one process-environment snapshot",
-      "url": "https://github.com/HelgeSverre/glue/commit/67306889c33454330ef9f84f2c44412a3b753445"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:87fbbee10f5725dd9d0032552ff076b5ccc219d4",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:51:25.000+01:00",
-      "title": "README/CLAUDE.md: all eight tracks complete; smoke.sh as the conformance gate",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/87fbbee10f5725dd9d0032552ff076b5ccc219d4"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:b4ad13195cd2ab10a73478684cd74455b2443e52",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T17:51:04.000+01:00",
-      "title": "refactor(oauth): split the MCP OAuth client into four modules",
-      "url": "https://github.com/HelgeSverre/glue/commit/b4ad13195cd2ab10a73478684cd74455b2443e52"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:da78fa67f5f5458cc83331699ecd7ae7b4499770",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T17:49:54.000+01:00",
-      "title": "Spec: connect timeout 30s and stream idle timeout 120s (TINYAGENT_IDLE_TIMEOUT); stalled streams hung the agent",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/da78fa67f5f5458cc83331699ecd7ae7b4499770"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:e6cbba7fece38ea3dd560b8522cf7a0836585662",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T17:49:32.000+01:00",
-      "title": "refactor(mcp): split the glue mcp command family by responsibility",
-      "url": "https://github.com/HelgeSverre/glue/commit/e6cbba7fece38ea3dd560b8522cf7a0836585662"
-    },
-    {
-      "id": "pr:HelgeSverre/glue:68",
-      "kind": "merge",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T17:06:16Z",
-      "title": "Decompose the MCP command family, MCP OAuth, and the env snapshot",
-      "url": "https://github.com/HelgeSverre/glue/pull/68"
+      "id": "release:HelgeSverre/terminal:481840160",
+      "kind": "release",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T15:12:52Z",
+      "title": "v0.7.1",
+      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.7.1"
     },
     {
       "id": "release:HelgeSverre/terminal:476518052",
@@ -3083,14 +2883,6 @@
       "at": "2026-12-02T10:20:38Z",
       "title": "v0.4.1",
       "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
-    },
-    {
-      "id": "release:HelgeSverre/splash:463740504",
-      "kind": "release",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-11-30T17:55:35Z",
-      "title": "v0.2.5",
-      "url": "https://github.com/HelgeSverre/splash/releases/tag/v0.2.5"
     },
     {
       "id": "release:HelgeSverre/rail-rs:464786349",
