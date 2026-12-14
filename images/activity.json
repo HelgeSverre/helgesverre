@@ -1,9 +1,129 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-14T00:39:34.822Z",
-  "since": "2026-11-30T00:39:34.822Z",
+  "fetchedAt": "2026-12-14T12:21:43.477Z",
+  "since": "2026-11-30T12:21:43.477Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:e96974b4b67f2c5cd5cbeb23a6d95f5fdf5d8b3a",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:33:09.000+01:00",
+      "title": "docs: record the paired SGR throughput measurements",
+      "url": "https://github.com/HelgeSverre/terminal/commit/e96974b4b67f2c5cd5cbeb23a6d95f5fdf5d8b3a"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:3f35dec780a4f0f450221c7f996e6151bde883e2",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "perf: fast-path common resets and scan SGR parameters one field at a time",
+      "url": "https://github.com/HelgeSverre/terminal/commit/3f35dec780a4f0f450221c7f996e6151bde883e2"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:f87e50cd7e369185f0724e8da98f419c0b9af419",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "perf: resolve shifted Find matches through indexed row IDs",
+      "url": "https://github.com/HelgeSverre/terminal/commit/f87e50cd7e369185f0724e8da98f419c0b9af419"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:eb8c5311d6000e98af5fc37144d8a06ff50067e2",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "refactor: delete the search task's cancelled state",
+      "url": "https://github.com/HelgeSverre/terminal/commit/eb8c5311d6000e98af5fc37144d8a06ff50067e2"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:82be58800650c97b21587dd635590793d5964a27",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "refactor: keep numeric search status codes at the C boundary",
+      "url": "https://github.com/HelgeSverre/terminal/commit/82be58800650c97b21587dd635590793d5964a27"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:c9ac6387a1fe7b2f74fe155c3b48efc42a56e2bd",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "refactor: lay handoff state over defaults instead of decoding each field",
+      "url": "https://github.com/HelgeSverre/terminal/commit/c9ac6387a1fe7b2f74fe155c3b48efc42a56e2bd"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:f59d0b03a3e967dcc839e4fb956c636833bc3b36",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: default missing version 1 handoff fields independently",
+      "url": "https://github.com/HelgeSverre/terminal/commit/f59d0b03a3e967dcc839e4fb956c636833bc3b36"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:5d21068753bbeca17c34626aeb52225ab2d0f678",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: carry OSC 8 anchor IDs through session handoff",
+      "url": "https://github.com/HelgeSverre/terminal/commit/5d21068753bbeca17c34626aeb52225ab2d0f678"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:e927b8eccaa2f6eae917d9dab2e5aa5ce49a41d5",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: preserve alternate screen soft wraps across session handoff",
+      "url": "https://github.com/HelgeSverre/terminal/commit/e927b8eccaa2f6eae917d9dab2e5aa5ce49a41d5"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:a422869f91264652a3152354d898f5c90cfc8e14",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: report inconclusive regex searches at the match length limit",
+      "url": "https://github.com/HelgeSverre/terminal/commit/a422869f91264652a3152354d898f5c90cfc8e14"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:8fa6f57dfafb951867c33f521e37c1bb5494efd0",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: reject invalid regex repetition bounds",
+      "url": "https://github.com/HelgeSverre/terminal/commit/8fa6f57dfafb951867c33f521e37c1bb5494efd0"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:0ba6d3a9bf7f4366c1ffb8ba3bc1bd29dbe0cef5",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: keep overlapping whole-word candidates after a failed right boundary",
+      "url": "https://github.com/HelgeSverre/terminal/commit/0ba6d3a9bf7f4366c1ffb8ba3bc1bd29dbe0cef5"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:459798ff0c44cd9e9efdd6635a31df4874c414cf",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: count emitted history bytes and keep line breaks on truncation",
+      "url": "https://github.com/HelgeSverre/terminal/commit/459798ff0c44cd9e9efdd6635a31df4874c414cf"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:c89188044e40bb8f14f3e722fbbbb19d7d29e66a",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "refactor: drop the checkpoint row ceiling instead of widening it",
+      "url": "https://github.com/HelgeSverre/terminal/commit/c89188044e40bb8f14f3e722fbbbb19d7d29e66a"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:b4e63ee899d824e0ffdfff6f17939ef851cb6bdb",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T09:32:52.000+01:00",
+      "title": "fix: restore checkpoints containing both full history and screen rows",
+      "url": "https://github.com/HelgeSverre/terminal/commit/b4e63ee899d824e0ffdfff6f17939ef851cb6bdb"
+    },
     {
       "id": "commit:HelgeSverre/jt4000-sdk:e2937a542532d5b5dac50fd01b2f265cd8c3f2d8",
       "kind": "commit",
@@ -2869,582 +2989,6 @@
       "url": "https://github.com/HelgeSverre/glue/pull/68"
     },
     {
-      "id": "commit:HelgeSverre/tinyagents:dfb7b69a46e1f0a44f304e3c1f5950f32c543647",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:13:54.000+01:00",
-      "title": "smoke.sh: task archive/task_list (T7) and bash non-zero exit (T8) checks",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/dfb7b69a46e1f0a44f304e3c1f5950f32c543647"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:9fe919ad42204a71c027d70581ae7d5342565988",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:13:32.000+01:00",
-      "title": "swift: steps 6–8 (agent loop, --prompt, explorer, delegate, safe buffer, read_history, planner, tasks); spec transcript + commands",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/9fe919ad42204a71c027d70581ae7d5342565988"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:c97494b2a488ccbf814493904e61078b5de0d80e",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:11:55.000+01:00",
-      "title": "Spec: settle task archive path, read_history offset/format, task_list vs task_get_active, bash is_error, manifest wording, budget scope, delegate cancel/error and loop-cap transcript lines",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/c97494b2a488ccbf814493904e61078b5de0d80e"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:546860e27c5baa3f09ba1d293df839b59e897ae0",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:11:35.000+01:00",
-      "title": "sema: steps 7–8 (explorer, delegate, safe buffer, read_history, planner, tasks) split across src/*.sema; spec transcript + commands; status-line fraction fix",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/546860e27c5baa3f09ba1d293df839b59e897ae0"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:0f07b62a9556ba98654912b69d4953c992f8bf59",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:11:02.000+01:00",
-      "title": "haxe: steps 7–8 (explorer, delegate, safe buffer, read_history, planner, tasks); spec transcript + commands",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/0f07b62a9556ba98654912b69d4953c992f8bf59"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:6771e76072702f387192748c6a54ef750cf8c160",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:10:23.000+01:00",
-      "title": "kotlin: steps 7–8 (explorer, delegate, safe buffer, read_history, planner, tasks); spec transcript + commands",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/6771e76072702f387192748c6a54ef750cf8c160"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:d3126854a3d785439dfb25eb43312d96110a2a6f",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:07:28.000+01:00",
-      "title": "Spec: delegate-refused transcript line, cancelled-before-first-token wording, resume replay after status line",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/d3126854a3d785439dfb25eb43312d96110a2a6f"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:aee374dbaed7e267973cf905efea0af5cbde796d",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:07:28.000+01:00",
-      "title": "dart: spec transcript format, commands, one agent per session, resume chdir, generated embedded prompts, idle SIGINT exits 0",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/aee374dbaed7e267973cf905efea0af5cbde796d"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:8bade7a741603c79d246ffc5ba6521c3c81de108",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:06:48.000+01:00",
-      "title": "ocaml: spec transcript format, commands, one agent per session (resume keeps session agent), real manifest indices, self-delegation, status-line usage",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/8bade7a741603c79d246ffc5ba6521c3c81de108"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:2740f4839f1a47cb708492b32948b3fef4462d2f",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:04:46.000+01:00",
-      "title": "Spec: explorer has no delegate; newest user turn always kept; truncation and bash error summary precedence",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/2740f4839f1a47cb708492b32948b3fef4462d2f"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:0595f6163fd0977edb31b634f711d09164a27ac3",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T12:04:46.000+01:00",
-      "title": "fsharp: drop agent-switch commands and banner, spec transcript format, commands, resume chdir/agent check, self-delegation, 0700/0600",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/0595f6163fd0977edb31b634f711d09164a27ac3"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:e25133e061ac56628394b55d49574487a8c12896",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T11:58:23.000+01:00",
-      "title": "refactor(session): extract transcript replay from SessionManager",
-      "url": "https://github.com/HelgeSverre/glue/commit/e25133e061ac56628394b55d49574487a8c12896"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:147c56fe2c9dc301f89d0584ba014ac4e26823b2",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:57:18.000+01:00",
-      "title": "smoke.sh: transcript format, status-line-first, commands, --resume/--agent mismatch, self-delegation checks",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/147c56fe2c9dc301f89d0584ba014ac4e26823b2"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:d689a08aed9d923c7567dbfa9322ccc5b3bb7b3c",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:56:43.000+01:00",
-      "title": "Cut /agent and in-session agent switching: one agent per session, specialists via delegate; planner returns plans instead of awaiting approval",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/d689a08aed9d923c7567dbfa9322ccc5b3bb7b3c"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:5771c3ba88510205a610db3d3150297853efe64e",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:47:33.000+01:00",
-      "title": "Spec: transcript format, interactive commands (/agent, /help, /exit, /quit), no banner; safe-buffer token estimate",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/5771c3ba88510205a610db3d3150297853efe64e"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:024e4f3cb70e9df163e64b89afc2195187949520",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T11:46:07.000+01:00",
-      "title": "cleanup: split telemetry capture, share the machine fixture, drop dead helpers",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/024e4f3cb70e9df163e64b89afc2195187949520"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:d5bdecf35fde76345fa2044029c7d08c2c5d8d34",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T11:42:45.000+01:00",
-      "title": "fix(cli): give headless refusals their own exit codes",
-      "url": "https://github.com/HelgeSverre/glue/commit/d5bdecf35fde76345fa2044029c7d08c2c5d8d34"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:f7f41d5d021c415d2ce6f8c47f182947f4461fac",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-30T11:34:01.000+01:00",
-      "title": "Prepare release 0.6.6",
-      "url": "https://github.com/HelgeSverre/terminal/commit/f7f41d5d021c415d2ce6f8c47f182947f4461fac"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:0332fbb963f8e6888a42b59777835996796bcaa0",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-30T11:33:37.000+01:00",
-      "title": "chore: trim comments from the pane color popover fix",
-      "url": "https://github.com/HelgeSverre/terminal/commit/0332fbb963f8e6888a42b59777835996796bcaa0"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:6e28cc964954985a03b274c31b40cf79a5ba25a6",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:18:09.000+01:00",
-      "title": "Spec: settle entry interleaving, cancel logging, start-at-user repair, resume chdir, per-loop cap, no self-delegation, status-line usage, idle SIGINT, REPL missing key; platform notes for SIGINT-ignored jobs, fifo EOF, isatty",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/6e28cc964954985a03b274c31b40cf79a5ba25a6"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:bccb282f14fcd458a7248ba81f247629ca8b13a6",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:17:40.000+01:00",
-      "title": "dart: plain REPL + SIGINT, process groups via set -m wrapper, lazy session file, no meta.json, request repair",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/bccb282f14fcd458a7248ba81f247629ca8b13a6"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:220ef02e2cfc2f4fb9eaf6631ab6e80c677dfb64",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:14:23.000+01:00",
-      "title": "haxe: plain REPL + SIGINT, real process kills (hxcpp Process.kill is a no-op off AppleTV), process groups via re-exec wrapper, no meta.json, UTC timestamps",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/220ef02e2cfc2f4fb9eaf6631ab6e80c677dfb64"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:a51adbbf6005367ff4cee04657a452ed882d45d7",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:13:54.000+01:00",
-      "title": "sema: real streaming via curl -N, SIGINT cancel, bundled prompts, process-group bash without GNU timeout, no meta.json",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/a51adbbf6005367ff4cee04657a452ed882d45d7"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:e913427428564c4f8b3ddf0690dbac3ff922c1d0",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:11:54.000+01:00",
-      "title": "kotlin: plain REPL + SIGINT, embedded prompts, no meta.json, process-tree kill, request repair",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/e913427428564c4f8b3ddf0690dbac3ff922c1d0"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:61930e2c77f4fe228a7975e1c50d135888af67ab",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:11:27.000+01:00",
-      "title": "fsharp: plain REPL + SIGINT, no meta.json, process-tree kill, request repair, BOM-free JSONL",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/61930e2c77f4fe228a7975e1c50d135888af67ab"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:2990e55dedc116a10d658f3c9bd7234cb45b7960",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:10:48.000+01:00",
-      "title": "nim: plain REPL + SIGINT, real streaming via AsyncHttpClient, posix_spawn process groups, no meta.json, request repair",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/2990e55dedc116a10d658f3c9bd7234cb45b7960"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:a0fa55b43ee378040bdd74311e37dfa90f943758",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:10:15.000+01:00",
-      "title": "swift: plain REPL + SIGINT, prompts embedded via build plugin, posix_spawn process groups, no meta.json, request repair",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/a0fa55b43ee378040bdd74311e37dfa90f943758"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:02ece58e430a668787842a3deae4d82d267fd04b",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:09:28.000+01:00",
-      "title": "smoke.sh: color only on a TTY",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/02ece58e430a668787842a3deae4d82d267fd04b"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:4124ccf13481fbff2035a9739807d5e17a05f366",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T11:09:18.000+01:00",
-      "title": "ocaml: plain REPL + SIGINT cancel, no meta.json, key off curl argv, process-group bash, request repair; scripts/smoke.sh + just smoke",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/4124ccf13481fbff2035a9739807d5e17a05f366"
-    },
-    {
-      "id": "pr:HelgeSverre/glue:67",
-      "kind": "merge",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T11:08:34Z",
-      "title": "Extract transcript replay from SessionManager",
-      "url": "https://github.com/HelgeSverre/glue/pull/67"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:12546c5194c07867bc60ce39cf382ce82051a527",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-30T11:03:09.000+01:00",
-      "title": "feat: hand sessions off across relaunches and updates by default",
-      "url": "https://github.com/HelgeSverre/terminal/commit/12546c5194c07867bc60ce39cf382ce82051a527"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:07b23a56cfcd3ff9dccf4bdf21bda932bd029cc1",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-30T11:03:08.000+01:00",
-      "title": "fix: keep the pane color popover open when it opens",
-      "url": "https://github.com/HelgeSverre/terminal/commit/07b23a56cfcd3ff9dccf4bdf21bda932bd029cc1"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:068afd96476ce5c07939ebb4d97613c36a234ac3",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-11-30T11:02:12.000Z",
-      "title": "Update Helge Terminal to v0.6.6",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/068afd96476ce5c07939ebb4d97613c36a234ac3"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:21f7a93da643b0ba7a9418ac4a2a4d5535a0d1e9",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:56:50.000+01:00",
-      "title": "CLAUDE.md: point at spec platform notes; stream-stop lesson",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/21f7a93da643b0ba7a9418ac4a2a4d5535a0d1e9"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:3c5472d6a1416a9f8f273d5bbb1e0328bf7cd2bd",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:56:31.000+01:00",
-      "title": "Spec: request rebuild/repair rules, agent tag on tool entries, no meta.json, exit codes, loop cap, NO_COLOR, SIGINT cancel, platform notes (process groups, curl keys, case-insensitive FS, ULID width)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/3c5472d6a1416a9f8f273d5bbb1e0328bf7cd2bd"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:e8b5cd7ab48b63e80d56f423932f2839f84480b9",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T10:56:07.000+01:00",
-      "title": "refactor: one PadSession object instead of loose pad mutables",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/e8b5cd7ab48b63e80d56f423932f2839f84480b9"
-    },
-    {
-      "id": "pr:HelgeSverre/glue:66",
-      "kind": "merge",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T10:54:18Z",
-      "title": "Give headless refusals their own exit codes",
-      "url": "https://github.com/HelgeSverre/glue/pull/66"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:c1f3417659287f4fe5a884eb5b5408b8f0ec7fea",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:49:08.000+01:00",
-      "title": "README: Kotlin and Haxe reach step 6",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/c1f3417659287f4fe5a884eb5b5408b8f0ec7fea"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:7847efa9a5ee2b52403ed36ed579b193deddb57a",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:49:08.000+01:00",
-      "title": "haxe: fix C++ build, openai + anthropic via curl stdin config, per-agent resolution; finish step 6 + --prompt",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/7847efa9a5ee2b52403ed36ed579b193deddb57a"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:47270ffb9e8eef487154686270ecf203921e6fad",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:47:20.000+01:00",
-      "title": "swift: openai + anthropic providers behind a Provider protocol, per-agent resolution; spec pointer",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/47270ffb9e8eef487154686270ecf203921e6fad"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:247fc5eec17f37dcc28553b57d2ae0e8c78a67da",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:47:07.000+01:00",
-      "title": "Track SPECIFICATION.md files point to the root spec instead of stale copies",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/247fc5eec17f37dcc28553b57d2ae0e8c78a67da"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:13b5f40a9cf56be83d9cdb825a726e238c0d4196",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:47:07.000+01:00",
-      "title": "sema: openai + anthropic wire formats via raw HTTP, per-agent resolution, --prompt; history rebuilt from JSONL",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/13b5f40a9cf56be83d9cdb825a726e238c0d4196"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:1daf83c1ab313b1a794c7a13ea26e300caf0ff31",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:47:07.000+01:00",
-      "title": "kotlin: openai + anthropic wire formats, per-agent resolution; finish step 6 agent loop + --prompt",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/1daf83c1ab313b1a794c7a13ea26e300caf0ff31"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:e07e35f4a7d0517e7c8d2520729914683652d313",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:46:30.000+01:00",
-      "title": "fsharp: openai + anthropic wire formats, per-agent resolution, --prompt; drop Groq",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/e07e35f4a7d0517e7c8d2520729914683652d313"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:dc86f7f1e1e1c5bb9bd120bb046f200676b0c7ca",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:46:30.000+01:00",
-      "title": "ocaml: openai + anthropic wire formats, per-agent resolution, --prompt; drop Groq; fix session rebuild for delegate/resume",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/dc86f7f1e1e1c5bb9bd120bb046f200676b0c7ca"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:a59902c511bc8a24096b7971fbcfaa0847e29223",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:46:02.000+01:00",
-      "title": "Spec: --prompt exit codes for non-end_turn endings; check all resolved keys at first request",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/a59902c511bc8a24096b7971fbcfaa0847e29223"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:591cb30088a7b9780e52afdb99a2b3f626ab7efe",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:45:46.000+01:00",
-      "title": "dart: openai + anthropic wire formats, per-agent resolution, --prompt; drop Groq; fix bash on macOS (no setsid)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/591cb30088a7b9780e52afdb99a2b3f626ab7efe"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:638136d1c7573c387c0c0a8c479b6fe06dd20833",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:45:31.000+01:00",
-      "title": "nim: openai + anthropic wire formats, per-agent resolution, --prompt; drop Groq",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/638136d1c7573c387c0c0a8c479b6fe06dd20833"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:cf2e1ee6433618b26ca07ca3d479fb003cbd07ba",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:39:42.000+01:00",
-      "title": "README: providers section and .env quick start",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/cf2e1ee6433618b26ca07ca3d479fb003cbd07ba"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:efa306a32fd7b949f9ee467889121b612d045e40",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:37:13.000+01:00",
-      "title": "Spec: openai + anthropic wire formats with base URLs, default gpt-6-luna; drop Groq; headless --prompt; shared .env",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/efa306a32fd7b949f9ee467889121b612d045e40"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:5073d55a07620d9e54c33121348de00fa582084c",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T10:34:48.000+01:00",
-      "title": "refactor: idiomatic input edges, pad reading, and cutting-force queries",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/5073d55a07620d9e54c33121348de00fa582084c"
-    },
-    {
-      "id": "commit:sema-lisp/sema:90562c77fc5d343f1c6fe3469d550275cbe1a873",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-30T10:33:18.000+01:00",
-      "title": "release: 2.0.2",
-      "url": "https://github.com/sema-lisp/sema/commit/90562c77fc5d343f1c6fe3469d550275cbe1a873"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:f71d73b27cfcf1a21f615f9792bffec70a3beb15",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:31:29.000+01:00",
-      "title": "wip",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/f71d73b27cfcf1a21f615f9792bffec70a3beb15"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:6dd438a9022de6d9642e76c73910553844799250",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T10:29:24.000+01:00",
-      "title": "controls: finish gamepad support, with the mapping as a tested pure function",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/6dd438a9022de6d9642e76c73910553844799250"
-    },
-    {
-      "id": "commit:sema-lisp/sema:c67dbb798ecb2b95ebed1c1b7972d9c659cc1b33",
-      "kind": "commit",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-30T10:24:09.000+01:00",
-      "title": "perf(vm): move last-use locals across self-tail-calls (#189)",
-      "url": "https://github.com/sema-lisp/sema/commit/c67dbb798ecb2b95ebed1c1b7972d9c659cc1b33"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:2281b320706df52b0dfcd57def61ec8dd441d949",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T10:14:23.000+01:00",
-      "title": "controls: fix inverted swing and bucket axes; gamepad investigation",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/2281b320706df52b0dfcd57def61ec8dd441d949"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:99a3b10e943f236bd17fdba1069a54f05e79dbcc",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:04:22.000+01:00",
-      "title": "README: per-track status, add Dart, list planned languages",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/99a3b10e943f236bd17fdba1069a54f05e79dbcc"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:9ed41fdba35525e1a4cba6f0557f9ea4751daa11",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T10:03:34.000+01:00",
-      "title": "Track Nim and Swift sources hidden by unanchored binary ignore rules",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/9ed41fdba35525e1a4cba6f0557f9ea4751daa11"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:181f3806af59340d83ffeaace963cd5dde4c4802",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T09:52:13.000+01:00",
-      "title": "fix(tool): make both checkers platform-correct",
-      "url": "https://github.com/HelgeSverre/glue/commit/181f3806af59340d83ffeaace963cd5dde4c4802"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:339d81b5a6ee5426e09c5378c93d38f21b028513",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T09:47:16.000+01:00",
-      "title": "fix(cli): make --print failures exit non-zero",
-      "url": "https://github.com/HelgeSverre/glue/commit/339d81b5a6ee5426e09c5378c93d38f21b028513"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:fe21b559fe53aa860bc0cabc2924bc67d9f1ab7e",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T09:42:08.000+01:00",
-      "title": "docs: fix the CLI example list and record the end-to-end smoke test",
-      "url": "https://github.com/HelgeSverre/glue/commit/fe21b559fe53aa860bc0cabc2924bc67d9f1ab7e"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:1327774840dce2c970cb2ff1b7f5084dbaab7b9d",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T09:38:44.000+01:00",
-      "title": "readme: the clay-stall claim no longer holds",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/1327774840dce2c970cb2ff1b7f5084dbaab7b9d"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:6fa6b537ee8a474040a30d5f4ce319e32bc3ffde",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T09:35:51.000+01:00",
-      "title": "test(tool): cover the architecture checkers; close a hole they exposed",
-      "url": "https://github.com/HelgeSverre/glue/commit/6fa6b537ee8a474040a30d5f4ce319e32bc3ffde"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:fa051d95ba17c7f342d9a9b54df342f918945ea5",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T09:31:31.000+01:00",
-      "title": "docs(claude): correct stale paths and gate description",
-      "url": "https://github.com/HelgeSverre/glue/commit/fa051d95ba17c7f342d9a9b54df342f918945ea5"
-    },
-    {
-      "id": "pr:sema-lisp/sema:189",
-      "kind": "merge",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-30T09:24:10Z",
-      "title": "perf(vm): move last-use locals across self-tail-calls",
-      "url": "https://github.com/sema-lisp/sema/pull/189"
-    },
-    {
-      "id": "pr:HelgeSverre/glue:65",
-      "kind": "merge",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T09:01:28Z",
-      "title": "Governance follow-ups: test the gates, fix doc drift, de-noise integration",
-      "url": "https://github.com/HelgeSverre/glue/pull/65"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:b1a88b3e9b343fd44fbc5a4a608e7b6c04c5f5ac",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T08:42:56.000+01:00",
-      "title": "docs: regenerate the published baseline at the surcharge commit",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/b1a88b3e9b343fd44fbc5a4a608e7b6c04c5f5ac"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:441ca24d27a01b2c2040aa9208b03d1dc8922f74",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T08:42:04.000+01:00",
-      "title": "physics: surcharge is the measured berm, not a fill multiplier",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/441ca24d27a01b2c2040aa9208b03d1dc8922f74"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:0dce410a24091193e975224563e9d34eacf449d4",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-30T08:36:22.000+01:00",
-      "title": "physics: the bucket holds a volume, and capture follows the sweep",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/0dce410a24091193e975224563e9d34eacf449d4"
-    },
-    {
-      "id": "release:HelgeSverre/rust-vst3-host:477305904",
-      "kind": "release",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-10T20:51:05Z",
-      "title": "v0.12.0",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.12.0"
-    },
-    {
-      "id": "release:HelgeSverre/rust-vst3-host:475011366",
-      "kind": "release",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-09T10:28:16Z",
-      "title": "v0.11.3",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.3"
-    },
-    {
-      "id": "release:HelgeSverre/rust-vst3-host:465089444",
-      "kind": "release",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T16:54:07Z",
-      "title": "v0.11.2",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.2"
-    },
-    {
       "id": "release:HelgeSverre/terminal:476518052",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -3477,12 +3021,28 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.7"
     },
     {
-      "id": "release:HelgeSverre/terminal:463247949",
+      "id": "release:HelgeSverre/rust-vst3-host:477305904",
       "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-11-30T11:02:10Z",
-      "title": "v0.6.6",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.6"
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-10T20:51:05Z",
+      "title": "v0.12.0",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.12.0"
+    },
+    {
+      "id": "release:HelgeSverre/rust-vst3-host:475011366",
+      "kind": "release",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-09T10:28:16Z",
+      "title": "v0.11.3",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.3"
+    },
+    {
+      "id": "release:HelgeSverre/rust-vst3-host:465089444",
+      "kind": "release",
+      "repo": "HelgeSverre/rust-vst3-host",
+      "at": "2026-12-01T16:54:07Z",
+      "title": "v0.11.2",
+      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.2"
     },
     {
       "id": "release:HelgeSverre/resume:474416702",
@@ -3491,14 +3051,6 @@
       "at": "2026-12-08T22:28:20Z",
       "title": "v1.2.0",
       "url": "https://github.com/HelgeSverre/resume/releases/tag/v1.2.0"
-    },
-    {
-      "id": "release:sema-lisp/sema:463196272",
-      "kind": "release",
-      "repo": "sema-lisp/sema",
-      "at": "2026-11-30T10:14:49Z",
-      "title": "v2.0.2",
-      "url": "https://github.com/sema-lisp/sema/releases/tag/v2.0.2"
     },
     {
       "id": "release:HelgeSverre/fedit:468906566",
