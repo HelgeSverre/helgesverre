@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-13T18:16:13.687Z",
-  "since": "2026-11-29T18:16:13.687Z",
+  "fetchedAt": "2026-12-14T00:39:34.822Z",
+  "since": "2026-11-30T00:39:34.822Z",
   "partial": false,
   "events": [
     {
@@ -3419,46 +3419,6 @@
       "at": "2026-11-30T08:36:22.000+01:00",
       "title": "physics: the bucket holds a volume, and capture follows the sweep",
       "url": "https://github.com/HelgeSverre/gravemaskin/commit/0dce410a24091193e975224563e9d34eacf449d4"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:be8841afe535fed04bafe415b6c5740fe42b742a",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-29T23:13:54.000+01:00",
-      "title": "docs: mark the Phase 2A snapshot as superseded by 2B",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/be8841afe535fed04bafe415b6c5740fe42b742a"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:47f92ab1c181845189eebca398e6c93717b1c1ff",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-29T23:13:41.000+01:00",
-      "title": "physics: trial-wedge cutting model replaces the folded FEE constants",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/47f92ab1c181845189eebca398e6c93717b1c1ff"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:c2471c957c241307b422b5c3b1c43721ad78b5b7",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-29T22:42:29.000+01:00",
-      "title": "docs: correct the pre-gating readings in the fidelity audit",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/c2471c957c241307b422b5c3b1c43721ad78b5b7"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:2123d07ca5a40420d15cf77917a553489e498ff6",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-29T22:42:07.000+01:00",
-      "title": "physics: tie soil removal and reaction to the machine's cutting force",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/2123d07ca5a40420d15cf77917a553489e498ff6"
-    },
-    {
-      "id": "commit:HelgeSverre/gravemaskin:495041db5bd52d793dc7860be108c50d3b679545",
-      "kind": "commit",
-      "repo": "HelgeSverre/gravemaskin",
-      "at": "2026-11-29T22:24:04.000+01:00",
-      "title": "physics: fidelity audit + headless measurement harness (Phase 0/1)",
-      "url": "https://github.com/HelgeSverre/gravemaskin/commit/495041db5bd52d793dc7860be108c50d3b679545"
     },
     {
       "id": "release:HelgeSverre/rust-vst3-host:477305904",
