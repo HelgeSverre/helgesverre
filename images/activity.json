@@ -1,9 +1,345 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-15T12:21:23.509Z",
-  "since": "2026-12-01T12:21:23.509Z",
+  "fetchedAt": "2026-12-15T18:18:00.736Z",
+  "since": "2026-12-01T18:18:00.736Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/fsdb:de4eb3104cbc5a0585a9c600fb207faeb4425ee3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:21:02.000+01:00",
+      "title": "Document outer view write rules, wait behavior and MySQL comparison",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/de4eb3104cbc5a0585a9c600fb207faeb4425ee3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:309e9910406884ef26479bb0449a66bc701176ec",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:18:46.000+01:00",
+      "title": "Compare joined view keys, metadata and a waiting update with MySQL",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/309e9910406884ef26479bb0449a66bc701176ec"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:8cb39660f27ccf0a4b650b6175c10d2bd69fe0d3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:18:02.000+01:00",
+      "title": "Share join traversal and projection checks across planning, execution and authorization",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/8cb39660f27ccf0a4b650b6175c10d2bd69fe0d3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:5d88b2506e408c67c4b7475e586c5e51996eaa60",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:14:33.000+01:00",
+      "title": "Describe information_schema.views with the MySQL 8.4 column declarations",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5d88b2506e408c67c4b7475e586c5e51996eaa60"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:a7664114fcf00c248a8565d5804f4d5298547ac9",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:12:27.000+01:00",
+      "title": "Preserve MySQL system view column labels and explicit aliases",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/a7664114fcf00c248a8565d5804f4d5298547ac9"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:48580928505a19cb7c187925ac1b89a9d2f98632",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:08:26.000+01:00",
+      "title": "Distinguish joined insert eligibility from view expansion",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/48580928505a19cb7c187925ac1b89a9d2f98632"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:309531606ec8ac9376eef6c7d7d101d047dbed68",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:03:42.000+01:00",
+      "title": "Update outer view components through a joined layer in either order",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/309531606ec8ac9376eef6c7d7d101d047dbed68"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:7e52305714387ecb5d5dfa69d7ee91f142b336f5",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T17:00:25.000+01:00",
+      "title": "Probe the optional partner's key when scheduling outer view updates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/7e52305714387ecb5d5dfa69d7ee91f142b336f5"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:210fcd9bfeba6369362322d916bbc72522054690",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:58:22.000+01:00",
+      "title": "Read and lock the same primary-key prefix for simple derived limits",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/210fcd9bfeba6369362322d916bbc72522054690"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:a47cb3bb2b72024fa901daff36d5ddc4e8be9141",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:49:55.000+01:00",
+      "title": "Keep outer join direction and key ownership in joined view updates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/a47cb3bb2b72024fa901daff36d5ddc4e8be9141"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:2de8d00ff9dd15668197ce6a1c965de293e1fae3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:46:09.000+01:00",
+      "title": "Resolve merged view columns before checking their write targets",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/2de8d00ff9dd15668197ce6a1c965de293e1fae3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:680bfaf03698673e4382eb68745aa640eef3f761",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:17:24.000+01:00",
+      "title": "Document when text join order changes numeric IN results and warnings",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/680bfaf03698673e4382eb68745aa640eef3f761"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:15d84833738fc26d771990beadb9b6b5a5838313",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:10:04.000+01:00",
+      "title": "Keep join estimates typed and reuse scan and fixture checks",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/15d84833738fc26d771990beadb9b6b5a5838313"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:07edcf8c6cfe42dbcdc6823d410523c9c6340f68",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:07:02.000+01:00",
+      "title": "Exercise shared index statistics and strict writes in the MySQL contracts",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/07edcf8c6cfe42dbcdc6823d410523c9c6340f68"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:076e21b9cca2e30d71eb9e8bf9f941a78b079278",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:07:02.000+01:00",
+      "title": "Read numeric join filters in covering or ordered index order",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/076e21b9cca2e30d71eb9e8bf9f941a78b079278"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:c01f443d75df67f7ecccd359c6795b2b1a6bdaae",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T16:02:19.000+01:00",
+      "title": "Convert text once per numeric IN evaluation and honor strict write errors",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/c01f443d75df67f7ecccd359c6795b2b1a6bdaae"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:b6c9811e9962424a4927e4e9813e562cc0062090",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T15:59:27.000+01:00",
+      "title": "Separate shared index probe estimates from metadata refreshes",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/b6c9811e9962424a4927e4e9813e562cc0062090"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:29db29ca90377d6ff16b99c4db524cdc696d6a54",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T15:55:00.000+01:00",
+      "title": "Cost both numeric IN join orders using filter, lookup and sort estimates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/29db29ca90377d6ff16b99c4db524cdc696d6a54"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:bb59c2d77e451607bbdaca73434568dc9bad1cc4",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T15:51:09.000+01:00",
+      "title": "Resolve mixed-type join keys once for costed and forced plans",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/bb59c2d77e451607bbdaca73434568dc9bad1cc4"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:33732488d3afe68037fecb451bef1594d3dec05a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T15:16:58.000+01:00",
+      "title": "Document joined aggregate results, timings and remaining MySQL differences",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/33732488d3afe68037fecb451bef1594d3dec05a"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:b65858966c8317b146909b9bf7538cb559a532fa",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-15T15:15:59.000+01:00",
+      "title": "refactor: drop stale SurfaceDisplayLink, extract FastRenderBridge and MainDeliveryState",
+      "url": "https://github.com/HelgeSverre/terminal/commit/b65858966c8317b146909b9bf7538cb559a532fa"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:88aedadba63a4e4b3824cb04e5e6603dba226878",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T15:12:12.000+01:00",
+      "title": "Share checked SQL fixtures and guard strict updates against partial writes",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/88aedadba63a4e4b3824cb04e5e6603dba226878"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:9a9e29a6e68fbfb03a5f91da80bd42fde59c696d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T15:07:44.000+01:00",
+      "title": "Respect stored BIGINT and DECIMAL domains when preparing correlated comparisons",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/9a9e29a6e68fbfb03a5f91da80bd42fde59c696d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:6d360ea75eed74b9e5c1015507957c8351285668",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:55:02.000+01:00",
+      "title": "Convert correlated numeric literals once in the correct comparison domain",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/6d360ea75eed74b9e5c1015507957c8351285668"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:e327c3ad9e313d078a756cf5b0c753b06a5bfe6a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:47:11.000+01:00",
+      "title": "Return BIGINT descriptors for integer ABS and reuse stored precision rules",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/e327c3ad9e313d078a756cf5b0c753b06a5bfe6a"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:0aab93038ccffcac52e55bcd78ccc6d99f4fe988",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:44:55.000+01:00",
+      "title": "Share subquery guards and isolate diagnostics from speculative groups",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/0aab93038ccffcac52e55bcd78ccc6d99f4fe988"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:0d3aa7139e478be7c4a78419313711f638e72fd7",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:42:47.000+01:00",
+      "title": "Group exact joined aggregates once per correlated key",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/0d3aa7139e478be7c4a78419313711f638e72fd7"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:6306a94db746aabba32e5fa41e9dc4c797e6f3f6",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:35:46.000+01:00",
+      "title": "Share the exact aggregate argument checks used for correlated ranges",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/6306a94db746aabba32e5fa41e9dc4c797e6f3f6"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:2dda4649119f6ee39b46b2f03285693e4f9be9eb",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:33:43.000+01:00",
+      "title": "Bind joined scalar aggregate inputs before correlated predicate conversion",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/2dda4649119f6ee39b46b2f03285693e4f9be9eb"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:508525f950be7e4cb0b34a9fc88d923f4753c732",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:30:39.000+01:00",
+      "title": "Describe joined scalar aggregates from every source before formatting results",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/508525f950be7e4cb0b34a9fc88d923f4753c732"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:b350a11ed3ecd860e4cd18a63a2b6b3fba2c5d69",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:23:53.000+01:00",
+      "title": "Measure full-text scoring through selective outer joins",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/b350a11ed3ecd860e4cd18a63a2b6b3fba2c5d69"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:8f0aa36285b87cf26821a0d6ef0d3fbab4e17e1d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:17:20.000+01:00",
+      "title": "Record MySQL evidence for grouped MATCH, joined views and write waits",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/8f0aa36285b87cf26821a0d6ef0d3fbab4e17e1d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:594815c8a8608960de73aab7df8f2b2b275493f6",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:09:22.000+01:00",
+      "title": "Validate view writes in error order without lazy option guards",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/594815c8a8608960de73aab7df8f2b2b275493f6"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:d145c52812876b05f0b08697b0c9871f7653c0e7",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T14:03:46.000+01:00",
+      "title": "Claim matching documents for full-text driven joined updates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/d145c52812876b05f0b08697b0c9871f7653c0e7"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:60cb72210cf693c227a5b3122c03fe91e7ec1d09",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:59:28.000+01:00",
+      "title": "Keep MATCH tied to the document seen before a write waits",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/60cb72210cf693c227a5b3122c03fe91e7ec1d09"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:984b8c7be471ccfc295e1d89bfb5cd3220d325cd",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:58:42.000+01:00",
+      "title": "Share the transaction tests’ lock wait observer",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/984b8c7be471ccfc295e1d89bfb5cd3220d325cd"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:bc0b747bce2904daa3fc3449759d4a6adc09becf",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:51:12.000+01:00",
+      "title": "Group join analysis and share scored row identity across writes",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/bc0b747bce2904daa3fc3449759d4a6adc09becf"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:7bceef50288dfc86aea14db8f5629bfc6881998a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:48:50.000+01:00",
+      "title": "Allow joined UPDATE through a direct outer-join view",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/7bceef50288dfc86aea14db8f5629bfc6881998a"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:9b7804f28550fad759aaee091839df58ecd5d4f6",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:46:48.000+01:00",
+      "title": "Bind MATCH to exposed view columns before reading or rewriting a write",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/9b7804f28550fad759aaee091839df58ecd5d4f6"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:6293f2ffa48c2aa9356797ef582c247c1c416de3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:37:48.000+01:00",
+      "title": "Separate stored view execution from result caching and share MATCH collection",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/6293f2ffa48c2aa9356797ef582c247c1c416de3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:320b684a3a47bd22e8046aa35c9a573a29442d54",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:35:20.000+01:00",
+      "title": "Follow required equalities when bounding full-text outer joins",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/320b684a3a47bd22e8046aa35c9a573a29442d54"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:ebbf7bfe97f4d2ad8ce97dea8d110d61914e0178",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T13:31:46.000+01:00",
+      "title": "Use zero MATCH scores for null-extended documents in joins and view writes",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/ebbf7bfe97f4d2ad8ce97dea8d110d61914e0178"
+    },
     {
       "id": "commit:HelgeSverre/fsdb:96b256a5fe20a7eacd9cfdffa3b55638fa09e48d",
       "kind": "commit",
@@ -2317,414 +2653,6 @@
       "url": "https://github.com/HelgeSverre/tinyagents/commit/c765156120322ae955ec2ebb76ffe65065ce17cc"
     },
     {
-      "id": "commit:HelgeSverre/token:60594a0f5683f8c79e24bf9d53129971345052cb",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T19:08:56.000+01:00",
-      "title": "fix(ci): distribute only the token binary; fix lint and test helper on Rust 1.100",
-      "url": "https://github.com/HelgeSverre/token/commit/60594a0f5683f8c79e24bf9d53129971345052cb"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:92610c7845e9e8f5244504673ba2a63c908af021",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T18:48:59.000+01:00",
-      "title": "v: implement tinyagent-v (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/92610c7845e9e8f5244504673ba2a63c908af021"
-    },
-    {
-      "id": "commit:HelgeSverre/token:15fac23705a0c8027810454ff42c8386c7b0b236",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T18:47:19.000+01:00",
-      "title": "chore: release v0.7.0",
-      "url": "https://github.com/HelgeSverre/token/commit/15fac23705a0c8027810454ff42c8386c7b0b236"
-    },
-    {
-      "id": "commit:HelgeSverre/token:f4f5598c255c7ae55e8b13c4e95dd1f16fa39a03",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T18:31:50.000+01:00",
-      "title": "chore(website): remove the agent session viewer and Built with AI page from this release",
-      "url": "https://github.com/HelgeSverre/token/commit/f4f5598c255c7ae55e8b13c4e95dd1f16fa39a03"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:45705b252c61d608bb3e9eb9cb7267702e55f1bb",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T18:25:29.000+01:00",
-      "title": "Wire pony, just, and jake tracks into Justfile, track.sh, and README",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/45705b252c61d608bb3e9eb9cb7267702e55f1bb"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:55a696dca8d2b3c61a18991c342698c4cd481f16",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T18:25:29.000+01:00",
-      "title": "jake: implement tinyagent-jake (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/55a696dca8d2b3c61a18991c342698c4cd481f16"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:8cb3c4746ed6114b2b3f25b00e2293f0d864bce9",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T18:25:29.000+01:00",
-      "title": "just: implement tinyagent-just (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/8cb3c4746ed6114b2b3f25b00e2293f0d864bce9"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:f7d273e60eb993ab3d4eed38cdc1917ae7af5f77",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T18:25:29.000+01:00",
-      "title": "pony: implement tinyagent-pony (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/f7d273e60eb993ab3d4eed38cdc1917ae7af5f77"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:62d5a24062bb0df0a156179b086793232b5a4c83",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:58:14.000+01:00",
-      "title": "fix(isolation): retry a helper or probe spawn that hits \"text file busy\"",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/62d5a24062bb0df0a156179b086793232b5a4c83"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:4fc1c7381cab88162bbe1e80f192e2f1d655a5f5",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T17:48:15.000+01:00",
-      "title": "Wire go, zig, lua, racket, and ruby tracks into Justfile, track.sh, and README",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/4fc1c7381cab88162bbe1e80f192e2f1d655a5f5"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:b9fb0191b319c741f4f2ef308f4de60056b7815a",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T17:48:15.000+01:00",
-      "title": "ruby: implement tinyagent-ruby (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/b9fb0191b319c741f4f2ef308f4de60056b7815a"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:d194b27054b4d3cdcc39e70c76df169931365fe4",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T17:48:15.000+01:00",
-      "title": "racket: implement tinyagent-racket (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/d194b27054b4d3cdcc39e70c76df169931365fe4"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:3986eb77c459202ff09ea4134b3d1bbbbb057d2d",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T17:48:15.000+01:00",
-      "title": "lua: implement tinyagent-lua (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/3986eb77c459202ff09ea4134b3d1bbbbb057d2d"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:08c85adb06373d46f8f30718a9be2cdf02c6e853",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T17:48:15.000+01:00",
-      "title": "zig: implement tinyagent-zig (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/08c85adb06373d46f8f30718a9be2cdf02c6e853"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:b8424e3b5d20e9740ecbf414d4c5af9e0e2c601d",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T17:48:15.000+01:00",
-      "title": "go: implement tinyagent-go (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/b8424e3b5d20e9740ecbf414d4c5af9e0e2c601d"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:faa1c09c57426449ac347debd931d6dd1c0071c9",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:41:37.000+01:00",
-      "title": "release: vst3-host 0.11.2",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/faa1c09c57426449ac347debd931d6dd1c0071c9"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:a905f24cd8c6850889340376147d1fef67d142de",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:41:15.000+01:00",
-      "title": "chore(manifest): depend on libloading only off macOS and drop the redundant homepage",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/a905f24cd8c6850889340376147d1fef67d142de"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:24fa6ff7e1caceb65f4d165c6b306395d6b8d995",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:41:05.000+01:00",
-      "title": "refactor(discovery): share one sibling-binary lookup between the probe and the helper",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/24fa6ff7e1caceb65f4d165c6b306395d6b8d995"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:c5ed32c69c9f5cc22533fa091a08268fd94dcd85",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:28:19.000+01:00",
-      "title": "chore(deps): update url to 2.5.9 for RUSTSEC-2026-0592",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/c5ed32c69c9f5cc22533fa091a08268fd94dcd85"
-    },
-    {
-      "id": "commit:HelgeSverre/token:a7d69795406db08c6c5cfa6a2d071a170a781e6c",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T17:26:46.000+01:00",
-      "title": "feat(website): agent session browser at /agent; build with Bun",
-      "url": "https://github.com/HelgeSverre/token/commit/a7d69795406db08c6c5cfa6a2d071a170a781e6c"
-    },
-    {
-      "id": "commit:HelgeSverre/token:ed3a3dcf4b2ec3864afd19179904978d045dfe31",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T17:24:41.000+01:00",
-      "title": "docs: one Unreleased changelog section for v0.6.0 to now; fix stale user docs",
-      "url": "https://github.com/HelgeSverre/token/commit/ed3a3dcf4b2ec3864afd19179904978d045dfe31"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:1ca3230d0e5a817f645d83fc0971d68a487c4add",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:23:43.000+01:00",
-      "title": "test: locate the probe and editor_smoke binaries on any cargo target layout",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/1ca3230d0e5a817f645d83fc0971d68a487c4add"
-    },
-    {
-      "id": "commit:HelgeSverre/token:f04cec16272041e4bbbca28c199a65408bbadccc",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T17:21:04.000+01:00",
-      "title": "chore(website): switch from npm to bun",
-      "url": "https://github.com/HelgeSverre/token/commit/f04cec16272041e4bbbca28c199a65408bbadccc"
-    },
-    {
-      "id": "commit:HelgeSverre/token:58e495536751adecfaf4f692da322559ae211129",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T17:20:19.000+01:00",
-      "title": "chore(website): bump astro to 7.4.13, sitemap to 3.7.6, yaml to 2.9.1",
-      "url": "https://github.com/HelgeSverre/token/commit/58e495536751adecfaf4f692da322559ae211129"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:e052955214097efebfe3118c1e64c75b56dd7d4a",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:18:50.000+01:00",
-      "title": "fix(connection): queue off-thread component/controller messages",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/e052955214097efebfe3118c1e64c75b56dd7d4a"
-    },
-    {
-      "id": "commit:HelgeSverre/rust-vst3-host:702e78b40d9e311d461cf93f916958fc08b54eee",
-      "kind": "commit",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:18:50.000+01:00",
-      "title": "fix(discovery): tolerate an old class id mapped to two classes",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/commit/702e78b40d9e311d461cf93f916958fc08b54eee"
-    },
-    {
-      "id": "pr:HelgeSverre/rust-vst3-host:23",
-      "kind": "merge",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T17:05:27Z",
-      "title": "Retry helper/probe spawn on \"text file busy\"",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/pull/23"
-    },
-    {
-      "id": "pr:HelgeSverre/rust-vst3-host:22",
-      "kind": "merge",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T16:51:11Z",
-      "title": "Cleanup and release 0.11.2",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/pull/22"
-    },
-    {
-      "id": "pr:HelgeSverre/rust-vst3-host:20",
-      "kind": "merge",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T16:37:25Z",
-      "title": "Load LSP Plugins: tolerate ambiguous compatibility ids, deliver off-thread messages",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/pull/20"
-    },
-    {
-      "id": "pr:HelgeSverre/token:33",
-      "kind": "merge",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T16:17:55Z",
-      "title": "Integrate Settings polish, pane chrome and the Performance panel with review fixes",
-      "url": "https://github.com/HelgeSverre/token/pull/33"
-    },
-    {
-      "id": "commit:HelgeSverre/token:cb1cde0f781e90a4d8e165c68d567bf0a7036693",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T15:20:18.000+01:00",
-      "title": "perf(file-io): chunked disk comparison; changelog for large-file work",
-      "url": "https://github.com/HelgeSverre/token/commit/cb1cde0f781e90a4d8e165c68d567bf0a7036693"
-    },
-    {
-      "id": "commit:HelgeSverre/token:ae54b2ee7fbf8e6254e5beeeefa5aa91e0bddb2b",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T14:54:31.000+01:00",
-      "title": "perf(syntax): window highlighting for large documents; linear column conversion",
-      "url": "https://github.com/HelgeSverre/token/commit/ae54b2ee7fbf8e6254e5beeeefa5aa91e0bddb2b"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:bcdba32003321c8bd1b1a3f31bd78b3e9eab4a28",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T14:40:02.000+01:00",
-      "title": "tcl: implement tinyagent-tcl (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/bcdba32003321c8bd1b1a3f31bd78b3e9eab4a28"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:b7f6c13c8eb12ac26221b2ed2a341c4b3d786880",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-12-01T14:33:19.000+01:00",
-      "title": "feat: show how to sign in when an agent requires authentication",
-      "url": "https://github.com/HelgeSverre/splash/commit/b7f6c13c8eb12ac26221b2ed2a341c4b3d786880"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:f7c358592e30e1872c145a71e93d98ba38bf785f",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-12-01T14:33:19.000+01:00",
-      "title": "feat: group sidebar sessions by project, day or week",
-      "url": "https://github.com/HelgeSverre/splash/commit/f7c358592e30e1872c145a71e93d98ba38bf785f"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:fcb5b8df6ef1b864cb4ed0da8df2cf702e61b0f7",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-12-01T14:33:19.000+01:00",
-      "title": "feat: launch Autohand natively and update ACP adapters",
-      "url": "https://github.com/HelgeSverre/splash/commit/fcb5b8df6ef1b864cb4ed0da8df2cf702e61b0f7"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:5c47b32a9394ef0bc0ed7663f11e19a096813721",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T14:30:35.000+01:00",
-      "title": "janet: implement tinyagent-janet (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/5c47b32a9394ef0bc0ed7663f11e19a096813721"
-    },
-    {
-      "id": "commit:HelgeSverre/token:28662c743609856c07556dc6e9ae9f9e013630b9",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T14:27:41.000+01:00",
-      "title": "fix(outline): show the keyword on members of grouped Go declarations",
-      "url": "https://github.com/HelgeSverre/token/commit/28662c743609856c07556dc6e9ae9f9e013630b9"
-    },
-    {
-      "id": "commit:HelgeSverre/token:cf2a503a242c499f3aacaab5a295ca5cc5114a3d",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T14:20:05.000+01:00",
-      "title": "feat(outline): outlines for 47 more languages and fuller existing ones",
-      "url": "https://github.com/HelgeSverre/token/commit/cf2a503a242c499f3aacaab5a295ca5cc5114a3d"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:7cf8809594704bc297b48be04be482b050b575d6",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T14:12:17.000+01:00",
-      "title": "forth: implement tinyagent-forth (steps 1-8; 15/15 tui, 25/25 smoke)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/7cf8809594704bc297b48be04be482b050b575d6"
-    },
-    {
-      "id": "commit:HelgeSverre/rail-rs:c5ec0744baf3ec1b654b3dd1877e6846febd39c3",
-      "kind": "commit",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T14:02:36.000+01:00",
-      "title": "Pin cosign-installer to v4.1.3",
-      "url": "https://github.com/HelgeSverre/rail-rs/commit/c5ec0744baf3ec1b654b3dd1877e6846febd39c3"
-    },
-    {
-      "id": "commit:HelgeSverre/rail-rs:8e90a5fef79d3d93e0b7d714c373235518965a92",
-      "kind": "commit",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T13:53:59.000+01:00",
-      "title": "Release 0.4.0",
-      "url": "https://github.com/HelgeSverre/rail-rs/commit/8e90a5fef79d3d93e0b7d714c373235518965a92"
-    },
-    {
-      "id": "commit:HelgeSverre/rail-rs:81ab237be7ddc4a8dbb4bd2f90a9dae24e49ae5a",
-      "kind": "commit",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T13:52:26.000+01:00",
-      "title": "Bump dependencies",
-      "url": "https://github.com/HelgeSverre/rail-rs/commit/81ab237be7ddc4a8dbb4bd2f90a9dae24e49ae5a"
-    },
-    {
-      "id": "commit:HelgeSverre/rail-rs:0eb3927e389c2e8346c6ad454987de7e68bf0e26",
-      "kind": "commit",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T13:52:26.000+01:00",
-      "title": "Sign releases, attest provenance, publish an SBOM",
-      "url": "https://github.com/HelgeSverre/rail-rs/commit/0eb3927e389c2e8346c6ad454987de7e68bf0e26"
-    },
-    {
-      "id": "commit:HelgeSverre/rail-rs:165ee5669ea1a63d0792e6485ad377bff3ca21d3",
-      "kind": "commit",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T13:52:26.000+01:00",
-      "title": "Add an observability stack for The Pyramid",
-      "url": "https://github.com/HelgeSverre/rail-rs/commit/165ee5669ea1a63d0792e6485ad377bff3ca21d3"
-    },
-    {
-      "id": "commit:HelgeSverre/rail-rs:4195a7c0051c8617687575e59667619f55ff0cb0",
-      "kind": "commit",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T13:52:26.000+01:00",
-      "title": "Add enterprise governance, compliance and observability",
-      "url": "https://github.com/HelgeSverre/rail-rs/commit/4195a7c0051c8617687575e59667619f55ff0cb0"
-    },
-    {
-      "id": "commit:HelgeSverre/token:4d8e43896a021e1a46efbff2ffe002916150b5bb",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T13:46:16.000+01:00",
-      "title": "refactor(outline): rule engine name strategies and per-family rule modules",
-      "url": "https://github.com/HelgeSverre/token/commit/4d8e43896a021e1a46efbff2ffe002916150b5bb"
-    },
-    {
-      "id": "commit:HelgeSverre/token:bdb783f9f8d5415bcb3edafe499b695000fc5e44",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T13:39:32.000+01:00",
-      "title": "refactor(view): one disclosure chevron for explorer, panels and fold gutter",
-      "url": "https://github.com/HelgeSverre/token/commit/bdb783f9f8d5415bcb3edafe499b695000fc5e44"
-    },
-    {
-      "id": "commit:HelgeSverre/token:9f91cf2762c39c2fb7ba182ebaf4f539042ec314",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T13:22:29.000+01:00",
-      "title": "docs: archive the UI component reference and update developer docs",
-      "url": "https://github.com/HelgeSverre/token/commit/9f91cf2762c39c2fb7ba182ebaf4f539042ec314"
-    },
-    {
-      "id": "commit:HelgeSverre/token:5519c28f9f8a40a8e5c2a5fce3ce9fb6013442d0",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T13:22:29.000+01:00",
-      "title": "feat(outline): source-text rows with syntax colours; caret following opt-in",
-      "url": "https://github.com/HelgeSverre/token/commit/5519c28f9f8a40a8e5c2a5fce3ce9fb6013442d0"
-    },
-    {
-      "id": "release:HelgeSverre/extractor:483167795",
-      "kind": "release",
-      "repo": "HelgeSverre/extractor",
-      "at": "2026-12-15T12:09:56Z",
-      "title": "v0.6.0",
-      "url": "https://github.com/HelgeSverre/extractor/releases/tag/v0.6.0"
-    },
-    {
       "id": "release:HelgeSverre/terminal:482625567",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -2773,6 +2701,14 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.7"
     },
     {
+      "id": "release:HelgeSverre/extractor:483167795",
+      "kind": "release",
+      "repo": "HelgeSverre/extractor",
+      "at": "2026-12-15T12:09:56Z",
+      "title": "v0.6.0",
+      "url": "https://github.com/HelgeSverre/extractor/releases/tag/v0.6.0"
+    },
+    {
       "id": "release:HelgeSverre/rust-vst3-host:477305904",
       "kind": "release",
       "repo": "HelgeSverre/rust-vst3-host",
@@ -2787,14 +2723,6 @@
       "at": "2026-12-09T10:28:16Z",
       "title": "v0.11.3",
       "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.3"
-    },
-    {
-      "id": "release:HelgeSverre/rust-vst3-host:465089444",
-      "kind": "release",
-      "repo": "HelgeSverre/rust-vst3-host",
-      "at": "2026-12-01T16:54:07Z",
-      "title": "v0.11.2",
-      "url": "https://github.com/HelgeSverre/rust-vst3-host/releases/tag/v0.11.2"
     },
     {
       "id": "release:HelgeSverre/resume:474416702",
@@ -2835,14 +2763,6 @@
       "at": "2026-12-02T10:20:38Z",
       "title": "v0.4.1",
       "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
-    },
-    {
-      "id": "release:HelgeSverre/rail-rs:464786349",
-      "kind": "release",
-      "repo": "HelgeSverre/rail-rs",
-      "at": "2026-12-01T13:07:08Z",
-      "title": "v0.4.0",
-      "url": "https://github.com/HelgeSverre/rail-rs/releases/tag/v0.4.0"
     }
   ]
 }
