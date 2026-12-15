@@ -1,9 +1,57 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-14T18:16:18.592Z",
-  "since": "2026-11-30T18:16:18.592Z",
+  "fetchedAt": "2026-12-15T00:36:49.545Z",
+  "since": "2026-12-01T00:36:49.545Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:ac8abdd17bb7027b35f7b09db825c3d822fa1ae3",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-15T01:13:57.000+01:00",
+      "title": "perf: cut key-to-photon latency in half via CAMetalDisplayLink latency & warm idle window",
+      "url": "https://github.com/HelgeSverre/terminal/commit/ac8abdd17bb7027b35f7b09db825c3d822fa1ae3"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:8b891a6750a82aa004f3348da184f49355e99189",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-15T00:28:10.000+01:00",
+      "title": "perf: cache per-row quads in Renderer across incremental TUI updates and scrolls",
+      "url": "https://github.com/HelgeSverre/terminal/commit/8b891a6750a82aa004f3348da184f49355e99189"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:bb4c565e15275f256e1ad207d3e61774ef4f03b8",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-15T00:28:10.000+01:00",
+      "title": "perf: use leading-edge 8 ms publish throttle for lower idle keystroke latency",
+      "url": "https://github.com/HelgeSverre/terminal/commit/bb4c565e15275f256e1ad207d3e61774ef4f03b8"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:222ea5b2d0db5a4ec0ec3f4cda564e9dc0830810",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T23:47:53.000+01:00",
+      "title": "bench: add cross-app workload and interactive benchmarks vs Ghostty and Kitty",
+      "url": "https://github.com/HelgeSverre/terminal/commit/222ea5b2d0db5a4ec0ec3f4cda564e9dc0830810"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:f6b89ccb183841454b413cdcba67dfb8e5b18a40",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T23:42:18.000+01:00",
+      "title": "refactor: unify UTF-8 decoder and cluster cache, use raw pointer for scalarClasses",
+      "url": "https://github.com/HelgeSverre/terminal/commit/f6b89ccb183841454b413cdcba67dfb8e5b18a40"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:ab063762863809e4acd0ac1623b4a70a002c7a53",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-14T19:54:57.000+01:00",
+      "title": "perf: decode and print UTF-8 directly into row slots in one pass",
+      "url": "https://github.com/HelgeSverre/terminal/commit/ab063762863809e4acd0ac1623b4a70a002c7a53"
+    },
     {
       "id": "commit:HelgeSverre/terminal:f7260548ea31d0bbbecd182bf65be9817ce6c238",
       "kind": "commit",
@@ -2699,86 +2747,6 @@
       "at": "2026-12-01T08:45:10.000+01:00",
       "title": "Make the jsonout encoder tests pass on Go 1.27",
       "url": "https://github.com/HelgeSverre/ardvark/commit/19f19ef8a7680add8b5b3eae4900f30254650d1b"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:a5f2a9d978581e780dd27b64607a2e5c3346bbc2",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-30T21:50:14.000+01:00",
-      "title": "Add wavetable synth example with Virus tables and 3D OLED views",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/a5f2a9d978581e780dd27b64607a2e5c3346bbc2"
-    },
-    {
-      "id": "commit:HelgeSverre/jt4000-sdk:76b1a08afb0b1b92681bbcda12710747faf37704",
-      "kind": "commit",
-      "repo": "HelgeSverre/jt4000-sdk",
-      "at": "2026-11-30T21:29:43.000+01:00",
-      "title": "Add examples/strum: physical-modeled strumplate and autoharp",
-      "url": "https://github.com/HelgeSverre/jt4000-sdk/commit/76b1a08afb0b1b92681bbcda12710747faf37704"
-    },
-    {
-      "id": "commit:HelgeSverre/glue:c24ab13ab670098a14f0bb68f2489a124c539003",
-      "kind": "commit",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T21:17:19.000+01:00",
-      "title": "refactor: split doctor and the session command family",
-      "url": "https://github.com/HelgeSverre/glue/commit/c24ab13ab670098a14f0bb68f2489a124c539003"
-    },
-    {
-      "id": "pr:HelgeSverre/glue:69",
-      "kind": "merge",
-      "repo": "HelgeSverre/glue",
-      "at": "2026-11-30T20:28:19Z",
-      "title": "Split doctor and the session command family",
-      "url": "https://github.com/HelgeSverre/glue/pull/69"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:b0e12d5069ec619520b0107ecc59e12952487b76",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T19:28:28.000+01:00",
-      "title": "ocaml: log the delegate brief as an explorer user message (spec fd782c5); dune test runs the unit test",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/b0e12d5069ec619520b0107ecc59e12952487b76"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:3cbd6a9aa88f7718fe175f5530e1a515d5127cd2",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T19:28:28.000+01:00",
-      "title": "haxe: log the delegate brief as an explorer user message (spec fd782c5)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/3cbd6a9aa88f7718fe175f5530e1a515d5127cd2"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:2ed048bd98327382c731d00b0ff94d60b4e8b012",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T19:28:28.000+01:00",
-      "title": "fsharp: log the delegate brief as an explorer user message (spec fd782c5)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/2ed048bd98327382c731d00b0ff94d60b4e8b012"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:fd782c5c1f22621ac5db9c76310a35e9605707c6",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T19:23:03.000+01:00",
-      "title": "Spec: delegate brief is logged as a sub-agent user message after delegate_start; smoke C checks it",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/fd782c5c1f22621ac5db9c76310a35e9605707c6"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:7f0e82a253b6920e99228ee4657ad612afb25cd1",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-11-30T19:22:51.000+01:00",
-      "title": "README: planned languages grouped by paradigm with what each stresses (52)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/7f0e82a253b6920e99228ee4657ad612afb25cd1"
-    },
-    {
-      "id": "commit:HelgeSverre/splash:3519f8413f73bede67b852eeba8884e99afed25a",
-      "kind": "commit",
-      "repo": "HelgeSverre/splash",
-      "at": "2026-11-30T19:21:18.000+01:00",
-      "title": "build: add install, uninstall and reinstall recipes",
-      "url": "https://github.com/HelgeSverre/splash/commit/3519f8413f73bede67b852eeba8884e99afed25a"
     },
     {
       "id": "release:HelgeSverre/terminal:481840160",
