@@ -1,9 +1,257 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-16T06:18:20.269Z",
-  "since": "2026-12-02T06:18:20.269Z",
+  "fetchedAt": "2026-12-16T12:15:52.161Z",
+  "since": "2026-12-02T12:15:52.161Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/terminal:8f11085dfe26a9fd22f3aaa204568b3a16bbb9b2",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T13:03:54.000+01:00",
+      "title": "docs: release notes for restoring sessions after a logout or restart",
+      "url": "https://github.com/HelgeSverre/terminal/commit/8f11085dfe26a9fd22f3aaa204568b3a16bbb9b2"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:09f67a9b7e746159f5a0a6d98c7fd294f5fe921d",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T12:53:47.000+01:00",
+      "title": "feat: restore windows and history after a logout, restart or shutdown",
+      "url": "https://github.com/HelgeSverre/terminal/commit/09f67a9b7e746159f5a0a6d98c7fd294f5fe921d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:e9f21f83bc95f196b399d6ba2111eb78757fc081",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T12:14:57.000+01:00",
+      "title": "Document typed view lookups and lock changes after a key move",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/e9f21f83bc95f196b399d6ba2111eb78757fc081"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:a4ef3af8e254fe3a8025194a652f8b87de57a336",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T12:11:17.000+01:00",
+      "title": "Observe keyless filesort lock waits directly in the transaction suite",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/a4ef3af8e254fe3a8025194a652f8b87de57a336"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:2e1bb6377bf151f476fe5b7df6de2916cb79556b",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-16T12:08:31.000+01:00",
+      "title": "Emulator checks: Mutate and Spice no longer hang on the random numbers",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/2e1bb6377bf151f476fe5b7df6de2916cb79556b"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:e46c42221a29989a5dcd21794496775fabb8c9f0",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-16T12:08:31.000+01:00",
+      "title": "Record light as on the stock firmware",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/e46c42221a29989a5dcd21794496775fabb8c9f0"
+    },
+    {
+      "id": "commit:HelgeSverre/keystepmk2-firmware-sdk:9678e4ffb645127d88ea074346ac573724d39282",
+      "kind": "commit",
+      "repo": "HelgeSverre/keystepmk2-firmware-sdk",
+      "at": "2026-12-16T12:08:25.000+01:00",
+      "title": "Live recording keeps note lengths: a tie per note, store format 5",
+      "url": "https://github.com/HelgeSverre/keystepmk2-firmware-sdk/commit/9678e4ffb645127d88ea074346ac573724d39282"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:9b4c66dee01a9015d26db6f2c7780a8283063518",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T12:03:38.000+01:00",
+      "title": "Share primary lock rules and group view lookups by their bound key parts",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/9b4c66dee01a9015d26db6f2c7780a8283063518"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:999ceddd20f0f3f0b1a8330d733a889148c44deb",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T12:00:55.000+01:00",
+      "title": "Recompute partner ranges after locking the driving rows of a view",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/999ceddd20f0f3f0b1a8330d733a889148c44deb"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:1f786e8b4bb5ad8967a49d4320a4ad4826afecf0",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T11:57:16.000+01:00",
+      "title": "Follow a partial partner key for each row of a joined view scan",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/1f786e8b4bb5ad8967a49d4320a4ad4826afecf0"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:4d18faa25e5ff0b0a5501ee37beb5a059103c42c",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T11:50:43.000+01:00",
+      "title": "Lock typed outer-view prefixes across collation-equivalent spellings",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/4d18faa25e5ff0b0a5501ee37beb5a059103c42c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:95bf71b784b68d47cd3d006c7dc9225ff5e5ab68",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T11:21:14.000+01:00",
+      "title": "Document correlated full-text joins, name resolution and measured query costs",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/95bf71b784b68d47cd3d006c7dc9225ff5e5ab68"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:3a78f5d00bd96382fd36b0c80252207b3a6608ef",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T11:14:21.000+01:00",
+      "title": "Resolve joined query names in MySQL clause order for direct reads and PREPARE",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/3a78f5d00bd96382fd36b0c80252207b3a6608ef"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:5b73a087c6460a8b9597730f5321cd6c8f9bbf42",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:59:23.000+01:00",
+      "title": "Accept CROSS JOIN conditions in queries, views and joined writes",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5b73a087c6460a8b9597730f5321cd6c8f9bbf42"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:f3d0374948b0bf01828529f1d3deab360d785cdd",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:56:41.000+01:00",
+      "title": "Probe correlated IN lists and BETWEEN ranges before scoring full-text documents",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/f3d0374948b0bf01828529f1d3deab360d785cdd"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:71614a9311a25bf968d27ed5a05baec9a54d8f47",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:56:41.000+01:00",
+      "title": "Reuse generated values when joining prepared full-text sources",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/71614a9311a25bf968d27ed5a05baec9a54d8f47"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:681292329906c4feff5b6d2059b4c105fb42dbd8",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:50:39.000+01:00",
+      "title": "Follow correlated owner keys across full-text joins without binding local names",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/681292329906c4feff5b6d2059b4c105fb42dbd8"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:5a32af3c1365c06239da5c7eedfec2a093b223ba",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:23:40.000+01:00",
+      "title": "Document geographic distance coverage and the remaining near-hole contacts",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5a32af3c1365c06239da5c7eedfec2a093b223ba"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:991fbecc94cd6e6d083213afec791962e16fac0f",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:20:44.000+01:00",
+      "title": "Share geographic boundary and projection rules and simplify Newton correction",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/991fbecc94cd6e6d083213afec791962e16fac0f"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:2292c71ee6d423e99591ebeccfa0e4132e0df41c",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:14:53.000+01:00",
+      "title": "Keep paired trigonometry through near-meridian projections",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/2292c71ee6d423e99591ebeccfa0e4132e0df41c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:aec5c112078fd13afaa5360b3788162fb719800a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:11:25.000+01:00",
+      "title": "Measure meridian arcs before the near-equality check in geographic distance",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/aec5c112078fd13afaa5360b3788162fb719800a"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:4e30ec0cd6bf05ec665b7cb98151c84a280725fd",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:08:03.000+01:00",
+      "title": "Apply the same rounding to rejected contacts and line-area crossing points",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/4e30ec0cd6bf05ec665b7cb98151c84a280725fd"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:2ac164c402de7679f7e572bda3c3d1033d5e7441",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T10:02:03.000+01:00",
+      "title": "Use the MySQL platform bearing for polar winding and directed turns",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/2ac164c402de7679f7e572bda3c3d1033d5e7441"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:5082f37c047f21b789a8b6171be58b6fb00e82c9",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T09:56:02.000+01:00",
+      "title": "Match MySQL endpoint projections and refine geographic segment distances in radians",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5082f37c047f21b789a8b6171be58b6fb00e82c9"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:005abf913662ca03dcb7b6c979283291cedf5b5d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T09:46:20.000+01:00",
+      "title": "Resolve geographic endpoints, meridian membership and collapsed segments before projection",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/005abf913662ca03dcb7b6c979283291cedf5b5d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:64c9959ad8ff0579306df27a3cfb635e08490006",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T09:42:34.000+01:00",
+      "title": "Match pinned MySQL rounding for short geographic point distances on Linux",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/64c9959ad8ff0579306df27a3cfb635e08490006"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:141cc59f8a3e389bce516e01af2b402b025289b9",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T09:26:50.000+01:00",
+      "title": "Document the MySQL schedules for exact and partial outer-view keys",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/141cc59f8a3e389bce516e01af2b402b025289b9"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:1b737c5d29a755df8c8a5dd3c9b370f9018e66a6",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T09:23:18.000+01:00",
+      "title": "Separate view driver and partner key proofs and share scan refresh logic",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/1b737c5d29a755df8c8a5dd3c9b370f9018e66a6"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:7e6c303b74d822e5bfa36c78f0ce303e1757345a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T09:18:35.000+01:00",
+      "title": "Lock index prefixes and correlated lookups for joined view updates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/7e6c303b74d822e5bfa36c78f0ce303e1757345a"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:59dee16b61f0a535548591730658895fabf8a698",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T06:29:42.000+01:00",
+      "title": "Share exact literal and collation checks across joined view lock plans",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/59dee16b61f0a535548591730658895fabf8a698"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:8f70c6e5e2c1f7f26e9c307e592ecf18d11fa891",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T06:24:11.000+01:00",
+      "title": "Lock both components of an outer-join view by their complete primary keys",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/8f70c6e5e2c1f7f26e9c307e592ecf18d11fa891"
+    },
     {
       "id": "commit:HelgeSverre/fsdb:5653713c27e1617f3d85526092bd0335975f5513",
       "kind": "commit",
@@ -2549,70 +2797,6 @@
       "url": "https://github.com/HelgeSverre/token/commit/96d17dbf3f15edaa593cb3840d02f6ef798ff3ae"
     },
     {
-      "id": "commit:HelgeSverre/terminal:08f938edbdf9334527a89021136b92342d1223cd",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T13:10:35.000+01:00",
-      "title": "docs: add 0.6.8 Sixel changelog",
-      "url": "https://github.com/HelgeSverre/terminal/commit/08f938edbdf9334527a89021136b92342d1223cd"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:baabcbadec9f271f278ab4d752c97ca0d44ac37b",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T11:34:36.000+01:00",
-      "title": "docs: record SIXEL conformance decisions",
-      "url": "https://github.com/HelgeSverre/terminal/commit/baabcbadec9f271f278ab4d752c97ca0d44ac37b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:d56693babba957e1d7e8570159bc55a8ebfb1bc6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T11:34:18.000+01:00",
-      "title": "fix: use sixel register 0 for opaque backgrounds",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d56693babba957e1d7e8570159bc55a8ebfb1bc6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:452d23bd4f0aaab6a1ddafef38bcf127fb2863b6",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T11:28:04.000+01:00",
-      "title": "test: cover sixel macro aspects and P2 background selector",
-      "url": "https://github.com/HelgeSverre/terminal/commit/452d23bd4f0aaab6a1ddafef38bcf127fb2863b6"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:d20bba83a54ddeea5785cb50fafa7e0c5e5fcc3d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T11:23:23.000+01:00",
-      "title": "feat: support sixel private color register mode",
-      "url": "https://github.com/HelgeSverre/terminal/commit/d20bba83a54ddeea5785cb50fafa7e0c5e5fcc3d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:0780baa6f8add619985810c394d8980ac8e883fb",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T11:19:32.000+01:00",
-      "title": "fix: cancel sixel repeat across band controls",
-      "url": "https://github.com/HelgeSverre/terminal/commit/0780baa6f8add619985810c394d8980ac8e883fb"
-    },
-    {
-      "id": "commit:HelgeSverre/files:7b8a84b29569b2447e88c250021805601d7c69ce",
-      "kind": "commit",
-      "repo": "HelgeSverre/files",
-      "at": "2026-12-02T11:15:32.000+01:00",
-      "title": "Bump version to 0.4.1",
-      "url": "https://github.com/HelgeSverre/files/commit/7b8a84b29569b2447e88c250021805601d7c69ce"
-    },
-    {
-      "id": "commit:HelgeSverre/files:c9751f73e4e2e568e6d37b4e89c631e99b39d8ba",
-      "kind": "commit",
-      "repo": "HelgeSverre/files",
-      "at": "2026-12-02T11:15:31.000+01:00",
-      "title": "Fix Windows executable markers and symlink targets",
-      "url": "https://github.com/HelgeSverre/files/commit/c9751f73e4e2e568e6d37b4e89c631e99b39d8ba"
-    },
-    {
       "id": "release:HelgeSverre/terminal:482625567",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -2691,14 +2875,6 @@
       "at": "2026-12-04T09:00:34Z",
       "title": "v1.10.3",
       "url": "https://github.com/HelgeSverre/fedit/releases/tag/v1.10.3"
-    },
-    {
-      "id": "release:HelgeSverre/files:466129357",
-      "kind": "release",
-      "repo": "HelgeSverre/files",
-      "at": "2026-12-02T10:20:38Z",
-      "title": "v0.4.1",
-      "url": "https://github.com/HelgeSverre/files/releases/tag/v0.4.1"
     }
   ]
 }
