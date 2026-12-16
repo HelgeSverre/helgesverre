@@ -1,9 +1,97 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-15T18:18:00.736Z",
-  "since": "2026-12-01T18:18:00.736Z",
+  "fetchedAt": "2026-12-16T06:18:20.269Z",
+  "since": "2026-12-02T06:18:20.269Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/fsdb:5653713c27e1617f3d85526092bd0335975f5513",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:48:07.000+01:00",
+      "title": "Document full-text planning, cutoff regressions and the dependent search gap",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5653713c27e1617f3d85526092bd0335975f5513"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:9cef5b0b65dcd9fe264f30af612794d6d9e3d46b",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:46:07.000+01:00",
+      "title": "Classify correlated full-text filters once per statement",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/9cef5b0b65dcd9fe264f30af612794d6d9e3d46b"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:af1d69cfa5092cbf3ff992fbff5e102857c782e2",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:42:57.000+01:00",
+      "title": "Match MySQL relevance at score cutoffs and nearly universal terms",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/af1d69cfa5092cbf3ff992fbff5e102857c782e2"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:fdce637bb36be933ffbeacea306cbe52c56ea040",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:38:14.000+01:00",
+      "title": "Share ordered row lookups and isolate full-text candidate planning",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/fdce637bb36be933ffbeacea306cbe52c56ea040"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:4a3f2bd112fa3c0f50d76794516052fd0be3dbb3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:34:08.000+01:00",
+      "title": "Restrict single-table full-text scoring with correlated index keys",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/4a3f2bd112fa3c0f50d76794516052fd0be3dbb3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:63f8ed3a982b69fb4c9c24de9a67ea504f3b53fa",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:31:11.000+01:00",
+      "title": "Bind MATCH before evaluating correlated count predicates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/63f8ed3a982b69fb4c9c24de9a67ea504f3b53fa"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:2942e2888668ce02a905602d69900874276920c1",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T00:27:46.000+01:00",
+      "title": "Bound full-text joins across alternative keys and reuse inner candidates",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/2942e2888668ce02a905602d69900874276920c1"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:f20e110606ce0dee076ede9c8e65e84f652bc174",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T23:53:30.000+01:00",
+      "title": "Record geographic validity regressions and three-platform MySQL results",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/f20e110606ce0dee076ede9c8e65e84f652bc174"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:426a486987e6746f0ea7a603d370cc1c055ee934",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T23:50:23.000+01:00",
+      "title": "Verify rounded exterior touches and count distinct geographic edges",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/426a486987e6746f0ea7a603d370cc1c055ee934"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:eb71ec9bc41f3283b99803696504023fda1f7c23",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T20:25:22.000+01:00",
+      "title": "Check the long arcs beside collapsed geographic edges",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/eb71ec9bc41f3283b99803696504023fda1f7c23"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:86e16739a7b0d0923cd73ec1fef9df1212dfe2c6",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-15T20:09:02.000+01:00",
+      "title": "Distinguish geographic crossings at angularly equal upper tips",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/86e16739a7b0d0923cd73ec1fef9df1212dfe2c6"
+    },
     {
       "id": "commit:HelgeSverre/fsdb:de4eb3104cbc5a0585a9c600fb207faeb4425ee3",
       "kind": "commit",
@@ -2525,134 +2613,6 @@
       "url": "https://github.com/HelgeSverre/files/commit/c9751f73e4e2e568e6d37b4e89c631e99b39d8ba"
     },
     {
-      "id": "commit:sema-lisp/zed-sema:f938f9155356cf203506e30ce125c4e7cf2f2633",
-      "kind": "commit",
-      "repo": "sema-lisp/zed-sema",
-      "at": "2026-12-02T02:25:31.000+01:00",
-      "title": "fix: remove the MCP context server and the theme file",
-      "url": "https://github.com/sema-lisp/zed-sema/commit/f938f9155356cf203506e30ce125c4e7cf2f2633"
-    },
-    {
-      "id": "pr:sema-lisp/zed-sema:5",
-      "kind": "merge",
-      "repo": "sema-lisp/zed-sema",
-      "at": "2026-12-02T01:26:18Z",
-      "title": "fix: remove the MCP context server and the theme file",
-      "url": "https://github.com/sema-lisp/zed-sema/pull/5"
-    },
-    {
-      "id": "commit:HelgeSverre/token:669ed3d5be2e8f0e2c85ec07ead9428781b76f80",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T23:57:30.000+01:00",
-      "title": "docs(website): generate the Keybindings page from keymap.yaml",
-      "url": "https://github.com/HelgeSverre/token/commit/669ed3d5be2e8f0e2c85ec07ead9428781b76f80"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:286969004d4db45e028a8e63f8c23ca09d77db4d",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-01T23:39:50.000+01:00",
-      "title": "Prepare release 0.6.7",
-      "url": "https://github.com/HelgeSverre/terminal/commit/286969004d4db45e028a8e63f8c23ca09d77db4d"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:8a71de7069a6bbd2c66f91f900329069bd223946",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-01T23:31:44.000+01:00",
-      "title": "fix: continue scrolled rows into the space below the last whole row",
-      "url": "https://github.com/HelgeSverre/terminal/commit/8a71de7069a6bbd2c66f91f900329069bd223946"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:fc2941fcc74e219159c69eda70f111e0aa8d3202",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-01T23:20:25.000+01:00",
-      "title": "fix: keep rows in place while a row-crossing scroll awaits its snapshot",
-      "url": "https://github.com/HelgeSverre/terminal/commit/fc2941fcc74e219159c69eda70f111e0aa8d3202"
-    },
-    {
-      "id": "commit:HelgeSverre/token:b2b4e9532973ea2305837cd8031c1a5c4fc15d6b",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T23:16:19.000+01:00",
-      "title": "fix: create the preview web context with the first webview",
-      "url": "https://github.com/HelgeSverre/token/commit/b2b4e9532973ea2305837cd8031c1a5c4fc15d6b"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:36182ed6470b58c47a37d58243c7e2f59f629c5a",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-01T23:15:43.000+01:00",
-      "title": "Add one-time Full Disk Access prompt and Settings entry",
-      "url": "https://github.com/HelgeSverre/terminal/commit/36182ed6470b58c47a37d58243c7e2f59f629c5a"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:ec6d99a4e414655a2f2544009f8dafdf4d8e051c",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-12-01T23:15:33.000Z",
-      "title": "Update Helge Terminal to v0.6.7",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/ec6d99a4e414655a2f2544009f8dafdf4d8e051c"
-    },
-    {
-      "id": "commit:HelgeSverre/token:f6d6b8669ff450198655c0092a31b549d56014d4",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T23:08:26.000+01:00",
-      "title": "feat: read-only and single-file windows; fix BOM handling, WebView2 profile and CSV grid memory",
-      "url": "https://github.com/HelgeSverre/token/commit/f6d6b8669ff450198655c0092a31b549d56014d4"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:6eac6dab5549e0a3a6b873daf14e980a24662174",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T22:08:55.000+01:00",
-      "title": "Clean up tinyagent-cobol: EVALUATE TRUE, debug-prompt agent, delegate quote truncation",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/6eac6dab5549e0a3a6b873daf14e980a24662174"
-    },
-    {
-      "id": "commit:HelgeSverre/converse-teams:2254a9a045142eb8bb8b02559df8e0f2b708c9d6",
-      "kind": "commit",
-      "repo": "HelgeSverre/converse-teams",
-      "at": "2026-12-01T22:06:08.000+01:00",
-      "title": "Add images, user and channel lookup, and Graph history",
-      "url": "https://github.com/HelgeSverre/converse-teams/commit/2254a9a045142eb8bb8b02559df8e0f2b708c9d6"
-    },
-    {
-      "id": "commit:HelgeSverre/converse-teams:738a42cff72b1b9ef9a0a06d3b19f10981993425",
-      "kind": "commit",
-      "repo": "HelgeSverre/converse-teams",
-      "at": "2026-12-01T20:07:49.000+01:00",
-      "title": "Add Microsoft Teams driver for Laravel Converse",
-      "url": "https://github.com/HelgeSverre/converse-teams/commit/738a42cff72b1b9ef9a0a06d3b19f10981993425"
-    },
-    {
-      "id": "commit:HelgeSverre/token:7d60b783a87bb292d0e079d7cd0c458e8796a377",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T20:05:38.000+01:00",
-      "title": "refactor!: remove the native UI gallery and the controls only it used",
-      "url": "https://github.com/HelgeSverre/token/commit/7d60b783a87bb292d0e079d7cd0c458e8796a377"
-    },
-    {
-      "id": "commit:HelgeSverre/token:0ec24b5eb83f44dda509512a68429383fcdd1e1f",
-      "kind": "commit",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T19:49:05.000+01:00",
-      "title": "fix(ci): build Apple Silicon release artifacts on macos-latest",
-      "url": "https://github.com/HelgeSverre/token/commit/0ec24b5eb83f44dda509512a68429383fcdd1e1f"
-    },
-    {
-      "id": "commit:HelgeSverre/tinyagents:c765156120322ae955ec2ebb76ffe65065ce17cc",
-      "kind": "commit",
-      "repo": "HelgeSverre/tinyagents",
-      "at": "2026-12-01T19:32:47.000+01:00",
-      "title": "Add COBOL track (tinyagent-cobol, steps 1-8)",
-      "url": "https://github.com/HelgeSverre/tinyagents/commit/c765156120322ae955ec2ebb76ffe65065ce17cc"
-    },
-    {
       "id": "release:HelgeSverre/terminal:482625567",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -2693,14 +2653,6 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.8"
     },
     {
-      "id": "release:HelgeSverre/terminal:465591426",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-01T23:15:31Z",
-      "title": "v0.6.7",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.7"
-    },
-    {
       "id": "release:HelgeSverre/extractor:483167795",
       "kind": "release",
       "repo": "HelgeSverre/extractor",
@@ -2739,22 +2691,6 @@
       "at": "2026-12-04T09:00:34Z",
       "title": "v1.10.3",
       "url": "https://github.com/HelgeSverre/fedit/releases/tag/v1.10.3"
-    },
-    {
-      "id": "release:HelgeSverre/token:465552183",
-      "kind": "release",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T22:39:54Z",
-      "title": "v0.7.1",
-      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.1"
-    },
-    {
-      "id": "release:HelgeSverre/token:465293315",
-      "kind": "release",
-      "repo": "HelgeSverre/token",
-      "at": "2026-12-01T19:14:34Z",
-      "title": "v0.7.0",
-      "url": "https://github.com/HelgeSverre/token/releases/tag/v0.7.0"
     },
     {
       "id": "release:HelgeSverre/files:466129357",
