@@ -1,9 +1,785 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-16T18:12:49.460Z",
-  "since": "2026-12-02T18:12:49.460Z",
+  "fetchedAt": "2026-12-17T00:26:45.641Z",
+  "since": "2026-12-03T00:26:45.641Z",
   "partial": false,
   "events": [
+    {
+      "id": "commit:HelgeSverre/fsdb:cdb9038e704e784e44e334318f3042349281f75d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:57:17.000+01:00",
+      "title": "Record independent review rounds and full regression results for covering scans",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/cdb9038e704e784e44e334318f3042349281f75d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:c5b7706c7a4b52ae0a23575243860f2bc0341a34",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:49:56.000+01:00",
+      "title": "Distinguish insertion destinations from existing index entries in the review",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/c5b7706c7a4b52ae0a23575243860f2bc0341a34"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:0172fc282b09aa3021b9ca575083ca095be316e7",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:48:33.000+01:00",
+      "title": "Document scan ownership, timeout semantics and correlated read-view checks",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/0172fc282b09aa3021b9ca575083ca095be316e7"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:652ab4c66f48a5d44fb9b549889032b49716c764",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:45:56.000+01:00",
+      "title": "Record scalar read-view regression and covering scan timeout behavior",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/652ab4c66f48a5d44fb9b549889032b49716c764"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:ed030fcd7f51da6962803b09417e1262331e093d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:45:26.000+01:00",
+      "title": "Check secondary record ownership across scan timeout and rollback",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/ed030fcd7f51da6962803b09417e1262331e093d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:364f273a1e6db8ce832c65a14b0a3a3ac3e4a56d",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:45:15.000+01:00",
+      "title": "Count correlated columns in every clause when checking read-view index coverage",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/364f273a1e6db8ce832c65a14b0a3a3ac3e4a56d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:e5c535df70331ec37daf7a130780c5215feefd9e",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:36:28.000+01:00",
+      "title": "Map covering scan, snapshot and replacement transitions to their regression checks",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/e5c535df70331ec37daf7a130780c5215feefd9e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:d5e33304bbc2bc7cae10f2899d984b8dcef6e9da",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:35:28.000+01:00",
+      "title": "Integrate method-aware requests with the DOM bindings",
+      "url": "https://github.com/HelgeSverre/browser/commit/d5e33304bbc2bc7cae10f2899d984b8dcef6e9da"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:d97e723ff2f35b2a010e88c58787b10ee074aa66",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:34:10.000+01:00",
+      "title": "Document covering reads, plan fields, and the remaining optimizer differences",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/d97e723ff2f35b2a010e88c58787b10ee074aa66"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:7fbf81e31a7584928d3f4cd76c2063d45f27a8f8",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:31:23.000+01:00",
+      "title": "Assert covering key details on composite lookups and folded range bounds",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/7fbf81e31a7584928d3f4cd76c2063d45f27a8f8"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9906bb6cc307bb52da2ff8c752513374dd342f17",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:29:50.000+01:00",
+      "title": "Exercise the DOM bindings with the updated layout engine",
+      "url": "https://github.com/HelgeSverre/browser/commit/9906bb6cc307bb52da2ff8c752513374dd342f17"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f208625a92c51c7aa07bca30de8e401cd6debb02",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:29:50.000+01:00",
+      "title": "Expose the namespace-aware qualified tag name on Element (#402)",
+      "url": "https://github.com/HelgeSverre/browser/commit/f208625a92c51c7aa07bca30de8e401cd6debb02"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:56947949c3437a5b16dc79bd82e84c3b7c5beec7",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:29:39.000+01:00",
+      "title": "Verify inspector metadata with the integrated rendering changes",
+      "url": "https://github.com/HelgeSverre/browser/commit/56947949c3437a5b16dc79bd82e84c3b7c5beec7"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:eb75632ddea5d6b86f32869b4042099cea19c6a5",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:26:52.000+01:00",
+      "title": "Validate the chosen covering key against the transaction read view",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/eb75632ddea5d6b86f32869b4042099cea19c6a5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:97668eab30e39e338499bc38abffff6aa37a981e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:25:56.000+01:00",
+      "title": "Integrate main into the DOM bindings branch",
+      "url": "https://github.com/HelgeSverre/browser/commit/97668eab30e39e338499bc38abffff6aa37a981e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:979c03b7bb5e1062b87b90904676fa0853b66870",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:24:06.000+01:00",
+      "title": "Integrate current main for request metadata checks",
+      "url": "https://github.com/HelgeSverre/browser/commit/979c03b7bb5e1062b87b90904676fa0853b66870"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:aef2a74c36afc31e13dc147fe5d5dbf0b7ec4b6d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:23:56.000+01:00",
+      "title": "Bring the project license and contribution policy into the rendering branch",
+      "url": "https://github.com/HelgeSverre/browser/commit/aef2a74c36afc31e13dc147fe5d5dbf0b7ec4b6d"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:c17e3ce636c1239f39d68542e406069989261c80",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:22:40.000+01:00",
+      "title": "Use covering scan choices in EXPLAIN and send typed plan columns",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/c17e3ce636c1239f39d68542e406069989261c80"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:5af60ffc869ab5f902d7beb978e643b82c1fe901",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:22:07.000+01:00",
+      "title": "Align text decoration metrics to glyph baselines (#399)",
+      "url": "https://github.com/HelgeSverre/browser/commit/5af60ffc869ab5f902d7beb978e643b82c1fe901"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e3600241d3f10fcb7ab7f4f600c60e119a4494c5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:20:31.000+01:00",
+      "title": "Send same-origin POST fetches and record the method on each redirect (#401)",
+      "url": "https://github.com/HelgeSverre/browser/commit/e3600241d3f10fcb7ab7f4f600c60e119a4494c5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:6c6eb0ffef997dfde64f6b009d05d9ff03c62607",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:18:49.000+01:00",
+      "title": "Integrate the tested async-loop runtime (#400)",
+      "url": "https://github.com/HelgeSverre/browser/commit/6c6eb0ffef997dfde64f6b009d05d9ff03c62607"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:a323c2a167fd680c4e511eb428c7be3a3973ea1a",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:18:39.000+01:00",
+      "title": "Resolve text decoration metrics and align strokes to painted baselines",
+      "url": "https://github.com/HelgeSverre/browser/commit/a323c2a167fd680c4e511eb428c7be3a3973ea1a"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ea825b7f533f5f1336b312e8bae28cbad9cf01c4",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:17:19.000+01:00",
+      "title": "Expose the selected HTTP response charset on recorded bodies (#401)",
+      "url": "https://github.com/HelgeSverre/browser/commit/ea825b7f533f5f1336b312e8bae28cbad9cf01c4"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:ba708c8ef6391c25c88582c926d67849c66ce932",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:16:06.000+01:00",
+      "title": "Share index coverage and gap checks and separate key encoding from lock selection",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/ba708c8ef6391c25c88582c926d67849c66ce932"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:60072b0d3eb1492181e36dcf0cba8394f5398a6e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:15:17.000+01:00",
+      "title": "Install live DOM attribute maps and views (#397)",
+      "url": "https://github.com/HelgeSverre/browser/commit/60072b0d3eb1492181e36dcf0cba8394f5398a6e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f9567e26264c9f6d8c14999567a9b93ad4610567",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:14:27.000+01:00",
+      "title": "Add the HTML metadata element interface (#398)",
+      "url": "https://github.com/HelgeSverre/browser/commit/f9567e26264c9f6d8c14999567a9b93ad4610567"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:bc2370d27af7a450ddc1f12c82e8633b0b0011da",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:14:21.000+01:00",
+      "title": "Expose live ordered attribute maps and retain detached Attr identities (#397)",
+      "url": "https://github.com/HelgeSverre/browser/commit/bc2370d27af7a450ddc1f12c82e8633b0b0011da"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:3db1bcfe5ee81de8028863017a0c3689cb4a2644",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:14:02.000+01:00",
+      "title": "Reflect HTMLMetaElement strings through live DOM attributes (#398)",
+      "url": "https://github.com/HelgeSverre/browser/commit/3db1bcfe5ee81de8028863017a0c3689cb4a2644"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:293dac4cbbfe973defc3f2dd31954345438b7f66",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-17T00:11:29.000+01:00",
+      "title": "Lock the records and insertion interval of a covering secondary scan",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/293dac4cbbfe973defc3f2dd31954345438b7f66"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:5725667e27aaaf13219c37ee9dc5fc636c435977",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T00:10:42.000+01:00",
+      "title": "Insert DOM nodes before live siblings with ordered validation and mutation records (#396)",
+      "url": "https://github.com/HelgeSverre/browser/commit/5725667e27aaaf13219c37ee9dc5fc636c435977"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e169811a0d4ff38dd0ae09ed6abad3a67adbf5df",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:59:27.000+01:00",
+      "title": "Match CSS font stretch ranges and variable width axes (#390)",
+      "url": "https://github.com/HelgeSverre/browser/commit/e169811a0d4ff38dd0ae09ed6abad3a67adbf5df"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:d3743366d9951ef67e7a348a556b412a99c4e8fe",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:58:59.000+01:00",
+      "title": "Match CSS font widths before weight and set variable axes together (#390)",
+      "url": "https://github.com/HelgeSverre/browser/commit/d3743366d9951ef67e7a348a556b412a99c4e8fe"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:1f48112216c0a2e85923f89b65285a4d5bb74333",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:56:48.000+01:00",
+      "title": "Apply CSS sampling to scaled replaced images (#389)",
+      "url": "https://github.com/HelgeSverre/browser/commit/1f48112216c0a2e85923f89b65285a4d5bb74333"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:507c77e4855f64a582aba5fdc5db94e6e2d7423c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:56:48.000+01:00",
+      "title": "Use gap-aware repeat counts and flexible track sizing (#388)",
+      "url": "https://github.com/HelgeSverre/browser/commit/507c77e4855f64a582aba5fdc5db94e6e2d7423c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:d87fd10d050d4d92ccfa8bbc70fa3430ef37ecfb",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:56:27.000+01:00",
+      "title": "Share the key lock lookup and weak-entry cleanup across storage cursors",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/d87fd10d050d4d92ccfa8bbc70fa3430ef37ecfb"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:d277f620a4b8caaf924743f797c039d5710bb44d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:54:55.000+01:00",
+      "title": "Honor image-rendering on canvas and replaced bitmaps (#389)",
+      "url": "https://github.com/HelgeSverre/browser/commit/d277f620a4b8caaf924743f797c039d5710bb44d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:0ea9d1a91dbccf1a0444dedc2af98d8b735c527f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:54:00.000+01:00",
+      "title": "Resolve grid auto-repeat tracks and fractional space",
+      "url": "https://github.com/HelgeSverre/browser/commit/0ea9d1a91dbccf1a0444dedc2af98d8b735c527f"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:420",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:41:54Z",
+      "title": "Expose live DOM attributes, metadata reflection, tagName and insertion before a child",
+      "url": "https://github.com/HelgeSverre/browser/pull/420"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:412",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:34:27Z",
+      "title": "Record request methods and response charsets and handle same-origin string POST",
+      "url": "https://github.com/HelgeSverre/browser/pull/412"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:4efc4cecabbacbc843d91f6c5bad9a77d76a1eb1",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T23:29:32.000+01:00",
+      "title": "docs: record the ucs-detect comparison against the reference terminals",
+      "url": "https://github.com/HelgeSverre/terminal/commit/4efc4cecabbacbc843d91f6c5bad9a77d76a1eb1"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:411",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:28:55Z",
+      "title": "Improve grid repetition, image sampling, variable font widths and underline metrics",
+      "url": "https://github.com/HelgeSverre/browser/pull/411"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:504f5440c7b822f6cafa722b3eb82c8ea50a1927",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:27:55.000+01:00",
+      "title": "Document shared input locks, index controls and remaining SERIALIZABLE gaps",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/504f5440c7b822f6cafa722b3eb82c8ea50a1927"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:ae91c95f820f7b4b4c55569208ede904b3a92ec3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:21:18.000+01:00",
+      "title": "Separate SELECT cursor preparation and reuse the primary planner for aggregate scans",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/ae91c95f820f7b4b4c55569208ede904b3a92ec3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:b40f588da2ec886ca69487564284102e958dbe9a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:19:03.000+01:00",
+      "title": "Protect constant scalar lookups during SELECT and EXPLAIN planning",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/b40f588da2ec886ca69487564284102e958dbe9a"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:87a6f1edd3a8c493a309b514063d791f1e8c7a2a",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:15:50.000+01:00",
+      "title": "Track executed scalar reads without pre-registering skipped assignment branches",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/87a6f1edd3a8c493a309b514063d791f1e8c7a2a"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:400",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T23:14:43Z",
+      "title": "Resume for…of bodies across await and close iterators on abrupt exits",
+      "url": "https://github.com/HelgeSverre/browser/pull/400"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:a06e2cad1c5f1f867a41fbb6084aedf967aaab5b",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:10:41.000+01:00",
+      "title": "Lock scalar and correlated read inputs when updates, triggers and SET evaluate them",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/a06e2cad1c5f1f867a41fbb6084aedf967aaab5b"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:59c7deb6f4876b084bc08266a50d4111f80a4649",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T23:09:25.000+01:00",
+      "title": "feat: compare Unicode width across terminals with ucs-detect",
+      "url": "https://github.com/HelgeSverre/terminal/commit/59c7deb6f4876b084bc08266a50d4111f80a4649"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:16ed6c70cd0cda8231342945eb5af44a13c28afe",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T23:02:32.000+01:00",
+      "title": "docs: add the benchmarks page, measured at 5c09b13 against the latest reference terminals",
+      "url": "https://github.com/HelgeSverre/terminal/commit/16ed6c70cd0cda8231342945eb5af44a13c28afe"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:5db6abf86bc8c96eeac7e01d7e442a0a70f018d0",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T23:00:54.000+01:00",
+      "title": "Lock aggregate inputs and primary index extrema through serializable reads",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5db6abf86bc8c96eeac7e01d7e442a0a70f018d0"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:391",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T22:55:26Z",
+      "title": "Support URL and iterable NodeList APIs and bound document script execution",
+      "url": "https://github.com/HelgeSverre/browser/pull/391"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:385",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T22:39:31Z",
+      "title": "Clip CSS boxes with inset shapes and paint horizontal range controls",
+      "url": "https://github.com/HelgeSverre/browser/pull/385"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:383",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T22:35:27Z",
+      "title": "Support typed view construction, DOM replacement and Canvas ImageData",
+      "url": "https://github.com/HelgeSverre/browser/pull/383"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:85081aba10a06ae08bbe2222f7b835e7f1021171",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T22:33:21.000+01:00",
+      "title": "Document SERIALIZABLE conflict timing, ordered ranges and savepoint coverage",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/85081aba10a06ae08bbe2222f7b835e7f1021171"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:df71350ae83cdf50d4bd247f342a0e587a0a2133",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:27:12.000+01:00",
+      "title": "test(codegen): add wildcard arm for refutable OR-pattern exhaustiveness",
+      "url": "https://github.com/HelgeSverre/lira/commit/df71350ae83cdf50d4bd247f342a0e587a0a2133"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:4257d7e59e280b6f9e3a4a95ceab0d69b9f1d087",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T22:26:40.000+01:00",
+      "title": "Allow disjoint SERIALIZABLE commits only for reads protected by retained locks",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/4257d7e59e280b6f9e3a4a95ceab0d69b9f1d087"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:34196ebbb6df20f3d0d561b4f9c7392e3c972f77",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T22:24:10.000+01:00",
+      "title": "Retain read gaps when rolling back to an active engine savepoint",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/34196ebbb6df20f3d0d561b4f9c7392e3c972f77"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:5c09b13484f22fbfbb4a196967a9d7e9e7162ec6",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T22:22:51.000+01:00",
+      "title": "docs: link the benchmarks page from the README and the measurements guide",
+      "url": "https://github.com/HelgeSverre/terminal/commit/5c09b13484f22fbfbb4a196967a9d7e9e7162ec6"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:371",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T22:22:45Z",
+      "title": "Paint native and CSS text highlights during selection",
+      "url": "https://github.com/HelgeSverre/browser/pull/371"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:d3e4e9e45e8e0160668aa3cb6831deeb212a822b",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-16T22:22:44.000+01:00",
+      "title": "bench: add `just benchmarks`, which measures against the latest reference terminals and writes docs/benchmarks.md",
+      "url": "https://github.com/HelgeSverre/terminal/commit/d3e4e9e45e8e0160668aa3cb6831deeb212a822b"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:7e47f1d802763a28328a1c8c37ae60ac513f4eeb",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:22:41.000+01:00",
+      "title": "feat(vm,playground): add VM sandboxing, cancellable timeouts, preemption, and split vm.rs",
+      "url": "https://github.com/HelgeSverre/lira/commit/7e47f1d802763a28328a1c8c37ae60ac513f4eeb"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:0e5b037f7ac765bd40bdba91f5ddd0db7845f3f3",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:21:59.000+01:00",
+      "title": "refactor(codegen): split lower.rs into submodules and unify runtime/JIT symbol tables",
+      "url": "https://github.com/HelgeSverre/lira/commit/0e5b037f7ac765bd40bdba91f5ddd0db7845f3f3"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:5b6c7162d2dc4be9cd9021a5c6a43e55e58d1c5d",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:20:56.000+01:00",
+      "title": "refactor(lsp): add shared AST visitor and reuse cached analysis across handlers",
+      "url": "https://github.com/HelgeSverre/lira/commit/5b6c7162d2dc4be9cd9021a5c6a43e55e58d1c5d"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:de97b23a56da32a0c0bdd62764cbb1c321ae0fcd",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:19:12.000+01:00",
+      "title": "refactor(lirac): split checker/codegen modules, tighten exhaustiveness, and fix imports",
+      "url": "https://github.com/HelgeSverre/lira/commit/de97b23a56da32a0c0bdd62764cbb1c321ae0fcd"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:9dc45403dffa69909d621b82c0f2e0d4df3e5337",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T22:17:39.000+01:00",
+      "title": "Lock ordered primary ranges through the final cursor probe without LIMIT",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/9dc45403dffa69909d621b82c0f2e0d4df3e5337"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:369",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T22:15:55Z",
+      "title": "Connect structured console entries, document prompt evaluation and request inspection",
+      "url": "https://github.com/HelgeSverre/browser/pull/369"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:05c0bf835acfa9519fa747fc133662c1f5daa183",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:07:10.000+01:00",
+      "title": "test(codegen): use well-typed generic fn in uninferrable-type diagnostic test",
+      "url": "https://github.com/HelgeSverre/lira/commit/05c0bf835acfa9519fa747fc133662c1f5daa183"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:362",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T22:04:00Z",
+      "title": "Integrate document events, frame loading, interaction and the console feed",
+      "url": "https://github.com/HelgeSverre/browser/pull/362"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:ad891c5c202880176c7ca0f26c049721f1feedb6",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T22:01:38.000+01:00",
+      "title": "fix(codegen): fix alignment UB, alias layouts, try/unsigned lowering, and native ABI",
+      "url": "https://github.com/HelgeSverre/lira/commit/ad891c5c202880176c7ca0f26c049721f1feedb6"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:ed80e68744e1fdde60b322cc70f2b4f9263ae08d",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T21:59:28.000+01:00",
+      "title": "fix(lirac): fix circular imports, jump overflow, and type-checker soundness bugs",
+      "url": "https://github.com/HelgeSverre/lira/commit/ed80e68744e1fdde60b322cc70f2b4f9263ae08d"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:7b0a1e70ddfb63688a7a4fec906a1c0b61bc42fc",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T21:58:15.000+01:00",
+      "title": "fix(liravm): fix scheduler deadlocks, env UB, div overflow, and runtime panics",
+      "url": "https://github.com/HelgeSverre/lira/commit/7b0a1e70ddfb63688a7a4fec906a1c0b61bc42fc"
+    },
+    {
+      "id": "commit:HelgeSverre/lira:9741039a24c376b32cdd99f33c30022b4680e503",
+      "kind": "commit",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T21:57:45.000+01:00",
+      "title": "fix(tooling): fix LSP UTF-8 panics, playground DoS/deadlock, and CLI/doc bugs",
+      "url": "https://github.com/HelgeSverre/lira/commit/9741039a24c376b32cdd99f33c30022b4680e503"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:354",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T21:49:02Z",
+      "title": "Run WebAssembly and synchronous generators in script realms and enable worker fetch",
+      "url": "https://github.com/HelgeSverre/browser/pull/354"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:3c24d7d1479fdb37ff0cbc67a87edd6195b00fd3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:44:45.000+01:00",
+      "title": "Document joined view waits and the remaining serializable commit conflicts",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/3c24d7d1479fdb37ff0cbc67a87edd6195b00fd3"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:bbb5e1a346aca2e471a3a987ce5d5a4f84437b47",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:36:05.000+01:00",
+      "title": "Explain the ownership of secondary view lookups and their lock checks",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/bbb5e1a346aca2e471a3a987ce5d5a4f84437b47"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:a75c9f3637abbe41b11130a708274164453cce4c",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:34:43.000+01:00",
+      "title": "Name joined key roles and share secondary access ranking and cursor setup",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/a75c9f3637abbe41b11130a708274164453cce4c"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:5d044aa29a731c574fedd1e494f89b3b3886d5eb",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:31:13.000+01:00",
+      "title": "Check wait ownership with a single composite secondary index too",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/5d044aa29a731c574fedd1e494f89b3b3886d5eb"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:3b76f62ff82e3a566af119c1b339ca6a0c9661b5",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:29:29.000+01:00",
+      "title": "Record the joined view lock transitions and outstanding commit conflicts",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/3b76f62ff82e3a566af119c1b339ca6a0c9661b5"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:7f5ae77683a13212a793aed279468e4476c1b3e2",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:27:56.000+01:00",
+      "title": "Cover competing indexes, duplicate rows and retained secondary gaps",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/7f5ae77683a13212a793aed279468e4476c1b3e2"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:1ac59b05ca3c68fd9b65f3b6e3a2b3ed5c34b4fb",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:25:32.000+01:00",
+      "title": "Wait on secondary keys of tables joined to an updatable view",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/1ac59b05ca3c68fd9b65f3b6e3a2b3ed5c34b4fb"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:2a1af37512b69eeda861c26b59745b90d221f598",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:22:28.000+01:00",
+      "title": "Resolve joined view drivers by secondary key and refresh their partner bindings",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/2a1af37512b69eeda861c26b59745b90d221f598"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:0313ec71574aa0aa5772e79577255f9318cd0fc5",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T21:17:15.000+01:00",
+      "title": "Wait for secondary key lookups on the optional side of a joined view update",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/0313ec71574aa0aa5772e79577255f9318cd0fc5"
+    },
+    {
+      "id": "pr:HelgeSverre/lira:2",
+      "kind": "merge",
+      "repo": "HelgeSverre/lira",
+      "at": "2026-12-16T21:07:14Z",
+      "title": "feat(codegen): native compilation backend built on Cranelift",
+      "url": "https://github.com/HelgeSverre/lira/pull/2"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:51b775bfb3c4750bb602c45e49b2d00efd12f9ba",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "fix(repl): show resolved config model in plain welcome banner",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/51b775bfb3c4750bb602c45e49b2d00efd12f9ba"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:6027924a13e61f95fc07eb6f6f73b667fb00ae83",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "feat(tui): dim backdrop rows around centered overlays",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/6027924a13e61f95fc07eb6f6f73b667fb00ae83"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:3a0298b924efc47b8f16c9ce8c931b415c2dc8ad",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "style: format codebase with sema fmt",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/3a0298b924efc47b8f16c9ce8c931b415c2dc8ad"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:613e5c9d976fd5223e2595802a2545583c6fa69e",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "refactor(acp): simplify per-call tool state, cells and proc teardown",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/613e5c9d976fd5223e2595802a2545583c6fa69e"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:d026a24b5ace865978befefc96c116e1c0532729",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "fix(acp): handle SIGINT cleanly without hitting HostStop runtime panic",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/d026a24b5ace865978befefc96c116e1c0532729"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:90fac50355ba0c723420caf4e7f555b82a8a6a83",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "refactor(acp): fix pre-approval tool errors, wide-char wrap and dedupe helpers",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/90fac50355ba0c723420caf4e7f555b82a8a6a83"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:76d94fd680af6e495ec545cd3b3c955ae332ea7a",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "docs(acp): document editor setup, approval policy and verification",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/76d94fd680af6e495ec545cd3b3c955ae332ea7a"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:d39c8644e666a9b7bcc18feaf565df364bf36e13",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "feat(acp): serve ACP v1 sessions over stdio",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/d39c8644e666a9b7bcc18feaf565df364bf36e13"
+    },
+    {
+      "id": "commit:sema-lisp/sema-coder:2572496ca72891f83fb5048500b5e9ed911c2b10",
+      "kind": "commit",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T20:51:54.000+01:00",
+      "title": "feat(agent): share streaming turns and add local tool approval",
+      "url": "https://github.com/sema-lisp/sema-coder/commit/2572496ca72891f83fb5048500b5e9ed911c2b10"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:fbca7c53233f7225225d63e5a460dc2beeed7f83",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T20:37:31.000+01:00",
+      "title": "Show when a correlated range skips a rounded neighbor and how to reproduce the warnings",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/fbca7c53233f7225225d63e5a460dc2beeed7f83"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:e6b3185f985812c48ea535fb66768c6b2d054f36",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T20:32:22.000+01:00",
+      "title": "Separate quoted numeric conversions and index cuts from statement execution",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/e6b3185f985812c48ea535fb66768c6b2d054f36"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:321",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T20:04:59Z",
+      "title": "Free cycles through builtin closures, bound arguments and weak collection values",
+      "url": "https://github.com/HelgeSverre/browser/pull/321"
+    },
+    {
+      "id": "pr:sema-lisp/sema-coder:13",
+      "kind": "merge",
+      "repo": "sema-lisp/sema-coder",
+      "at": "2026-12-16T19:51:55Z",
+      "title": "Add ACP v1 over stdio with session isolation and tool approval",
+      "url": "https://github.com/sema-lisp/sema-coder/pull/13"
+    },
+    {
+      "id": "commit:HelgeSverre/fsdb:b047cce91e7a17d5c2cab7d9d8cc2514c878dda3",
+      "kind": "commit",
+      "repo": "HelgeSverre/fsdb",
+      "at": "2026-12-16T16:21:28.000+01:00",
+      "title": "Keep correlated BETWEEN comparisons and stored range cuts in their MySQL domains",
+      "url": "https://github.com/HelgeSverre/fsdb/commit/b047cce91e7a17d5c2cab7d9d8cc2514c878dda3"
+    },
     {
       "id": "commit:HelgeSverre/fsdb:69b49a5e1ddce769e9675bf14314d09bffe98fe1",
       "kind": "commit",
@@ -45,6 +821,14 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/c7c496a6ffce4fa6ca958a69d12bb404d09e3d22"
     },
     {
+      "id": "pr:HelgeSverre/browser:277",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T14:34:12Z",
+      "title": "Free unreachable JavaScript reference cycles while a realm is in use",
+      "url": "https://github.com/HelgeSverre/browser/pull/277"
+    },
+    {
       "id": "commit:HelgeSverre/fsdb:f6be29953935f34bb9b8bed59ca696ce13eba133",
       "kind": "commit",
       "repo": "HelgeSverre/fsdb",
@@ -77,6 +861,22 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/6a252cf37cb097cdd172a98b2920a2b14a287431"
     },
     {
+      "id": "pr:HelgeSverre/browser:236",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T13:49:46Z",
+      "title": "Parse SpecGen and Snapshot options with Commands",
+      "url": "https://github.com/HelgeSverre/browser/pull/236"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:231",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T13:43:53Z",
+      "title": "Sign and notarize releases with one script, locally and in CI",
+      "url": "https://github.com/HelgeSverre/browser/pull/231"
+    },
+    {
       "id": "commit:HelgeSverre/fsdb:02406adf6e6e2938a9ee968d6d201696805c537c",
       "kind": "commit",
       "repo": "HelgeSverre/fsdb",
@@ -99,6 +899,14 @@
       "at": "2026-12-16T13:16:08.000+01:00",
       "title": "Use directed path winding for geographic point and line predicates",
       "url": "https://github.com/HelgeSverre/fsdb/commit/adfbff331394f55aa371fba2c6f95758e3f47e61"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:225",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T13:14:47Z",
+      "title": "Capture full-page screenshots from Snapshot",
+      "url": "https://github.com/HelgeSverre/browser/pull/225"
     },
     {
       "id": "commit:HelgeSverre/fsdb:fd43a1700c8cbf5942d9549df11266ead97ace80",
@@ -349,6 +1157,14 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/64c9959ad8ff0579306df27a3cfb635e08490006"
     },
     {
+      "id": "pr:HelgeSverre/browser:143",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T09:34:32Z",
+      "title": "Implement Proxy, complete Reflect and test their interaction with the JS shell",
+      "url": "https://github.com/HelgeSverre/browser/pull/143"
+    },
+    {
       "id": "commit:HelgeSverre/fsdb:141cc59f8a3e389bce516e01af2b402b025289b9",
       "kind": "commit",
       "repo": "HelgeSverre/fsdb",
@@ -373,6 +1189,14 @@
       "url": "https://github.com/HelgeSverre/fsdb/commit/7e6c303b74d822e5bfa36c78f0ce303e1757345a"
     },
     {
+      "id": "pr:HelgeSverre/browser:115",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T06:45:26Z",
+      "title": "Complete the Array and Object built-ins",
+      "url": "https://github.com/HelgeSverre/browser/pull/115"
+    },
+    {
       "id": "commit:HelgeSverre/fsdb:59dee16b61f0a535548591730658895fabf8a698",
       "kind": "commit",
       "repo": "HelgeSverre/fsdb",
@@ -387,6 +1211,54 @@
       "at": "2026-12-16T06:24:11.000+01:00",
       "title": "Lock both components of an outer-join view by their complete primary keys",
       "url": "https://github.com/HelgeSverre/fsdb/commit/8f70c6e5e2c1f7f26e9c307e592ecf18d11fa891"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:106",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T06:18:05Z",
+      "title": "Implement RegExp with a bounded backtracking matcher",
+      "url": "https://github.com/HelgeSverre/browser/pull/106"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:99",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T05:33:32Z",
+      "title": "Schedule Promise reactions and host microtasks in one bounded JavaScript queue",
+      "url": "https://github.com/HelgeSverre/browser/pull/99"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:96",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T05:33:25Z",
+      "title": "Deliver document lifecycle events to a persistent script realm",
+      "url": "https://github.com/HelgeSverre/browser/pull/96"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:90",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T05:33:14Z",
+      "title": "Expose realm-owned JavaScript callbacks with bounded execution and teardown",
+      "url": "https://github.com/HelgeSverre/browser/pull/90"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:69",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T05:33:05Z",
+      "title": "Pin Unicode 17 identifier properties for reproducible Test262 results",
+      "url": "https://github.com/HelgeSverre/browser/pull/69"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:45",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-16T05:32:55Z",
+      "title": "Run a pinned Test262 corpus through a metadata-aware harness and rebuild the interpreter",
+      "url": "https://github.com/HelgeSverre/browser/pull/45"
     },
     {
       "id": "commit:HelgeSverre/fsdb:5653713c27e1617f3d85526092bd0335975f5513",
@@ -723,6 +1595,14 @@
       "at": "2026-12-15T14:23:53.000+01:00",
       "title": "Measure full-text scoring through selective outer joins",
       "url": "https://github.com/HelgeSverre/fsdb/commit/b350a11ed3ecd860e4cd18a63a2b6b3fba2c5d69"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:24",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-15T14:18:06Z",
+      "title": "Pin deterministic crescat.io desktop and mobile comparison fixture",
+      "url": "https://github.com/HelgeSverre/browser/pull/24"
     },
     {
       "id": "commit:HelgeSverre/fsdb:8f0aa36285b87cf26821a0d6ef0d3fbab4e17e1d",
@@ -2877,38 +3757,6 @@
       "url": "https://github.com/HelgeSverre/fence/commit/ca61c2e2047ca88931893b380e7d52461015a8e5"
     },
     {
-      "id": "commit:HelgeSverre/terminal:5db8acb81fc7fb84b0f8f1c57ec39b76f3ec6656",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T23:34:55.000+01:00",
-      "title": "Keep sessions after explicitly quitting the app",
-      "url": "https://github.com/HelgeSverre/terminal/commit/5db8acb81fc7fb84b0f8f1c57ec39b76f3ec6656"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:54a427b8ae9d8dbab4efd4317606b80ec50a2c9a",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T22:13:21.000+01:00",
-      "title": "Scope Command-Q confirmation to the active window",
-      "url": "https://github.com/HelgeSverre/terminal/commit/54a427b8ae9d8dbab4efd4317606b80ec50a2c9a"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:ce5c7510a824e5ea2d7b24dd04a3a9c0d0cecdf2",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T21:50:27.000+01:00",
-      "title": "Prepare release 0.6.8",
-      "url": "https://github.com/HelgeSverre/terminal/commit/ce5c7510a824e5ea2d7b24dd04a3a9c0d0cecdf2"
-    },
-    {
-      "id": "commit:HelgeSverre/homebrew-tap:68bbcab7e2dd05980597ccac367ad91401a6cd4a",
-      "kind": "commit",
-      "repo": "HelgeSverre/homebrew-tap",
-      "at": "2026-12-02T21:02:30.000Z",
-      "title": "Update Helge Terminal to v0.6.8",
-      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/68bbcab7e2dd05980597ccac367ad91401a6cd4a"
-    },
-    {
       "id": "release:HelgeSverre/terminal:482625567",
       "kind": "release",
       "repo": "HelgeSverre/terminal",
@@ -2939,14 +3787,6 @@
       "at": "2026-12-08T14:39:51Z",
       "title": "v0.6.9",
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.9"
-    },
-    {
-      "id": "release:HelgeSverre/terminal:466888085",
-      "kind": "release",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-02T21:02:28Z",
-      "title": "v0.6.8",
-      "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.6.8"
     },
     {
       "id": "release:HelgeSverre/extractor:483167795",
