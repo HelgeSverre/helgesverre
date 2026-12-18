@@ -1,9 +1,1169 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-18T00:27:46.957Z",
-  "since": "2026-12-04T00:27:46.957Z",
+  "fetchedAt": "2026-12-18T12:15:53.129Z",
+  "since": "2026-12-04T12:15:53.129Z",
   "partial": true,
   "events": [
+    {
+      "id": "commit:HelgeSverre/browser:edaf438ff0da9dbaeaf26488b8f25f9665f743d1",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:59:50.000+01:00",
+      "title": "Resolve automatic flex static positions on each unconstrained axis (#951)",
+      "url": "https://github.com/HelgeSverre/browser/commit/edaf438ff0da9dbaeaf26488b8f25f9665f743d1"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c12fab49f8b7cc0d057d7001eee58eec13c96785",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:50:33.000+01:00",
+      "title": "Scope session storage to a tab and notify peer storage areas",
+      "url": "https://github.com/HelgeSverre/browser/commit/c12fab49f8b7cc0d057d7001eee58eec13c96785"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8bb4e1fcddabf1db78c89364a8d0cb87ca89626a",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:46:53.000+01:00",
+      "title": "Enforce connection policy and release outgoing WebSocket queues on close (#932)",
+      "url": "https://github.com/HelgeSverre/browser/commit/8bb4e1fcddabf1db78c89364a8d0cb87ca89626a"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:3babd989941b53467012e172cef0a253b278a275",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:42:28.000+01:00",
+      "title": "Center button flow contents within positive free space (#948)",
+      "url": "https://github.com/HelgeSverre/browser/commit/3babd989941b53467012e172cef0a253b278a275"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:54cc97ba71cb8f505f2766268fd4714655aa5d00",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:42:28.000+01:00",
+      "title": "Apply translation-only CSS transform lists to paint and hit testing (#947)",
+      "url": "https://github.com/HelgeSverre/browser/commit/54cc97ba71cb8f505f2766268fd4714655aa5d00"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:1c45eef023332e45954a221dcf2119b159b2240c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:39:24.000+01:00",
+      "title": "Clone immutable Blob and File data into receiving realm wrappers (#915)",
+      "url": "https://github.com/HelgeSverre/browser/commit/1c45eef023332e45954a221dcf2119b159b2240c"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:28ed69078727fd58e51f90c014df435566485d5c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:39:03.000+01:00",
+      "title": "Resolve document module specifiers through ordered import maps",
+      "url": "https://github.com/HelgeSverre/browser/commit/28ed69078727fd58e51f90c014df435566485d5c"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8398ca8458a1fa86ce14ee74657404ce51ca5932",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:37:31.000+01:00",
+      "title": "Exercise structured cloning of Blob and File across worker realms",
+      "url": "https://github.com/HelgeSverre/browser/commit/8398ca8458a1fa86ce14ee74657404ce51ca5932"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:00f6fd84b8a581988cf65760f70ed450c9214275",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:36:31.000+01:00",
+      "title": "Let dedicated workers own child workers on their task queues (#941)",
+      "url": "https://github.com/HelgeSverre/browser/commit/00f6fd84b8a581988cf65760f70ed450c9214275"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:1d528511046d3e11886f7e470290d6681a1a2d8e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:29:49.000+01:00",
+      "title": "Deliver WebSocket connections and events through document and worker queues (#932)",
+      "url": "https://github.com/HelgeSverre/browser/commit/1d528511046d3e11886f7e470290d6681a1a2d8e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:6912057cd869676f6ebe46a4e86fcf8304629faa",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:29:31.000+01:00",
+      "title": "Format localized numbers using decimal precision and system locale patterns (#938)",
+      "url": "https://github.com/HelgeSverre/browser/commit/6912057cd869676f6ebe46a4e86fcf8304629faa"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:a52d4923c519392834e1568a859b2f7f254669b8",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:27:18.000+01:00",
+      "title": "Open WebSocket upgrades through the browsing session and enforce handshake policy (#932)",
+      "url": "https://github.com/HelgeSverre/browser/commit/a52d4923c519392834e1568a859b2f7f254669b8"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c590eed9e39ab78f3ff95ee42ff7e9746770bbfd",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:27:01.000+01:00",
+      "title": "Resolve inline SVG viewport lengths as presentation attributes (#937)",
+      "url": "https://github.com/HelgeSverre/browser/commit/c590eed9e39ab78f3ff95ee42ff7e9746770bbfd"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9540282a1659590704cf1bd2eed57157361d2b52",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:26:35.000+01:00",
+      "title": "Place floats against the current inline line and size to contents (#935)",
+      "url": "https://github.com/HelgeSverre/browser/commit/9540282a1659590704cf1bd2eed57157361d2b52"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f3f8b039b051b5ec13f1b7ef663b201b9bac054e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:26:00.000+01:00",
+      "title": "Resolve absolute insets against the nearest containing block (#934)",
+      "url": "https://github.com/HelgeSverre/browser/commit/f3f8b039b051b5ec13f1b7ef663b201b9bac054e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:708a0abcf2dfb85957d2743b12214f6332616f79",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:24:39.000+01:00",
+      "title": "Cap row flex auto minima at definite percentage widths (#936)",
+      "url": "https://github.com/HelgeSverre/browser/commit/708a0abcf2dfb85957d2743b12214f6332616f79"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:23afad2a5fc98768a274982f60ea0a3f99f9aeb1",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:21:28.000+01:00",
+      "title": "Restore per-entry viewport positions and align indicated fragment targets",
+      "url": "https://github.com/HelgeSverre/browser/commit/23afad2a5fc98768a274982f60ea0a3f99f9aeb1"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:cf82d775d305e416ea5feb291b65044c93fcdea2",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:20:23.000+01:00",
+      "title": "Share host event targets between ports, abort signals and file readers",
+      "url": "https://github.com/HelgeSverre/browser/commit/cf82d775d305e416ea5feb291b65044c93fcdea2"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:891b2a99a23c44d9bd442b8edb13d03fe1c44187",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:20:04.000+01:00",
+      "title": "Retain storage partition and owning console across worker initialization",
+      "url": "https://github.com/HelgeSverre/browser/commit/891b2a99a23c44d9bd442b8edb13d03fe1c44187"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:b041337469a4a612a154d96c3f455cbac7e3617d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:18:51.000+01:00",
+      "title": "Return zero CSS pixel values for initial computed padding",
+      "url": "https://github.com/HelgeSverre/browser/commit/b041337469a4a612a154d96c3f455cbac7e3617d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e49d916fb7ea0b5b3cd0818a8c92857cbfca9da8",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:12:13.000+01:00",
+      "title": "Record the Test262 results for the expanded set of typed views (#907)",
+      "url": "https://github.com/HelgeSverre/browser/commit/e49d916fb7ea0b5b3cd0818a8c92857cbfca9da8"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:35331ffef69448e736c99f0e9304a293c31f9655",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:06:49.000+01:00",
+      "title": "Settle closed byte reads and preserve tee demand across promise reentrancy (#920)",
+      "url": "https://github.com/HelgeSverre/browser/commit/35331ffef69448e736c99f0e9304a293c31f9655"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:3cc8d5a380f5ed1b8076a60c68edb14887fa37c7",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:04:54.000+01:00",
+      "title": "Normalize descending ArrayBuffer slice bounds before copying",
+      "url": "https://github.com/HelgeSverre/browser/commit/3cc8d5a380f5ed1b8076a60c68edb14887fa37c7"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:953",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:04:39Z",
+      "title": "Use flex alignment for the static position of out-of-flow children",
+      "url": "https://github.com/HelgeSverre/browser/pull/953"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c16c08933bc2dadb8ce7e57826639f9bcb2aeec5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:03:47.000+01:00",
+      "title": "Check DataView attachment after converting the byte offset",
+      "url": "https://github.com/HelgeSverre/browser/commit/c16c08933bc2dadb8ce7e57826639f9bcb2aeec5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ee79cc87d9e2857628a89140a4a0f1848d9d48d3",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:01:14.000+01:00",
+      "title": "Retain exact function source spans for Function.prototype.toString (#922)",
+      "url": "https://github.com/HelgeSverre/browser/commit/ee79cc87d9e2857628a89140a4a0f1848d9d48d3"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:5a5276ea8b5ae74138b66128aab584e8bed5ba6b",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T12:00:36.000+01:00",
+      "title": "Honor initial child submissions, initiator policy and local document isolation",
+      "url": "https://github.com/HelgeSverre/browser/commit/5a5276ea8b5ae74138b66128aab584e8bed5ba6b"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:273724c510d8a167365a426d6d4f06fbb3670838",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:59:53.000+01:00",
+      "title": "Deliver partitioned BroadcastChannel messages to live windows and workers",
+      "url": "https://github.com/HelgeSverre/browser/commit/273724c510d8a167365a426d6d4f06fbb3670838"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:d0c5bf0939d3547bc9e716e28632e219cef73b7f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:59:44.000+01:00",
+      "title": "Start dedicated workers from partitioned blob snapshots and enforce inherited policy (#918)",
+      "url": "https://github.com/HelgeSverre/browser/commit/d0c5bf0939d3547bc9e716e28632e219cef73b7f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9dff1262b18eca6204b9fff5d0739e81ea5648b2",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:59:28.000+01:00",
+      "title": "Run worker microtasks when native listeners return to an empty stack (#916)",
+      "url": "https://github.com/HelgeSverre/browser/commit/9dff1262b18eca6204b9fff5d0739e81ea5648b2"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:42e56ea6839e1925ea98aae9e2aa2a92f3ed00e5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:57:59.000+01:00",
+      "title": "Trace listener references on their reader instead of retaining them globally (#916)",
+      "url": "https://github.com/HelgeSverre/browser/commit/42e56ea6839e1925ea98aae9e2aa2a92f3ed00e5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c8f6fd86416e155d07eec9677154041c4a2854ea",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:57:57.000+01:00",
+      "title": "Tee readable streams through a shared source reader and coordinate branch cancellation (#920)",
+      "url": "https://github.com/HelgeSverre/browser/commit/c8f6fd86416e155d07eec9677154041c4a2854ea"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:950",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:57:32Z",
+      "title": "Resolve import maps, partition session storage and align translated button contents",
+      "url": "https://github.com/HelgeSverre/browser/pull/950"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f04133c6b596676438db95fc8dd0ad6beb27fe12",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:57:21.000+01:00",
+      "title": "Read Fetch bodies as realm-local Blobs with their selected MIME types (#913)",
+      "url": "https://github.com/HelgeSverre/browser/commit/f04133c6b596676438db95fc8dd0ad6beb27fe12"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:2f39e6a2cecbfa54db56f33397fa06d1548d3fc5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:57:13.000+01:00",
+      "title": "Keep opaque form initiators out of Origin and Referer headers (#898)",
+      "url": "https://github.com/HelgeSverre/browser/commit/2f39e6a2cecbfa54db56f33397fa06d1548d3fc5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:b82a219e508fd899055c958d4f9fa8aac090f42f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:56:18.000+01:00",
+      "title": "Resolve intersection observer roots and scroll margins against individual ancestor clips (#914)",
+      "url": "https://github.com/HelgeSverre/browser/commit/b82a219e508fd899055c958d4f9fa8aac090f42f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:369f6bc001475b51c58fe58c51df30158cd23298",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:56:15.000+01:00",
+      "title": "Check reader lifetime before and after event delivery (#916)",
+      "url": "https://github.com/HelgeSverre/browser/commit/369f6bc001475b51c58fe58c51df30158cd23298"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:68371310e9029f420576252786c46218bf59ca12",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:55:36.000+01:00",
+      "title": "Detach event listeners when their AbortSignal aborts (#912)",
+      "url": "https://github.com/HelgeSverre/browser/commit/68371310e9029f420576252786c46218bf59ca12"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:0e6cef2e04e7ea44e027b73af4ea8a11fccc986c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:55:22.000+01:00",
+      "title": "Read Blob snapshots through FileReader tasks and synchronous worker reads (#916)",
+      "url": "https://github.com/HelgeSverre/browser/commit/0e6cef2e04e7ea44e027b73af4ea8a11fccc986c"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:226d3d766fe712ee27cdcb6c6219608521a4ba69",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:55:18.000+01:00",
+      "title": "Exercise branching, byte isolation and ordered cancellation (#920)",
+      "url": "https://github.com/HelgeSverre/browser/commit/226d3d766fe712ee27cdcb6c6219608521a4ba69"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:fce31280639e2b647023c98904c3e80140039d86",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:53:37.000+01:00",
+      "title": "Transfer fixed ArrayBuffers after coercing and validating the new length (#917)",
+      "url": "https://github.com/HelgeSverre/browser/commit/fce31280639e2b647023c98904c3e80140039d86"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:06956bdddfc6536d4a3993844ae5967f5533d712",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:53:05.000+01:00",
+      "title": "Exercise FileReader event order, cancellation, reuse and worker reads (#916)",
+      "url": "https://github.com/HelgeSverre/browser/commit/06956bdddfc6536d4a3993844ae5967f5533d712"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:250744b3e5ac4656bfc7792f504c60a6c54059b1",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:51:35.000+01:00",
+      "title": "Implement transferable MessagePorts for windows and dedicated workers",
+      "url": "https://github.com/HelgeSverre/browser/commit/250744b3e5ac4656bfc7792f504c60a6c54059b1"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:fb3d0f8aee0e71ed1d46cbcca7cb6c231962c0ab",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:51:35.000+01:00",
+      "title": "Fill pending byte views before promise settlement and preserve automatic allocations (#909)",
+      "url": "https://github.com/HelgeSverre/browser/commit/fb3d0f8aee0e71ed1d46cbcca7cb6c231962c0ab"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f08ecc3c03360c8b7d38e234d2b55e6e20176d98",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:51:34.000+01:00",
+      "title": "Plan form navigations after script with per-frame and source policies (#899)",
+      "url": "https://github.com/HelgeSverre/browser/commit/f08ecc3c03360c8b7d38e234d2b55e6e20176d98"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ee8fcff773a1766b83a13c71a46461fe502025a4",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:50:40.000+01:00",
+      "title": "Inspect redirected worker logs before page teardown (#908)",
+      "url": "https://github.com/HelgeSverre/browser/commit/ee8fcff773a1766b83a13c71a46461fe502025a4"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:949",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:50:13Z",
+      "title": "Connect document and worker WebSockets and support nested workers and binary clones",
+      "url": "https://github.com/HelgeSverre/browser/pull/949"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8058d4142c5e4e41338b331f6542383222be7d05",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:46:35.000+01:00",
+      "title": "Transfer view ownership for readable byte streams and BYOB requests (#909)",
+      "url": "https://github.com/HelgeSverre/browser/commit/8058d4142c5e4e41338b331f6542383222be7d05"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:eb10cce690abadb9ad11cbd48ceb4ff2dd26378c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:46:13.000+01:00",
+      "title": "Preserve BigInt values in signed and unsigned 64-bit views (#907)",
+      "url": "https://github.com/HelgeSverre/browser/commit/eb10cce690abadb9ad11cbd48ceb4ff2dd26378c"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8811a6b8a13c591b389cbf23e7f828b6d8990538",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:44:16.000+01:00",
+      "title": "Support signed bytes and floating point views through shared DataView conversions (#907)",
+      "url": "https://github.com/HelgeSverre/browser/commit/8811a6b8a13c591b389cbf23e7f828b6d8990538"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c74323d09c1bde2becd00c118e00d295205a456d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:43:29.000+01:00",
+      "title": "Route dedicated worker console calls to the owning document (#908)",
+      "url": "https://github.com/HelgeSverre/browser/commit/c74323d09c1bde2becd00c118e00d295205a456d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:81486b439bd219f37d91ec3abd54b6b2f28b9a1b",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:42:45.000+01:00",
+      "title": "Exercise byte stream reads, ownership and lock transitions (#909)",
+      "url": "https://github.com/HelgeSverre/browser/commit/81486b439bd219f37d91ec3abd54b6b2f28b9a1b"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:946",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:40:38Z",
+      "title": "Resolve positioned descendants, float placement, flex sizing and SVG lengths",
+      "url": "https://github.com/HelgeSverre/browser/pull/946"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:442435a2135b9ec8f88efa8ef08b39b1930601a1",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:37:51.000+01:00",
+      "title": "Exclude blob request fragments before Foundation serializes the response URL (#900)",
+      "url": "https://github.com/HelgeSverre/browser/commit/442435a2135b9ec8f88efa8ef08b39b1930601a1"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:6f18080a027e618c16d84924050c97794b9a0e25",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:37:22.000+01:00",
+      "title": "Check detached Blob parts and inspect streamed bytes through iteration",
+      "url": "https://github.com/HelgeSverre/browser/commit/6f18080a027e618c16d84924050c97794b9a0e25"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:4a19b36fbbdb1ca0212340d98bb28a1f7bc8a5e5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:32:55.000+01:00",
+      "title": "Honor connect-src for resolved same-origin blob URLs (#900)",
+      "url": "https://github.com/HelgeSverre/browser/commit/4a19b36fbbdb1ca0212340d98bb28a1f7bc8a5e5"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:945",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:32:38Z",
+      "title": "Connect abort signals, File API reads, observer roots and worker messaging",
+      "url": "https://github.com/HelgeSverre/browser/pull/945"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:d0bfab6aaec658fe90280cb6184427cddc0a1a68",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:31:58.000+01:00",
+      "title": "Reflect form submission attributes and serialize direct submissions (#899)",
+      "url": "https://github.com/HelgeSverre/browser/commit/d0bfab6aaec658fe90280cb6184427cddc0a1a68"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:32143227b708da1f5983bac7a0918adf71bd4c6f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:31:55.000+01:00",
+      "title": "Scope blob URLs to their creator and partition and serve them through Fetch (#900)",
+      "url": "https://github.com/HelgeSverre/browser/commit/32143227b708da1f5983bac7a0918adf71bd4c6f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:87f1c85b2ba011542993655fd082e9d64b861ae1",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:30:34.000+01:00",
+      "title": "Send form POST navigations through the session redirect loop (#898)",
+      "url": "https://github.com/HelgeSverre/browser/commit/87f1c85b2ba011542993655fd082e9d64b861ae1"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:4bf760f7993bafa1b2f3e5795f5ca243e1724e8d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:29:43.000+01:00",
+      "title": "Exercise blob URL lifetime, fetch and partition boundaries (#900)",
+      "url": "https://github.com/HelgeSverre/browser/commit/4bf760f7993bafa1b2f3e5795f5ca243e1724e8d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:53149ca6e6327ec49c26ef91aa2d302eb41b9794",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:29:25.000+01:00",
+      "title": "Implement File construction and metadata atop Blob byte snapshots",
+      "url": "https://github.com/HelgeSverre/browser/commit/53149ca6e6327ec49c26ef91aa2d302eb41b9794"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ee9237845432e60f8125104fcb24ae7956929ae6",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:28:00.000+01:00",
+      "title": "Expose immutable Blob data, byte slices, readers and streams to windows and workers",
+      "url": "https://github.com/HelgeSverre/browser/commit/ee9237845432e60f8125104fcb24ae7956929ae6"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:939",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:27:48Z",
+      "title": "Honor anchor scroll offsets, repeated activation and history traversal",
+      "url": "https://github.com/HelgeSverre/browser/pull/939"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:d2405461d052a42a9163e89ef7e28b0ad01f9964",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:25:24.000+01:00",
+      "title": "Exercise File API blob creation and immutable reads in both realms",
+      "url": "https://github.com/HelgeSverre/browser/commit/d2405461d052a42a9163e89ef7e28b0ad01f9964"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9ae3bc0c5dc8146c0db2ada15d99c0a20e81b70f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:24:12.000+01:00",
+      "title": "Integrate scroll caching and the window compositor with PaintPass",
+      "url": "https://github.com/HelgeSverre/browser/commit/9ae3bc0c5dc8146c0db2ada15d99c0a20e81b70f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:73e27bc5f90c780b23c839150d68f8095f07884c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:21:05.000+01:00",
+      "title": "Present scrolling on the window compositor between document paints",
+      "url": "https://github.com/HelgeSverre/browser/commit/73e27bc5f90c780b23c839150d68f8095f07884c"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:933",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:19:37Z",
+      "title": "Support binary views, worker diagnostics and byte stream readers",
+      "url": "https://github.com/HelgeSverre/browser/pull/933"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9a0c46b2b9916b40db472d5d21433e12f60a9500",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:19:29.000+01:00",
+      "title": "Keep outer block bindings and rejection frames intact across suspension",
+      "url": "https://github.com/HelgeSverre/browser/commit/9a0c46b2b9916b40db472d5d21433e12f60a9500"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:b93102b59423b45c81af54e3b5c207052b37ce56",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:19:08.000+01:00",
+      "title": "Reject number-valued calculations in length shorthands",
+      "url": "https://github.com/HelgeSverre/browser/commit/b93102b59423b45c81af54e3b5c207052b37ce56"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:6166df3d8284f46921e3eea7cf3b6faed2afaf39",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:18:16.000+01:00",
+      "title": "Keep accessibility help when relabeling a compact filter",
+      "url": "https://github.com/HelgeSverre/browser/commit/6166df3d8284f46921e3eea7cf3b6faed2afaf39"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f9c692d9388b63560a221322af3fd3ca685b62f9",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:14:21.000+01:00",
+      "title": "Unify JS property descriptor compatibility, Evaluator/Async parity, and accessor/species helpers",
+      "url": "https://github.com/HelgeSverre/browser/commit/f9c692d9388b63560a221322af3fd3ca685b62f9"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:6b84f8947ca35d10af379c85b6c87d3ab04c3ea3",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:09:55.000+01:00",
+      "title": "Split CSSParser/Shorthands from CSS.swift and TabGroupElement from TabStripView.swift",
+      "url": "https://github.com/HelgeSverre/browser/commit/6b84f8947ca35d10af379c85b6c87d3ab04c3ea3"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:b888485d050372a72029e20b49ce107435a0c7e5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:08:19.000+01:00",
+      "title": "Deliver due animation callbacks after coalesced scrolls without starving older tasks",
+      "url": "https://github.com/HelgeSverre/browser/commit/b888485d050372a72029e20b49ce107435a0c7e5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:b6f5a20207ece9df62e21b762820f8ae98df9d90",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:06:39.000+01:00",
+      "title": "Extract PaintPass, Box visibility/color helpers, and shared Color.cgColor",
+      "url": "https://github.com/HelgeSverre/browser/commit/b6f5a20207ece9df62e21b762820f8ae98df9d90"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:924",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:05:07Z",
+      "title": "Navigate HTTP forms directly into the current document or a named iframe",
+      "url": "https://github.com/HelgeSverre/browser/pull/924"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e563251f1dcc4443400b76f635471f9a88e66c8b",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:03:47.000+01:00",
+      "title": "Scope preview scroll geometry to pointer dispatch with and without scripts",
+      "url": "https://github.com/HelgeSverre/browser/commit/e563251f1dcc4443400b76f635471f9a88e66c8b"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ade3c55db977b8bd00620ed16cd19673684cdbd9",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T11:02:26.000+01:00",
+      "title": "Make KitView/InteractiveView open, remove ThemedView, share FocusReportingField and ScrollThumb",
+      "url": "https://github.com/HelgeSverre/browser/commit/ade3c55db977b8bd00620ed16cd19673684cdbd9"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:923",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:59:53Z",
+      "title": "Deliver and transfer MessageChannel endpoints across documents and workers",
+      "url": "https://github.com/HelgeSverre/browser/pull/923"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:0a2effb306fe9505e9012c70e44231b885496007",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:56:52.000+01:00",
+      "title": "Deduplicate Web element reflection, Page task/error paths, Location, and realm bootstrap",
+      "url": "https://github.com/HelgeSverre/browser/commit/0a2effb306fe9505e9012c70e44231b885496007"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ae51989d71a84f5ced7ba143e1b11ca438c34280",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:53:27.000+01:00",
+      "title": "Run Test262 on document-sized stacks and verify outline cells",
+      "url": "https://github.com/HelgeSverre/browser/commit/ae51989d71a84f5ced7ba143e1b11ca438c34280"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:0c81ba99a44d8dcfa5c00c71b7dc9fc1a342be45",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:53:26.000+01:00",
+      "title": "Keep intrinsic distances on the layout grid at fractional scales",
+      "url": "https://github.com/HelgeSverre/browser/commit/0c81ba99a44d8dcfa5c00c71b7dc9fc1a342be45"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:4be55626a158a0ae3e168a2530e5e90ae00a9d7d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:51:01.000+01:00",
+      "title": "Consolidate CSS length parsing, shorthands, scanners, and Grid CSSLength context",
+      "url": "https://github.com/HelgeSverre/browser/commit/4be55626a158a0ae3e168a2530e5e90ae00a9d7d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8ab7e83b8973f78a6461b4db3f51829b3dddcff8",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:46:34.000+01:00",
+      "title": "Round intrinsic text and automatic table widths at the backing scale",
+      "url": "https://github.com/HelgeSverre/browser/commit/8ab7e83b8973f78a6461b4db3f51829b3dddcff8"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e9af8f2c7e02fcfbf692d26377050900ae3b9101",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:46:17.000+01:00",
+      "title": "Unify Box width limits and gap resolution across Layout, Flex, and Grid",
+      "url": "https://github.com/HelgeSverre/browser/commit/e9af8f2c7e02fcfbf692d26377050900ae3b9101"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:910",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:44:16Z",
+      "title": "Implement Blob, File and partitioned object URLs for Window and workers",
+      "url": "https://github.com/HelgeSverre/browser/pull/910"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:03ebc560169ddcc3bd328e8229d9e0e7571ed784",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:42:49.000+01:00",
+      "title": "Match Chrome process and viewport scales for high-density captures",
+      "url": "https://github.com/HelgeSverre/browser/commit/03ebc560169ddcc3bd328e8229d9e0e7571ed784"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:901",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:42:33Z",
+      "title": "Deduplicate and refactor high-churn CSS, Layout, Web, UI, and JS subsystems",
+      "url": "https://github.com/HelgeSverre/browser/pull/901"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:a49b7bef4758c7a43375576342059a563c3cd689",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:41:50.000+01:00",
+      "title": "Preserve selection, focus and table invalidation for custom attributes",
+      "url": "https://github.com/HelgeSverre/browser/commit/a49b7bef4758c7a43375576342059a563c3cd689"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:902",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:35:54Z",
+      "title": "Keep long documents scrolling during layout and script work",
+      "url": "https://github.com/HelgeSverre/browser/pull/902"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:06d6c038dcfc6ce9667d7d8d156b43703dac6be5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:28:21.000+01:00",
+      "title": "Fold offscreen bounds after positioned descendants have painted",
+      "url": "https://github.com/HelgeSverre/browser/commit/06d6c038dcfc6ce9667d7d8d156b43703dac6be5"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:313b7c64110f8d29d71eb4b54c53cde6320126c5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:16:07.000+01:00",
+      "title": "Skip style invalidation for unused custom attributes",
+      "url": "https://github.com/HelgeSverre/browser/commit/313b7c64110f8d29d71eb4b54c53cde6320126c5"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:895",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:15:55Z",
+      "title": "Match capture scale and round automatic table widths in backing pixels",
+      "url": "https://github.com/HelgeSverre/browser/pull/895"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:894",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:14:55Z",
+      "title": "Give Test262 the browser’s stack size and verify outline cells",
+      "url": "https://github.com/HelgeSverre/browser/pull/894"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ae32fe06cc43cea2e5956cad69d5d91fd80ff99e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:13:06.000+01:00",
+      "title": "Retain layout and focus geometry to skip painting offscreen subtrees",
+      "url": "https://github.com/HelgeSverre/browser/commit/ae32fe06cc43cea2e5956cad69d5d91fd80ff99e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:617b8172c49bb01e560b8fdc91ad6bcce8311df4",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:09:23.000+01:00",
+      "title": "Paint nested positioned descendants in the enclosing stacking context",
+      "url": "https://github.com/HelgeSverre/browser/commit/617b8172c49bb01e560b8fdc91ad6bcce8311df4"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c5ee89f08f7589fefb4361de3461b367679cf9e8",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:06:48.000+01:00",
+      "title": "Measure nested min-content contributions on nonwrapping lines",
+      "url": "https://github.com/HelgeSverre/browser/commit/c5ee89f08f7589fefb4361de3461b367679cf9e8"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:657b1768f0b9e33b59093571747a38a8da336203",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T10:01:56.000+01:00",
+      "title": "Refresh loaded images in the presented layout and reflow intrinsic sizes",
+      "url": "https://github.com/HelgeSverre/browser/commit/657b1768f0b9e33b59093571747a38a8da336203"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ea6700ae1ad489109ab70eebd005d5a02fb8ea32",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:54:51.000+01:00",
+      "title": "Parse CSS length expressions directly from Unicode scalars",
+      "url": "https://github.com/HelgeSverre/browser/commit/ea6700ae1ad489109ab70eebd005d5a02fb8ea32"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c33efb1ac0920fd016c5a993d0d8dc8a6017ff1d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:53:28.000+01:00",
+      "title": "Schedule a paint instead of rebuilding layout for new observers",
+      "url": "https://github.com/HelgeSverre/browser/commit/c33efb1ac0920fd016c5a993d0d8dc8a6017ff1d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:15e1b6bb55269622dfdda9b8b8b23e6da2cfa3d4",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:44:41.000+01:00",
+      "title": "Start explicit font preloads before stylesheet waits and share anonymous responses with CSS",
+      "url": "https://github.com/HelgeSverre/browser/commit/15e1b6bb55269622dfdda9b8b8b23e6da2cfa3d4"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:b8f8b6960a5592921960f97c70db68fc9ebe7c05",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:41:54.000+01:00",
+      "title": "Share ASCII punctuation checks during CSS component scans (#878)",
+      "url": "https://github.com/HelgeSverre/browser/commit/b8f8b6960a5592921960f97c70db68fc9ebe7c05"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:159db6de83f5141d5407d466bd8319ed0fc696bd",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:37:33.000+01:00",
+      "title": "Benchmark author sheet parsing with validated cascade results (#878)",
+      "url": "https://github.com/HelgeSverre/browser/commit/159db6de83f5141d5407d466bd8319ed0fc696bd"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:889",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:20:15Z",
+      "title": "Reuse styles for decoded images and request paints for new geometry observers",
+      "url": "https://github.com/HelgeSverre/browser/pull/889"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:890",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:13:23Z",
+      "title": "Paint positioned descendants in the enclosing stacking context",
+      "url": "https://github.com/HelgeSverre/browser/pull/890"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:888",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:12:44Z",
+      "title": "Respect nowrap when measuring nested shrink-to-fit content",
+      "url": "https://github.com/HelgeSverre/browser/pull/888"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:887",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:10:20Z",
+      "title": "Parse CSS lengths on demand during layout",
+      "url": "https://github.com/HelgeSverre/browser/pull/887"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:884",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T09:00:02Z",
+      "title": "Discover explicit font preloads and share compatible requests with CSS",
+      "url": "https://github.com/HelgeSverre/browser/pull/884"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:883",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T08:59:22Z",
+      "title": "Reduce character comparisons in the CSS component scanner",
+      "url": "https://github.com/HelgeSverre/browser/pull/883"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:055c3d35b95e3e34a2d6e5e34c41f9b0e5e7bb38",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T04:26:51.000+01:00",
+      "title": "Measure minimum text widths between rounded run positions",
+      "url": "https://github.com/HelgeSverre/browser/commit/055c3d35b95e3e34a2d6e5e34c41f9b0e5e7bb38"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:209c34b18ba293d39121c704e14670051181a689",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T04:22:12.000+01:00",
+      "title": "Isolate intrinsic column widths from default table cell padding",
+      "url": "https://github.com/HelgeSverre/browser/commit/209c34b18ba293d39121c704e14670051181a689"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:75e4cdce2e0907dba9c2dd8e4afbe6f4e062c984",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T04:07:46.000+01:00",
+      "title": "Keep the fixed paint plan alongside document font requests",
+      "url": "https://github.com/HelgeSverre/browser/commit/75e4cdce2e0907dba9c2dd8e4afbe6f4e062c984"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:deef86b260123de33895259a3fafc0613005a0dc",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T04:01:43.000+01:00",
+      "title": "Cap block widths at fit-content using intrinsic content sizes (#863)",
+      "url": "https://github.com/HelgeSverre/browser/commit/deef86b260123de33895259a3fafc0613005a0dc"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:301ed9b6b71e4e5fa3630a0d92ccfb98b12f0581",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T04:00:59.000+01:00",
+      "title": "Load matching web font faces on demand and reuse initial layout work",
+      "url": "https://github.com/HelgeSverre/browser/commit/301ed9b6b71e4e5fa3630a0d92ccfb98b12f0581"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e06f2ee154bd4219431f86b51452432b9541f1b0",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:59:37.000+01:00",
+      "title": "Pair fit-content and definite maximum widths in the rail atlas (#863)",
+      "url": "https://github.com/HelgeSverre/browser/commit/e06f2ee154bd4219431f86b51452432b9541f1b0"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9b34de7d1c6e11200a24433b214afbdc5f4bedec",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:58:15.000+01:00",
+      "title": "Rebalance pretty-wrapped words across paint-only inline boundaries (#861)",
+      "url": "https://github.com/HelgeSverre/browser/commit/9b34de7d1c6e11200a24433b214afbdc5f4bedec"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e7ff4978aabb2d41d6963fa4ed48966a37c2fb5f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:57:19.000+01:00",
+      "title": "Rasterize inline SVG in CSS coordinates at the backing scale",
+      "url": "https://github.com/HelgeSverre/browser/commit/e7ff4978aabb2d41d6963fa4ed48966a37c2fb5f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9b834299889fc30f59d4e0838a93e5515a7cf852",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:57:16.000+01:00",
+      "title": "Prepare uncached linked stylesheets during deferred script loading",
+      "url": "https://github.com/HelgeSverre/browser/commit/9b834299889fc30f59d4e0838a93e5515a7cf852"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:716af1f7406605bcea36e4bfa3ed28eaf595aef3",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:56:24.000+01:00",
+      "title": "Fit non-stretched grid items to their content in both row passes (#862)",
+      "url": "https://github.com/HelgeSverre/browser/commit/716af1f7406605bcea36e4bfa3ed28eaf595aef3"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:59d9eae7de9240fcbb5741eba1ee617a41ce3e7f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:55:35.000+01:00",
+      "title": "Round intrinsic table cell widths before sizing columns",
+      "url": "https://github.com/HelgeSverre/browser/commit/59d9eae7de9240fcbb5741eba1ee617a41ce3e7f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:3b130d733b70750010ab1803f4bc30f930c4577d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:45:12.000+01:00",
+      "title": "Paint nested fixed boxes in their enclosing stacking context",
+      "url": "https://github.com/HelgeSverre/browser/commit/3b130d733b70750010ab1803f4bc30f930c4577d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:a79cf01afec3ee8dcdc57372e2cad131fa140aa7",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:41:15.000+01:00",
+      "title": "Overlap static sibling module fetches within the session request limit (#858)",
+      "url": "https://github.com/HelgeSverre/browser/commit/a79cf01afec3ee8dcdc57372e2cad131fa140aa7"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:5129d2ef9c95a452feefa1c9f6f3f3bba671c43c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:41:05.000+01:00",
+      "title": "Reuse the current JavaScript token until the parser moves",
+      "url": "https://github.com/HelgeSverre/browser/commit/5129d2ef9c95a452feefa1c9f6f3f3bba671c43c"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:42f4221e8e9f25d8a36e70a7bea94436c31faf4f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:38:54.000+01:00",
+      "title": "Scan selector tokens lazily for class and attribute matching (#856)",
+      "url": "https://github.com/HelgeSverre/browser/commit/42f4221e8e9f25d8a36e70a7bea94436c31faf4f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ca66e6fb804259c36410e149cc7aa95d32201e88",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:38:00.000+01:00",
+      "title": "Reuse a set of generated CSS names for declaration validation",
+      "url": "https://github.com/HelgeSverre/browser/commit/ca66e6fb804259c36410e149cc7aa95d32201e88"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:e231c4a308b993f858131a87efd2b0ad8a449f44",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:37:10.000+01:00",
+      "title": "Exercise mixed CSS property names and escaped declaration diagnostics",
+      "url": "https://github.com/HelgeSverre/browser/commit/e231c4a308b993f858131a87efd2b0ad8a449f44"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:f71cc72082b67fb7bb57fadacf421f05569a9314",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:35:50.000+01:00",
+      "title": "Measure checked class selector hits and misses on multi-token ancestors (#856)",
+      "url": "https://github.com/HelgeSverre/browser/commit/f71cc72082b67fb7bb57fadacf421f05569a9314"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:875",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:31:51Z",
+      "title": "Apply fit-content maximum widths to ordinary block layout",
+      "url": "https://github.com/HelgeSverre/browser/pull/875"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:871",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:31:13Z",
+      "title": "Size non-stretched automatic grid items to fit their content",
+      "url": "https://github.com/HelgeSverre/browser/pull/871"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:874",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:30:34Z",
+      "title": "Preserve pretty wrapping across inline color changes",
+      "url": "https://github.com/HelgeSverre/browser/pull/874"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:870",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:29:52Z",
+      "title": "Round intrinsic text contributions before distributing table columns",
+      "url": "https://github.com/HelgeSverre/browser/pull/870"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:872",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:27:15Z",
+      "title": "Preserve the CSS viewport when drawing inline SVG at device scale",
+      "url": "https://github.com/HelgeSverre/browser/pull/872"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:868",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:24:04Z",
+      "title": "Keep nested fixed boxes above ordinary in-flow paint and pointer targets",
+      "url": "https://github.com/HelgeSverre/browser/pull/868"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:873",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:21:49Z",
+      "title": "Parse active external stylesheets while running deferred scripts",
+      "url": "https://github.com/HelgeSverre/browser/pull/873"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:867",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:21:13Z",
+      "title": "Fetch static sibling module dependencies concurrently",
+      "url": "https://github.com/HelgeSverre/browser/pull/867"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:866",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:20:37Z",
+      "title": "Reuse generated CSS names when validating declarations",
+      "url": "https://github.com/HelgeSverre/browser/pull/866"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:865",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:19:58Z",
+      "title": "Scan CSS class tokens lazily during selector matching",
+      "url": "https://github.com/HelgeSverre/browser/pull/865"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:864",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:19:23Z",
+      "title": "Reuse the parser cursor token across JavaScript grammar checks",
+      "url": "https://github.com/HelgeSverre/browser/pull/864"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:877",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T03:06:56Z",
+      "title": "Load web fonts from matching text and refresh layout on demand",
+      "url": "https://github.com/HelgeSverre/browser/pull/877"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:7a486a3ba21c5ad05fc6c89c14576b0cee7873ed",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T02:03:56.000+01:00",
+      "title": "Filter selector candidates before sorting matching rules in source order",
+      "url": "https://github.com/HelgeSverre/browser/commit/7a486a3ba21c5ad05fc6c89c14576b0cee7873ed"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:449f37d723fbd122c2695589f91e33717427defe",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T02:02:35.000+01:00",
+      "title": "Expose named shell menus, outline cells and keyboard changes to VoiceOver",
+      "url": "https://github.com/HelgeSverre/browser/commit/449f37d723fbd122c2695589f91e33717427defe"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:75662a50f14f22759bb6ab97cce3e56ed152ac65",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T01:48:08.000+01:00",
+      "title": "Resolve cascade layer order while composing cached author sheets",
+      "url": "https://github.com/HelgeSverre/browser/commit/75662a50f14f22759bb6ab97cce3e56ed152ac65"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:83f2c0bffd19a7986b45f830c89e1c1e0250a025",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T01:41:07.000+01:00",
+      "title": "Benchmark scripted navigations against fresh Chrome contexts and profile page loads",
+      "url": "https://github.com/HelgeSverre/browser/commit/83f2c0bffd19a7986b45f830c89e1c1e0250a025"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8601a1b31edd0827e5accd64fc658e3c8d22503d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T01:33:11.000+01:00",
+      "title": "Reuse JavaScript punctuator spellings and match by initial scalar",
+      "url": "https://github.com/HelgeSverre/browser/commit/8601a1b31edd0827e5accd64fc658e3c8d22503d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:8a63baf72ae81d363e1d551be6c644009c762c21",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T01:28:57.000+01:00",
+      "title": "Reuse page font variation bounds across sizes and rules",
+      "url": "https://github.com/HelgeSverre/browser/commit/8a63baf72ae81d363e1d551be6c644009c762c21"
+    },
     {
       "id": "commit:HelgeSverre/browser:a11590789000f27419c2d9f1697bc34855647237",
       "kind": "commit",
@@ -43,6 +1203,22 @@
       "at": "2026-12-18T01:04:35.000+01:00",
       "title": "Resolve fixed boxes with auto horizontal insets from the unscrolled static position",
       "url": "https://github.com/HelgeSverre/browser/commit/0a9370b1d0712872369b3f7caebc94fa6a7e8e8d"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:853",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T01:04:33Z",
+      "title": "Filter selectors before sorting matched rules for the cascade",
+      "url": "https://github.com/HelgeSverre/browser/pull/853"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:852",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T01:03:32Z",
+      "title": "Give VoiceOver named menus, bookmark outline cells and tab state changes",
+      "url": "https://github.com/HelgeSverre/browser/pull/852"
     },
     {
       "id": "commit:HelgeSverre/browser:4553b0ed5c75385acc79d57222060f19cde4f20c",
@@ -109,12 +1285,36 @@
       "url": "https://github.com/HelgeSverre/browser/commit/de2bf26373bbdcb3ad1e9057c46922b49f6b3374"
     },
     {
+      "id": "pr:HelgeSverre/browser:850",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T00:48:45Z",
+      "title": "Compose cached author sheets without parsing layered CSS twice",
+      "url": "https://github.com/HelgeSverre/browser/pull/850"
+    },
+    {
       "id": "commit:HelgeSverre/browser:3101d4a0f25d9b742e87e95fbf794e70f115863e",
       "kind": "commit",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-18T00:47:06.000+01:00",
       "title": "Remove the kit components the browser does not use",
       "url": "https://github.com/HelgeSverre/browser/commit/3101d4a0f25d9b742e87e95fbf794e70f115863e"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:849",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T00:41:38Z",
+      "title": "Measure full page navigations in Browser and a fresh Chrome profile",
+      "url": "https://github.com/HelgeSverre/browser/pull/849"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:848",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T00:38:35Z",
+      "title": "Reuse punctuator spellings and match candidates by their first scalar",
+      "url": "https://github.com/HelgeSverre/browser/pull/848"
     },
     {
       "id": "commit:HelgeSverre/browser:80bbc6ba9bdbaddd39be741a659df22cd9d7c624",
@@ -147,6 +1347,14 @@
       "at": "2026-12-18T00:35:46.000+01:00",
       "title": "Reuse the resolved declarative binding for immediate identifier reads (#807)",
       "url": "https://github.com/HelgeSverre/browser/commit/73fb01af955d585c1bfcfbe1d6005813ad9a5feb"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:847",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T00:34:21Z",
+      "title": "Reuse variation axis bounds for page fonts across point sizes",
+      "url": "https://github.com/HelgeSverre/browser/pull/847"
     },
     {
       "id": "pr:HelgeSverre/browser:846",
@@ -2485,20 +3693,20 @@
       "url": "https://github.com/HelgeSverre/browser/commit/fe2b331f8b4a258d848bca35ee26664682ae3e10"
     },
     {
-      "id": "commit:HelgeSverre/browser:84c40345812a517be3d9f405ba506c707430c590",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T13:22:40.000+01:00",
-      "title": "Install live traversal getters on DOM prototypes (#658)",
-      "url": "https://github.com/HelgeSverre/browser/commit/84c40345812a517be3d9f405ba506c707430c590"
-    },
-    {
       "id": "commit:HelgeSverre/browser:a95b7a26a2c259a0569778264f6356b12d5b9083",
       "kind": "commit",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-17T13:22:40.000+01:00",
       "title": "Combine the label interface with input and textarea value reflection (#649)",
       "url": "https://github.com/HelgeSverre/browser/commit/a95b7a26a2c259a0569778264f6356b12d5b9083"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:84c40345812a517be3d9f405ba506c707430c590",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-17T13:22:40.000+01:00",
+      "title": "Install live traversal getters on DOM prototypes (#658)",
+      "url": "https://github.com/HelgeSverre/browser/commit/84c40345812a517be3d9f405ba506c707430c590"
     },
     {
       "id": "commit:HelgeSverre/browser:794e7faa30651903dea4c61d694a83043f998d69",
@@ -6317,740 +7525,12 @@
       "url": "https://github.com/HelgeSverre/browser/commit/a71e8085e36ed65ba8701ceb8fdd253dcf65036e"
     },
     {
-      "id": "commit:HelgeSverre/browser:af02667f482d2c20ffddef5637285a7975210b8b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:28:05.000+01:00",
-      "title": "Show uncaught error names in the local Console (#449)",
-      "url": "https://github.com/HelgeSverre/browser/commit/af02667f482d2c20ffddef5637285a7975210b8b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b8cd2f58abca04da0c8be300486418ed0ece1344",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:27:47.000+01:00",
-      "title": "Stream policy-checked script responses with bounded reads and cancellation (#436)",
-      "url": "https://github.com/HelgeSverre/browser/commit/b8cd2f58abca04da0c8be300486418ed0ece1344"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a001c776da2d71679e14ea8ea2b7a7311501f8bc",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:27:41.000+01:00",
-      "title": "Retain layout after paint-only data attribute edits (#445)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a001c776da2d71679e14ea8ea2b7a7311501f8bc"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:87ff74855efa0e5ef02473c979fb952f4a38773c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:26:51.000+01:00",
-      "title": "Keep intrinsic exception names in the local console without expanding page diagnostics (#449)",
-      "url": "https://github.com/HelgeSverre/browser/commit/87ff74855efa0e5ef02473c979fb952f4a38773c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:c2def1525c1d7492e6ebd4d80532508b4a9fdafc",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:26:08.000+01:00",
-      "title": "Name the scroll bar of a page",
-      "url": "https://github.com/HelgeSverre/browser/commit/c2def1525c1d7492e6ebd4d80532508b4a9fdafc"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0f46eb64770884ae3cfdaed18ec3d0f93a63478c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:24:56.000+01:00",
-      "title": "Schedule window animation callbacks on the document clock (#444)",
-      "url": "https://github.com/HelgeSverre/browser/commit/0f46eb64770884ae3cfdaed18ec3d0f93a63478c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9d3fc22486e94cbfb73d9a526b1dea7d822c7319",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:24:14.000+01:00",
-      "title": "Schedule window animation callbacks on document rendering deadlines (#444)",
-      "url": "https://github.com/HelgeSverre/browser/commit/9d3fc22486e94cbfb73d9a526b1dea7d822c7319"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:165853b7a7a109f243be7ff42a1e0191a2b2ef4e",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:24:09.000+01:00",
-      "title": "Integrate the shell retry configuration (#441)",
-      "url": "https://github.com/HelgeSverre/browser/commit/165853b7a7a109f243be7ff42a1e0191a2b2ef4e"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2ee0771447c0859a19c626e6216f82427a3b3466",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:23:40.000+01:00",
-      "title": "Integrate platform foundations with 8873f583 (#245, #275)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2ee0771447c0859a19c626e6216f82427a3b3466"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:adc58b70b91d5a0073a9be17d45d77f7e886c355",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:23:40.000+01:00",
-      "title": "Integrate platform foundations with bd437acb (#245, #275)",
-      "url": "https://github.com/HelgeSverre/browser/commit/adc58b70b91d5a0073a9be17d45d77f7e886c355"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a7f2b177d4c9086053d60dc26ba786bc585775c5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:23:40.000+01:00",
-      "title": "Integrate platform foundations with 9084599b (#245, #275)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a7f2b177d4c9086053d60dc26ba786bc585775c5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9084599bd7a40e5c321c0cc5c4aa3bf1a2b5a2b8",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:23:03.000+01:00",
-      "title": "Validate document primitives on the measured engine changes",
-      "url": "https://github.com/HelgeSverre/browser/commit/9084599bd7a40e5c321c0cc5c4aa3bf1a2b5a2b8"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:bd437acbc5a702fc8e12dd231141930c4df740c5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:22:51.000+01:00",
-      "title": "Exercise dedicated worker messaging and lifetime with pinned upstream pages (#440)",
-      "url": "https://github.com/HelgeSverre/browser/commit/bd437acbc5a702fc8e12dd231141930c4df740c5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:dfd893d56ea39a007932d2b5f875e7845c562b34",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:22:34.000+01:00",
-      "title": "Give CI 20 minutes, and 40 on the retry",
-      "url": "https://github.com/HelgeSverre/browser/commit/dfd893d56ea39a007932d2b5f875e7845c562b34"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:63c202b3a2b922386d49f9399203b6ad8bc2219c",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T01:22:27.000+01:00",
-      "title": "Share equality binding and stored index selection before resolving probe values",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/63c202b3a2b922386d49f9399203b6ad8bc2219c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:249b2e452f0e489c8b79cbb4d808771668dd6fad",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:22:26.000+01:00",
-      "title": "Reuse Test262 harness preparation within each worker (#439)",
-      "url": "https://github.com/HelgeSverre/browser/commit/249b2e452f0e489c8b79cbb4d808771668dd6fad"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:51f2ee50079a3757c3f28548718c4df013d37874",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:22:26.000+01:00",
-      "title": "Verify the shell review on the adjusted workflow (#441)",
-      "url": "https://github.com/HelgeSverre/browser/commit/51f2ee50079a3757c3f28548718c4df013d37874"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:72aee3f01144dc50460f0e53d098b69855fe8c34",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:20:59.000+01:00",
-      "title": "Let the star's tooltip follow its label",
-      "url": "https://github.com/HelgeSverre/browser/commit/72aee3f01144dc50460f0e53d098b69855fe8c34"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b63db7eb9d3e115cae38a72804e5cbea2a63d1fe",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:20:11.000+01:00",
-      "title": "Share exact compositing on GPUs without framebuffer fetch (#442)",
-      "url": "https://github.com/HelgeSverre/browser/commit/b63db7eb9d3e115cae38a72804e5cbea2a63d1fe"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a6f7901ab6a9f42cd1ed714e86f271e052fd43e0",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:18:36.000+01:00",
-      "title": "Open a bookmark's menu without a pointer",
-      "url": "https://github.com/HelgeSverre/browser/commit/a6f7901ab6a9f42cd1ed714e86f271e052fd43e0"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:be91c193eba94786800241cee6defdb551474040",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:18:23.000+01:00",
-      "title": "Compile and instantiate WebAssembly from complete fetch responses (#435)",
-      "url": "https://github.com/HelgeSverre/browser/commit/be91c193eba94786800241cee6defdb551474040"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b727978e994d01f266bbce3d3596555bef12314f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:18:07.000+01:00",
-      "title": "Use exact Metal compositing without framebuffer fetch",
-      "url": "https://github.com/HelgeSverre/browser/commit/b727978e994d01f266bbce3d3596555bef12314f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:06f769ba0b8ccafdde9387651982116ef5eeb606",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:15:50.000+01:00",
-      "title": "Reuse safe Test262 includes within each worker (#439)",
-      "url": "https://github.com/HelgeSverre/browser/commit/06f769ba0b8ccafdde9387651982116ef5eeb606"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a2d385f01304325a2d75f4ff797f35db8f460c2e",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:15:50.000+01:00",
-      "title": "Use the isolated benchmark CLI and align CI with the shell (#438, #443)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a2d385f01304325a2d75f4ff797f35db8f460c2e"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:31c62d9be4fa0d3845506da46ac6a81ecaf6178f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:15:16.000+01:00",
-      "title": "Adopt shadow trees with hosts as they enter and leave inert templates (#427, #428)",
-      "url": "https://github.com/HelgeSverre/browser/commit/31c62d9be4fa0d3845506da46ac6a81ecaf6178f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1aae676539a6542c08f7bd8fbc2ee8b2e3e1eb4c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:14:26.000+01:00",
-      "title": "List what an array holds in the console, without its length",
-      "url": "https://github.com/HelgeSverre/browser/commit/1aae676539a6542c08f7bd8fbc2ee8b2e3e1eb4c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:fef974b5f345008d190f699de6d430086ae709ea",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:14:20.000+01:00",
-      "title": "Reuse Test262 harness preparation within each worker (#439)",
-      "url": "https://github.com/HelgeSverre/browser/commit/fef974b5f345008d190f699de6d430086ae709ea"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:3cc505a12f5919d78145c7681fbf5cd0fc135192",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:13:21.000+01:00",
-      "title": "Check generated sources and the app bundle before running Test262 (#438)",
-      "url": "https://github.com/HelgeSverre/browser/commit/3cc505a12f5919d78145c7681fbf5cd0fc135192"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d491cb7331a3d1c95ad1b48b221dc2f0f8b94c13",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:13:20.000+01:00",
-      "title": "Give CI 12 minutes, and 30 on the retry",
-      "url": "https://github.com/HelgeSverre/browser/commit/d491cb7331a3d1c95ad1b48b221dc2f0f8b94c13"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:c3faa1ade9165d8b52c6b4e1f428c3c43d31d9ed",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:13:20.000+01:00",
-      "title": "Separate benchmark argument execution from Swift Testing discovery (#443)",
-      "url": "https://github.com/HelgeSverre/browser/commit/c3faa1ade9165d8b52c6b4e1f428c3c43d31d9ed"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:35b41e6eb42f24c86734b4fa05578cd77e20f028",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:13:07.000+01:00",
-      "title": "Name the panels of a dropdown and of the prompt's completions",
-      "url": "https://github.com/HelgeSverre/browser/commit/35b41e6eb42f24c86734b4fa05578cd77e20f028"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:8873f583814e0b185b20132380a73398526c989d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:12:01.000+01:00",
-      "title": "Validate Wasm sections and complete code bodies as chunks arrive (#434)",
-      "url": "https://github.com/HelgeSverre/browser/commit/8873f583814e0b185b20132380a73398526c989d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1c38c366b839163d7449be19ed61522ac0a4350a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:11:50.000+01:00",
-      "title": "Integrate promise reactions with response consumers (#435)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1c38c366b839163d7449be19ed61522ac0a4350a"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:986203e73ce46ce7cf5da249a42226a57fea8563",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:11:11.000+01:00",
-      "title": "Verify the full feature stack with the shell’s CI budget (#441)",
-      "url": "https://github.com/HelgeSverre/browser/commit/986203e73ce46ce7cf5da249a42226a57fea8563"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:97006ba2f4b8e9102690320285dbf4899bbe114f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:10:36.000+01:00",
-      "title": "Observe host inputs through intrinsic Promise reactions (#433)",
-      "url": "https://github.com/HelgeSverre/browser/commit/97006ba2f4b8e9102690320285dbf4899bbe114f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:c35794a9b8bb6704a2f4a831025d65894093e208",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:10:25.000+01:00",
-      "title": "End the toolbar menu on a command, not on a rule",
-      "url": "https://github.com/HelgeSverre/browser/commit/c35794a9b8bb6704a2f4a831025d65894093e208"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:532ec5cd38e1ba8c75d42c957a71284d130fd1d5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:09:29.000+01:00",
-      "title": "Keep views that are not elements out of the accessibility tree",
-      "url": "https://github.com/HelgeSverre/browser/commit/532ec5cd38e1ba8c75d42c957a71284d130fd1d5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:60e621fa1db4a17d99ad5c40834fa05dfda2890d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:08:55.000+01:00",
-      "title": "Give CI 12 minutes, and 30 on the retry",
-      "url": "https://github.com/HelgeSverre/browser/commit/60e621fa1db4a17d99ad5c40834fa05dfda2890d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:498787cc29dc0b9af1bb50f474c41a9b31fb3107",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:08:39.000+01:00",
-      "title": "Parse HTML template contents into inert document fragments (#427)",
-      "url": "https://github.com/HelgeSverre/browser/commit/498787cc29dc0b9af1bb50f474c41a9b31fb3107"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:18f80a3b3aaf116b87b83b3a511f7722689aa3b5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:08:15.000+01:00",
-      "title": "Read fetch metadata and one-shot bodies from the native Response receiver (#432)",
-      "url": "https://github.com/HelgeSverre/browser/commit/18f80a3b3aaf116b87b83b3a511f7722689aa3b5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:76116e3b1a4f28f602389f1efc80490a048b2e75",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:08:00.000+01:00",
-      "title": "Link host and shadow trees with scoped traversal (#428)",
-      "url": "https://github.com/HelgeSverre/browser/commit/76116e3b1a4f28f602389f1efc80490a048b2e75"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:103a3e2556383f24aa8caf126463b5a0882e1d8f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:07:16.000+01:00",
-      "title": "Link shadow roots to their hosts and traverse composed roots (#428)",
-      "url": "https://github.com/HelgeSverre/browser/commit/103a3e2556383f24aa8caf126463b5a0882e1d8f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2e1f6757450ac2161d1753c2d543142e361f6651",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:06:34.000+01:00",
-      "title": "Verify dedicated worker progress and cancellation across owner navigation (#431)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2e1f6757450ac2161d1753c2d543142e361f6651"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:37b6fe62c08e78984a213a63c1f7958c054509f4",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:06:19.000+01:00",
-      "title": "Measure pointer updates with equivalent scripted styles (#430)",
-      "url": "https://github.com/HelgeSverre/browser/commit/37b6fe62c08e78984a213a63c1f7958c054509f4"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:20707acd6e943302c1f7330489f12ac9d65bc37d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:05:57.000+01:00",
-      "title": "Benchmark hover and script-driven layout updates (#430)",
-      "url": "https://github.com/HelgeSverre/browser/commit/20707acd6e943302c1f7330489f12ac9d65bc37d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:630781385afa7cc5d1b87e874e51846cddacb773",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:05:47.000+01:00",
-      "title": "Verify the app and generated files before the full Test262 run",
-      "url": "https://github.com/HelgeSverre/browser/commit/630781385afa7cc5d1b87e874e51846cddacb773"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9184fa9ed6c7711e6e200ee625cd89326c2f00f0",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:03:37.000+01:00",
-      "title": "Integrate feature/async-constructor with document and script primitives",
-      "url": "https://github.com/HelgeSverre/browser/commit/9184fa9ed6c7711e6e200ee625cd89326c2f00f0"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9de00a27eae4f5fe20957359292cec900e316cab",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:03:37.000+01:00",
-      "title": "Integrate feature/parent-element with document and script primitives",
-      "url": "https://github.com/HelgeSverre/browser/commit/9de00a27eae4f5fe20957359292cec900e316cab"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2a1d857f9ec2d773193a1f13226af62dc6cf4040",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T01:03:37.000+01:00",
-      "title": "Integrate feature/dom-fragment with document and script primitives",
-      "url": "https://github.com/HelgeSverre/browser/commit/2a1d857f9ec2d773193a1f13226af62dc6cf4040"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:14efca9034cf04655c8cd734560b2e395fc098f5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:58:22.000+01:00",
-      "title": "Create async functions with their intrinsic constructor and prototype (#426)",
-      "url": "https://github.com/HelgeSverre/browser/commit/14efca9034cf04655c8cd734560b2e395fc098f5"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:cdb9038e704e784e44e334318f3042349281f75d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:57:17.000+01:00",
-      "title": "Record independent review rounds and full regression results for covering scans",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/cdb9038e704e784e44e334318f3042349281f75d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f6de8db23ecf694074b9fc406183d5221aeee870",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:56:57.000+01:00",
-      "title": "Insert document fragment children atomically and expose scoped DOM queries (#424)",
-      "url": "https://github.com/HelgeSverre/browser/commit/f6de8db23ecf694074b9fc406183d5221aeee870"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:5afc9cf46699733980d86b4c8c8ea4d9e8e2f607",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:55:47.000+01:00",
-      "title": "Expose live parentElement through the Node prototype (#425)",
-      "url": "https://github.com/HelgeSverre/browser/commit/5afc9cf46699733980d86b4c8c8ea4d9e8e2f607"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f288a88999ef2f59cef34991594511c594b1f299",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:52:13.000+01:00",
-      "title": "Verify first load inspection with provisional navigation ownership",
-      "url": "https://github.com/HelgeSverre/browser/commit/f288a88999ef2f59cef34991594511c594b1f299"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6726726350b5c21d7d1d0b80cecdbcff469a9fd0",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:52:00.000+01:00",
-      "title": "Capture a fresh tab’s initial navigation with Network selected (#423)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6726726350b5c21d7d1d0b80cecdbcff469a9fd0"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:4e810137b804f18304e0042f50a42922c58297a5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:51:19.000+01:00",
-      "title": "Record the first web navigation while Network is chosen on a new tab (#423)",
-      "url": "https://github.com/HelgeSverre/browser/commit/4e810137b804f18304e0042f50a42922c58297a5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a078e264f99427abb7c8bf99cddb041dd357c751",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:50:00.000+01:00",
-      "title": "Measure the same focus traversal with its integrated ownership map (#416)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a078e264f99427abb7c8bf99cddb041dd357c751"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c5b7706c7a4b52ae0a23575243860f2bc0341a34",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:49:56.000+01:00",
-      "title": "Distinguish insertion destinations from existing index entries in the review",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c5b7706c7a4b52ae0a23575243860f2bc0341a34"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:7075f9c360690211c17fd7a4ffbc99d2269c36d2",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:49:40.000+01:00",
-      "title": "Reduce the cost of structural sibling matching (#419)",
-      "url": "https://github.com/HelgeSverre/browser/commit/7075f9c360690211c17fd7a4ffbc99d2269c36d2"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a67733aa02ee3b8b5c54ce94dc9097ea60fa054b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:49:40.000+01:00",
-      "title": "Use the existing canonical array index parser on typed arrays (#418)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a67733aa02ee3b8b5c54ce94dc9097ea60fa054b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d472f9331cc4f831cafef8a46b0e07f8e5680fb4",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:49:39.000+01:00",
-      "title": "Avoid parsing absent opacity and filter values in paint (#417)",
-      "url": "https://github.com/HelgeSverre/browser/commit/d472f9331cc4f831cafef8a46b0e07f8e5680fb4"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d5364e85b3e3bb371fb32e4fe54ee9bffc15d81b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:49:39.000+01:00",
-      "title": "Resolve document ownership once per focus traversal (#416)",
-      "url": "https://github.com/HelgeSverre/browser/commit/d5364e85b3e3bb371fb32e4fe54ee9bffc15d81b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:3de95559f88a3b2919902c7e0bf23a2def7e8b94",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:49:18.000+01:00",
-      "title": "Measure checked release workloads and compare versioned performance reports (#406)",
-      "url": "https://github.com/HelgeSverre/browser/commit/3de95559f88a3b2919902c7e0bf23a2def7e8b94"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:87d95391b31e5d52735c5c7105b06fa2a91608ad",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:48:57.000+01:00",
-      "title": "Group zoom actions once in the toolbar menu (#421)",
-      "url": "https://github.com/HelgeSverre/browser/commit/87d95391b31e5d52735c5c7105b06fa2a91608ad"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:99c73ecf5ed354f69fa8c500128e658fc8842473",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:48:42.000+01:00",
-      "title": "List toolbar zoom commands only alongside the slider (#421)",
-      "url": "https://github.com/HelgeSverre/browser/commit/99c73ecf5ed354f69fa8c500128e658fc8842473"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:0172fc282b09aa3021b9ca575083ca095be316e7",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:48:33.000+01:00",
-      "title": "Document scan ownership, timeout semantics and correlated read-view checks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/0172fc282b09aa3021b9ca575083ca095be316e7"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:652ab4c66f48a5d44fb9b549889032b49716c764",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:45:56.000+01:00",
-      "title": "Record scalar read-view regression and covering scan timeout behavior",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/652ab4c66f48a5d44fb9b549889032b49716c764"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:ed030fcd7f51da6962803b09417e1262331e093d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:45:26.000+01:00",
-      "title": "Check secondary record ownership across scan timeout and rollback",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/ed030fcd7f51da6962803b09417e1262331e093d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6e817de3b54ec69a1e1f1e1ae8e68f3f79fce7e2",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:45:20.000+01:00",
-      "title": "Combine the updated shell baseline with console draft and network ownership fixes",
-      "url": "https://github.com/HelgeSverre/browser/commit/6e817de3b54ec69a1e1f1e1ae8e68f3f79fce7e2"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:77e4191d51e355283cd50bf3868ed1df63f9df51",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:45:19.000+01:00",
-      "title": "Preserve the suspended document’s prompt until commit (#415)",
-      "url": "https://github.com/HelgeSverre/browser/commit/77e4191d51e355283cd50bf3868ed1df63f9df51"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:364f273a1e6db8ce832c65a14b0a3a3ac3e4a56d",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:45:15.000+01:00",
-      "title": "Count correlated columns in every clause when checking read-view index coverage",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/364f273a1e6db8ce832c65a14b0a3a3ac3e4a56d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:06875271d1b371d7ab1e3e778d94c2285050d908",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:45:07.000+01:00",
-      "title": "Follow the shell build with main through #412",
-      "url": "https://github.com/HelgeSverre/browser/commit/06875271d1b371d7ab1e3e778d94c2285050d908"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:8d0c67985f541ff76f318e763bdf4e3e152bf19f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:44:32.000+01:00",
-      "title": "Keep console drafts through provisional navigation and discard them on feed changes (#415)",
-      "url": "https://github.com/HelgeSverre/browser/commit/8d0c67985f541ff76f318e763bdf4e3e152bf19f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e469ed64cd2c7b6cd1822438b7508533a62a1980",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:44:24.000+01:00",
-      "title": "Use the same DOM implementation as current main in measurements",
-      "url": "https://github.com/HelgeSverre/browser/commit/e469ed64cd2c7b6cd1822438b7508533a62a1980"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:58f8052525c32a895ae338deaa4eba9f2ec6b532",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:44:14.000+01:00",
-      "title": "Keep inspector recording after a download or navigation failure (#414)",
-      "url": "https://github.com/HelgeSverre/browser/commit/58f8052525c32a895ae338deaa4eba9f2ec6b532"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:3f18404d3a0d550c2e306d862317ac0253e0f8dd",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:41:52.000+01:00",
-      "title": "Keep the active document recording until navigation commits (#414)",
-      "url": "https://github.com/HelgeSverre/browser/commit/3f18404d3a0d550c2e306d862317ac0253e0f8dd"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1336d28abf43ba6a4b8245258f4d68a7c767e366",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:41:37.000+01:00",
-      "title": "Count structural selector siblings only through the candidate (#419)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1336d28abf43ba6a4b8245258f4d68a7c767e366"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:93fe066aa884949f59b7b7511f434ea8359bb452",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:40:45.000+01:00",
-      "title": "Verify focus ownership across frame replacement (#416)",
-      "url": "https://github.com/HelgeSverre/browser/commit/93fe066aa884949f59b7b7511f434ea8359bb452"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2b34c0aca0dd9000b39bde8f65f3000755884803",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:40:32.000+01:00",
-      "title": "Skip parsing initial paint group effects (#417)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2b34c0aca0dd9000b39bde8f65f3000755884803"
-    },
-    {
       "id": "pr:HelgeSverre/browser:458",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-17T00:40:22Z",
       "title": "Allow the first hosted benchmark to run without a baseline",
       "url": "https://github.com/HelgeSverre/browser/pull/458"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:82fa9a48fc3508e450373154d0c393b538dbf0ea",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:39:30.000+01:00",
-      "title": "Reuse canonical array indexes for typed-array properties (#418)",
-      "url": "https://github.com/HelgeSverre/browser/commit/82fa9a48fc3508e450373154d0c393b538dbf0ea"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2d48b5f4e87423e0d36848289e256651a7d4bd77",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:38:33.000+01:00",
-      "title": "Collect focus target owners during document traversal (#416)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2d48b5f4e87423e0d36848289e256651a7d4bd77"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:98875b0ff7a7e3dddcbbd2d8a8e3f20cb28cefb5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:37:39.000+01:00",
-      "title": "Include the current render and network engines in the profiling baseline",
-      "url": "https://github.com/HelgeSverre/browser/commit/98875b0ff7a7e3dddcbbd2d8a8e3f20cb28cefb5"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:e5c535df70331ec37daf7a130780c5215feefd9e",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:36:28.000+01:00",
-      "title": "Map covering scan, snapshot and replacement transitions to their regression checks",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/e5c535df70331ec37daf7a130780c5215feefd9e"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2e7d9b3133784da0c2a4eb4d69a5e31f7201e4db",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:35:53.000+01:00",
-      "title": "Measure shared JavaScript workloads in a disposable Chrome profile (#413)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2e7d9b3133784da0c2a4eb4d69a5e31f7201e4db"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d5e33304bbc2bc7cae10f2899d984b8dcef6e9da",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:35:28.000+01:00",
-      "title": "Integrate method-aware requests with the DOM bindings",
-      "url": "https://github.com/HelgeSverre/browser/commit/d5e33304bbc2bc7cae10f2899d984b8dcef6e9da"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d97e723ff2f35b2a010e88c58787b10ee074aa66",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:34:10.000+01:00",
-      "title": "Document covering reads, plan fields, and the remaining optimizer differences",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d97e723ff2f35b2a010e88c58787b10ee074aa66"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d45fc606f49a958743cb7660819617be33b614e3",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:31:32.000+01:00",
-      "title": "Include the enabled Downloads button in combined toolbar traversal (#355, #308)",
-      "url": "https://github.com/HelgeSverre/browser/commit/d45fc606f49a958743cb7660819617be33b614e3"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:7fbf81e31a7584928d3f4cd76c2063d45f27a8f8",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:31:23.000+01:00",
-      "title": "Assert covering key details on composite lookups and folded range bounds",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/7fbf81e31a7584928d3f4cd76c2063d45f27a8f8"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9906bb6cc307bb52da2ff8c752513374dd342f17",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:29:50.000+01:00",
-      "title": "Exercise the DOM bindings with the updated layout engine",
-      "url": "https://github.com/HelgeSverre/browser/commit/9906bb6cc307bb52da2ff8c752513374dd342f17"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f208625a92c51c7aa07bca30de8e401cd6debb02",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:29:50.000+01:00",
-      "title": "Expose the namespace-aware qualified tag name on Element (#402)",
-      "url": "https://github.com/HelgeSverre/browser/commit/f208625a92c51c7aa07bca30de8e401cd6debb02"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:56947949c3437a5b16dc79bd82e84c3b7c5beec7",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:29:39.000+01:00",
-      "title": "Verify inspector metadata with the integrated rendering changes",
-      "url": "https://github.com/HelgeSverre/browser/commit/56947949c3437a5b16dc79bd82e84c3b7c5beec7"
     },
     {
       "id": "pr:HelgeSverre/browser:429",
@@ -7061,516 +7541,12 @@
       "url": "https://github.com/HelgeSverre/browser/pull/429"
     },
     {
-      "id": "commit:HelgeSverre/browser:9e008ff4138a14e203ad5776f304045ea7aac402",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:27:28.000+01:00",
-      "title": "Verify Network ownership, method and charset, plus group keyboard commands with shell features",
-      "url": "https://github.com/HelgeSverre/browser/commit/9e008ff4138a14e203ad5776f304045ea7aac402"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:fa6ffc2ba996f3136be3d0a2cb24b9e2b2a3c04f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:27:08.000+01:00",
-      "title": "Use the recorded charset for developer panel response previews (#403)",
-      "url": "https://github.com/HelgeSverre/browser/commit/fa6ffc2ba996f3136be3d0a2cb24b9e2b2a3c04f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ad40199a9bc2ddd89c2acb1b83b7c0ef40109418",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:27:03.000+01:00",
-      "title": "Integrate keyboard access to tab groups and toolbar controls (#355)",
-      "url": "https://github.com/HelgeSverre/browser/commit/ad40199a9bc2ddd89c2acb1b83b7c0ef40109418"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:25057539b1025395c74433b26c3590c852820485",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:26:57.000+01:00",
-      "title": "Measure parsing, JavaScript execution, cycle collection and WebAssembly (#410)",
-      "url": "https://github.com/HelgeSverre/browser/commit/25057539b1025395c74433b26c3590c852820485"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:eb75632ddea5d6b86f32869b4042099cea19c6a5",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:26:52.000+01:00",
-      "title": "Validate the chosen covering key against the transaction read view",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/eb75632ddea5d6b86f32869b4042099cea19c6a5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:51f47c1735c5ea277b3be6d49dd2082392882369",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:26:33.000+01:00",
-      "title": "Decode bounded Network response previews using the captured charset (#403)",
-      "url": "https://github.com/HelgeSverre/browser/commit/51f47c1735c5ea277b3be6d49dd2082392882369"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:22e509af24ad23d67fa4c201ea2cfc0fbc761fcf",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:26:31.000+01:00",
-      "title": "Expose selected tab group actions and toolbar keyboard navigation (#355)",
-      "url": "https://github.com/HelgeSverre/browser/commit/22e509af24ad23d67fa4c201ea2cfc0fbc761fcf"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:97668eab30e39e338499bc38abffff6aa37a981e",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:25:56.000+01:00",
-      "title": "Integrate main into the DOM bindings branch",
-      "url": "https://github.com/HelgeSverre/browser/commit/97668eab30e39e338499bc38abffff6aa37a981e"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:c33547141d0a86907dfe90b2e7e8b2a8f4d08203",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:25:55.000+01:00",
-      "title": "Benchmark scroll paint, focus ownership and offscreen rendering (#409)",
-      "url": "https://github.com/HelgeSverre/browser/commit/c33547141d0a86907dfe90b2e7e8b2a8f4d08203"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:87a2aec6ef2d20829092c97498bfdbb761c9a774",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:25:11.000+01:00",
-      "title": "Give the inspecting window ownership of Network recording (#404)",
-      "url": "https://github.com/HelgeSverre/browser/commit/87a2aec6ef2d20829092c97498bfdbb761c9a774"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:055fa942a6a0c05eaf311cd2500d659a2630a526",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:24:49.000+01:00",
-      "title": "Benchmark HTML parsing, selector matching and nested reflow (#408)",
-      "url": "https://github.com/HelgeSverre/browser/commit/055fa942a6a0c05eaf311cd2500d659a2630a526"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6750e9f47fd37ef822fca0c53381be17f62cdc6f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:24:14.000+01:00",
-      "title": "Release Network recording when a tab leaves a window (#404)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6750e9f47fd37ef822fca0c53381be17f62cdc6f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:979c03b7bb5e1062b87b90904676fa0853b66870",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:24:06.000+01:00",
-      "title": "Integrate current main for request metadata checks",
-      "url": "https://github.com/HelgeSverre/browser/commit/979c03b7bb5e1062b87b90904676fa0853b66870"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:aef2a74c36afc31e13dc147fe5d5dbf0b7ec4b6d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:23:56.000+01:00",
-      "title": "Bring the project license and contribution policy into the rendering branch",
-      "url": "https://github.com/HelgeSverre/browser/commit/aef2a74c36afc31e13dc147fe5d5dbf0b7ec4b6d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:5978734a0669ae33a8549e0149b2a46aa2eaf52d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:23:29.000+01:00",
-      "title": "Include #401 method recording for end-to-end inspector checks",
-      "url": "https://github.com/HelgeSverre/browser/commit/5978734a0669ae33a8549e0149b2a46aa2eaf52d"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:c17e3ce636c1239f39d68542e406069989261c80",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:22:40.000+01:00",
-      "title": "Use covering scan choices in EXPLAIN and send typed plan columns",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/c17e3ce636c1239f39d68542e406069989261c80"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:5af60ffc869ab5f902d7beb978e643b82c1fe901",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:22:07.000+01:00",
-      "title": "Align text decoration metrics to glyph baselines (#399)",
-      "url": "https://github.com/HelgeSverre/browser/commit/5af60ffc869ab5f902d7beb978e643b82c1fe901"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e3600241d3f10fcb7ab7f4f600c60e119a4494c5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:20:31.000+01:00",
-      "title": "Send same-origin POST fetches and record the method on each redirect (#401)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e3600241d3f10fcb7ab7f4f600c60e119a4494c5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6c6eb0ffef997dfde64f6b009d05d9ff03c62607",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:18:49.000+01:00",
-      "title": "Integrate the tested async-loop runtime (#400)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6c6eb0ffef997dfde64f6b009d05d9ff03c62607"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a323c2a167fd680c4e511eb428c7be3a3973ea1a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:18:39.000+01:00",
-      "title": "Resolve text decoration metrics and align strokes to painted baselines",
-      "url": "https://github.com/HelgeSverre/browser/commit/a323c2a167fd680c4e511eb428c7be3a3973ea1a"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ea825b7f533f5f1336b312e8bae28cbad9cf01c4",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:17:19.000+01:00",
-      "title": "Expose the selected HTTP response charset on recorded bodies (#401)",
-      "url": "https://github.com/HelgeSverre/browser/commit/ea825b7f533f5f1336b312e8bae28cbad9cf01c4"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:ba708c8ef6391c25c88582c926d67849c66ce932",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:16:06.000+01:00",
-      "title": "Share index coverage and gap checks and separate key encoding from lock selection",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/ba708c8ef6391c25c88582c926d67849c66ce932"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:60072b0d3eb1492181e36dcf0cba8394f5398a6e",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:15:17.000+01:00",
-      "title": "Install live DOM attribute maps and views (#397)",
-      "url": "https://github.com/HelgeSverre/browser/commit/60072b0d3eb1492181e36dcf0cba8394f5398a6e"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f9567e26264c9f6d8c14999567a9b93ad4610567",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:14:27.000+01:00",
-      "title": "Add the HTML metadata element interface (#398)",
-      "url": "https://github.com/HelgeSverre/browser/commit/f9567e26264c9f6d8c14999567a9b93ad4610567"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:bc2370d27af7a450ddc1f12c82e8633b0b0011da",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:14:21.000+01:00",
-      "title": "Expose live ordered attribute maps and retain detached Attr identities (#397)",
-      "url": "https://github.com/HelgeSverre/browser/commit/bc2370d27af7a450ddc1f12c82e8633b0b0011da"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:3db1bcfe5ee81de8028863017a0c3689cb4a2644",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:14:02.000+01:00",
-      "title": "Reflect HTMLMetaElement strings through live DOM attributes (#398)",
-      "url": "https://github.com/HelgeSverre/browser/commit/3db1bcfe5ee81de8028863017a0c3689cb4a2644"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:eb748561a8fa8c2577e8c128a3c193c27635959c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:12:21.000+01:00",
-      "title": "Connect Network logging to the combined feature stack (#330, #353)",
-      "url": "https://github.com/HelgeSverre/browser/commit/eb748561a8fa8c2577e8c128a3c193c27635959c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e08989877bccbaae4a357241684310ef1a7e36a8",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:11:38.000+01:00",
-      "title": "Integrate the Network tool and latest main in the shell review (#353, #378)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e08989877bccbaae4a357241684310ef1a7e36a8"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:293dac4cbbfe973defc3f2dd31954345438b7f66",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-17T00:11:29.000+01:00",
-      "title": "Lock the records and insertion interval of a covering secondary scan",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/293dac4cbbfe973defc3f2dd31954345438b7f66"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:4fca17d5513398248edb74ca125f34dc2585cdd4",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:11:11.000+01:00",
-      "title": "Drop the console toolbar button from the design kit",
-      "url": "https://github.com/HelgeSverre/browser/commit/4fca17d5513398248edb74ca125f34dc2585cdd4"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:5725667e27aaaf13219c37ee9dc5fc636c435977",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:10:42.000+01:00",
-      "title": "Insert DOM nodes before live siblings with ordered validation and mutation records (#396)",
-      "url": "https://github.com/HelgeSverre/browser/commit/5725667e27aaaf13219c37ee9dc5fc636c435977"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:7939aa027ba6728e50bc9ff882b3d9477ff08945",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:07:10.000+01:00",
-      "title": "Open the console from the menus and its shortcut only",
-      "url": "https://github.com/HelgeSverre/browser/commit/7939aa027ba6728e50bc9ff882b3d9477ff08945"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:58db8d0ba2c5328bf51b39342807646869a12d03",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:06:17.000+01:00",
-      "title": "Use the same controlled wheel inputs in the combined shell test (#395)",
-      "url": "https://github.com/HelgeSverre/browser/commit/58db8d0ba2c5328bf51b39342807646869a12d03"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1394ee2952eecdda183df50b400082341e9143c8",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:05:43.000+01:00",
-      "title": "Use deterministic point and line deltas in the list scrolling check (#395)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1394ee2952eecdda183df50b400082341e9143c8"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6fcb318f77e42f03af459528b4faf7901e7feaaa",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:03:55.000+01:00",
-      "title": "Check that a replaced request feed lets go of its listener (#353)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6fcb318f77e42f03af459528b4faf7901e7feaaa"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ac2c730ad20ccf8c2f5e4710ce063b8f7781af27",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T00:00:58.000+01:00",
-      "title": "Tell the page's own host from the tab's address when its document request was not recorded (#353)",
-      "url": "https://github.com/HelgeSverre/browser/commit/ac2c730ad20ccf8c2f5e4710ce063b8f7781af27"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:27d5283f4fce6184b9d119e8578d36f2f5fe906f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:59:39.000+01:00",
-      "title": "Preserve profile changes across delayed saves and removals (#392, #393)",
-      "url": "https://github.com/HelgeSverre/browser/commit/27d5283f4fce6184b9d119e8578d36f2f5fe906f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e169811a0d4ff38dd0ae09ed6abad3a67adbf5df",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:59:27.000+01:00",
-      "title": "Match CSS font stretch ranges and variable width axes (#390)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e169811a0d4ff38dd0ae09ed6abad3a67adbf5df"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:3b3e8321c68e0c504da839450115d03fb457f915",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:59:26.000+01:00",
-      "title": "Notify the window when profile saving fails (#392)",
-      "url": "https://github.com/HelgeSverre/browser/commit/3b3e8321c68e0c504da839450115d03fb457f915"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ab549a6699d0b41a401c7f8759f5dfef524b3bd6",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:59:26.000+01:00",
-      "title": "Validate delayed folder removals at the point of deletion (#393)",
-      "url": "https://github.com/HelgeSverre/browser/commit/ab549a6699d0b41a401c7f8759f5dfef524b3bd6"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d3743366d9951ef67e7a348a556b412a99c4e8fe",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:58:59.000+01:00",
-      "title": "Match CSS font widths before weight and set variable axes together (#390)",
-      "url": "https://github.com/HelgeSverre/browser/commit/d3743366d9951ef67e7a348a556b412a99c4e8fe"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e777b724b37af06226a399e22e5b73f57d8b80ed",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:57:49.000+01:00",
-      "title": "Wire the live console into the combined shell (#330, #352)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e777b724b37af06226a399e22e5b73f57d8b80ed"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9557086fafbceac77bbb6b0c54dfbd2f52d5e9c7",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:57:47.000+01:00",
-      "title": "Revalidate bookmark folders before applying a removal confirmation (#393)",
-      "url": "https://github.com/HelgeSverre/browser/commit/9557086fafbceac77bbb6b0c54dfbd2f52d5e9c7"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ee3ba54ac72d5a4ef93d3183972866eb927ad44f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:57:45.000+01:00",
-      "title": "Report unsaved profile writes to an open browser window",
-      "url": "https://github.com/HelgeSverre/browser/commit/ee3ba54ac72d5a4ef93d3183972866eb927ad44f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:602d43a4952c3af153173aeb793795aa56233718",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:57:21.000+01:00",
-      "title": "Review the live document console with tab and profile fixes (#352, #378)",
-      "url": "https://github.com/HelgeSverre/browser/commit/602d43a4952c3af153173aeb793795aa56233718"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1f48112216c0a2e85923f89b65285a4d5bb74333",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:56:48.000+01:00",
-      "title": "Apply CSS sampling to scaled replaced images (#389)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1f48112216c0a2e85923f89b65285a4d5bb74333"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:507c77e4855f64a582aba5fdc5db94e6e2d7423c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:56:48.000+01:00",
-      "title": "Use gap-aware repeat counts and flexible track sizing (#388)",
-      "url": "https://github.com/HelgeSverre/browser/commit/507c77e4855f64a582aba5fdc5db94e6e2d7423c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:cb0d9f7bd74de1600a640efb0129db0bfff4c328",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:56:44.000+01:00",
-      "title": "Say plainly when a page has no console, once per place",
-      "url": "https://github.com/HelgeSverre/browser/commit/cb0d9f7bd74de1600a640efb0129db0bfff4c328"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f04b0c336683f743b643412dc0382fb8ce50b1f4",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:56:37.000+01:00",
-      "title": "Add the Network tool of the developer panel over the tab's request log (#353)",
-      "url": "https://github.com/HelgeSverre/browser/commit/f04b0c336683f743b643412dc0382fb8ce50b1f4"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:d87fd10d050d4d92ccfa8bbc70fa3430ef37ecfb",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-16T23:56:27.000+01:00",
-      "title": "Share the key lock lookup and weak-entry cleanup across storage cursors",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/d87fd10d050d4d92ccfa8bbc70fa3430ef37ecfb"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d277f620a4b8caaf924743f797c039d5710bb44d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:54:55.000+01:00",
-      "title": "Honor image-rendering on canvas and replaced bitmaps (#389)",
-      "url": "https://github.com/HelgeSverre/browser/commit/d277f620a4b8caaf924743f797c039d5710bb44d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0ea9d1a91dbccf1a0444dedc2af98d8b735c527f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:54:00.000+01:00",
-      "title": "Resolve grid auto-repeat tracks and fractional space",
-      "url": "https://github.com/HelgeSverre/browser/commit/0ea9d1a91dbccf1a0444dedc2af98d8b735c527f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0d52ea6bfe4f77f1955a1437db75ec431a28375a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:53:21.000+01:00",
-      "title": "Expose the page scrollbar in the combined shell (#372)",
-      "url": "https://github.com/HelgeSverre/browser/commit/0d52ea6bfe4f77f1955a1437db75ec431a28375a"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:55de7ad2d7a1a62568b25f074d95fb2dc797e8a9",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:53:15.000+01:00",
-      "title": "Keep the visible Find result in view during reflow (#387)",
-      "url": "https://github.com/HelgeSverre/browser/commit/55de7ad2d7a1a62568b25f074d95fb2dc797e8a9"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:707831a432d7ea4903ac1fa7725604901ec59f99",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:53:14.000+01:00",
-      "title": "Give the overlay scrollbar a name and keyboard-equivalent accessibility steps (#372)",
-      "url": "https://github.com/HelgeSverre/browser/commit/707831a432d7ea4903ac1fa7725604901ec59f99"
-    },
-    {
       "id": "pr:HelgeSverre/browser:420",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-16T23:41:54Z",
       "title": "Expose live DOM attributes, metadata reflection, tagName and insertion before a child",
       "url": "https://github.com/HelgeSverre/browser/pull/420"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0649303b591bd0c2b66356909cfe91932a72afe2",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:37:47.000+01:00",
-      "title": "Reconcile shell review fixes with zoom and unarchived history (#378)",
-      "url": "https://github.com/HelgeSverre/browser/commit/0649303b591bd0c2b66356909cfe91932a72afe2"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e10793d2a19ada4fe0416ded45659753814b8c99",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:36:58.000+01:00",
-      "title": "Integrate the developer panel, document input and network recording with per-tab features (#330)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e10793d2a19ada4fe0416ded45659753814b8c99"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:653f56d65d5dd1664d3ba03f7e60c09f7f132ec2",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:36:05.000+01:00",
-      "title": "Preserve newer address focus during navigation (#382)",
-      "url": "https://github.com/HelgeSverre/browser/commit/653f56d65d5dd1664d3ba03f7e60c09f7f132ec2"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6b61726d4f83653b8264d2cae1b0161f9ccf1a7d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:36:04.000+01:00",
-      "title": "Scope console suggestions and expansions to the active document and preserve displayed values (#381)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6b61726d4f83653b8264d2cae1b0161f9ccf1a7d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:89e91d1af069fd3a34da9d2b06e861fc251710e3",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:36:04.000+01:00",
-      "title": "Honor the source tab and mouse release when placing tabs (#380)",
-      "url": "https://github.com/HelgeSverre/browser/commit/89e91d1af069fd3a34da9d2b06e861fc251710e3"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:4da25a0a3855907c672edd7c35a910dd6f99b592",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:36:03.000+01:00",
-      "title": "Recover profile backups durably and require exclusive access to write",
-      "url": "https://github.com/HelgeSverre/browser/commit/4da25a0a3855907c672edd7c35a910dd6f99b592"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2670944410fe670a3620f896392dcfe4f5026c3f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:35:54.000+01:00",
-      "title": "Add the kit's column table, key and value list, numbered code, phase bars and small checkbox (#353)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2670944410fe670a3620f896392dcfe4f5026c3f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2b8a2cb638347a9c181dff2cc75be06ff6190b6d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:35:16.000+01:00",
-      "title": "Show the document console in the developer panel and run the prompt in the page (#352)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2b8a2cb638347a9c181dff2cc75be06ff6190b6d"
     },
     {
       "id": "pr:HelgeSverre/browser:412",
@@ -7581,60 +7557,12 @@
       "url": "https://github.com/HelgeSverre/browser/pull/412"
     },
     {
-      "id": "commit:HelgeSverre/browser:8f1f06ad4c254dc3479fdff310a3d9212ad131ac",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:34:20.000+01:00",
-      "title": "Preserve newer address focus during navigation (#382)",
-      "url": "https://github.com/HelgeSverre/browser/commit/8f1f06ad4c254dc3479fdff310a3d9212ad131ac"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b0084f489d3f84a549896a606a2a948f370af1cf",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:33:25.000+01:00",
-      "title": "Honor the source tab and mouse release when placing tabs (#380)",
-      "url": "https://github.com/HelgeSverre/browser/commit/b0084f489d3f84a549896a606a2a948f370af1cf"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:e5d476caace19a4400501d39542675da91cc6c22",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:33:04.000+01:00",
-      "title": "Scope console suggestions and expansions to the active document and preserve displayed values (#381)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e5d476caace19a4400501d39542675da91cc6c22"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b5954337fbd4201f40f38889eeaf142e0329be3a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-16T23:31:09.000+01:00",
-      "title": "Recover profile backups durably and require exclusive access to write",
-      "url": "https://github.com/HelgeSverre/browser/commit/b5954337fbd4201f40f38889eeaf142e0329be3a"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:4efc4cecabbacbc843d91f6c5bad9a77d76a1eb1",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-16T23:29:32.000+01:00",
-      "title": "docs: record the ucs-detect comparison against the reference terminals",
-      "url": "https://github.com/HelgeSverre/terminal/commit/4efc4cecabbacbc843d91f6c5bad9a77d76a1eb1"
-    },
-    {
       "id": "pr:HelgeSverre/browser:411",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-16T23:28:55Z",
       "title": "Improve grid repetition, image sampling, variable font widths and underline metrics",
       "url": "https://github.com/HelgeSverre/browser/pull/411"
-    },
-    {
-      "id": "commit:HelgeSverre/fsdb:504f5440c7b822f6cafa722b3eb82c8ea50a1927",
-      "kind": "commit",
-      "repo": "HelgeSverre/fsdb",
-      "at": "2026-12-16T23:27:55.000+01:00",
-      "title": "Document shared input locks, index controls and remaining SERIALIZABLE gaps",
-      "url": "https://github.com/HelgeSverre/fsdb/commit/504f5440c7b822f6cafa722b3eb82c8ea50a1927"
     },
     {
       "id": "pr:HelgeSverre/browser:400",
