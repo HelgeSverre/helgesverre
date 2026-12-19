@@ -1,9 +1,41 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-19T00:26:25.419Z",
-  "since": "2026-12-05T00:26:25.419Z",
+  "fetchedAt": "2026-12-19T06:17:11.246Z",
+  "since": "2026-12-05T06:17:11.246Z",
   "partial": true,
   "events": [
+    {
+      "id": "commit:HelgeSverre/browser:b18de78fc38c1933f610d156a85d4471c9cee21f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-19T02:10:40.000+01:00",
+      "title": "Fix shadow frame teardown, observer delivery and random view validation",
+      "url": "https://github.com/HelgeSverre/browser/commit/b18de78fc38c1933f610d156a85d4471c9cee21f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:31263f9e02ba9041561783b08ec5d1688c1a5d25",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-19T01:15:55.000+01:00",
+      "title": "Implement PerformanceObserver delivery for buffered and live entries",
+      "url": "https://github.com/HelgeSverre/browser/commit/31263f9e02ba9041561783b08ec5d1688c1a5d25"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1042",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-19T01:13:10Z",
+      "title": "Fix shadow frame lifetime, performance observers and Web Crypto view handling",
+      "url": "https://github.com/HelgeSverre/browser/pull/1042"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:a068b72def0830c3fd26f14c566b7ba4909393d0",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-19T01:08:11.000+01:00",
+      "title": "Advance Turnstile lifecycle through shadow frames and missing standard APIs",
+      "url": "https://github.com/HelgeSverre/browser/commit/a068b72def0830c3fd26f14c566b7ba4909393d0"
+    },
     {
       "id": "commit:HelgeSverre/browser:394f54b9c379a6736843f2051bce353b0d7378e2",
       "kind": "commit",
@@ -139,6 +171,14 @@
       "at": "2026-12-18T23:58:22.000+01:00",
       "title": "Validate wrapped placeholder options by optgroup membership (#980)",
       "url": "https://github.com/HelgeSverre/browser/commit/a9d284027c7a27040ef5dbae5677aef6a0e89cfa"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:fceaa5f6b7dcfa909ecd2f03385ff6ed4510bb93",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-18T23:56:50.000+01:00",
+      "title": "Route Node.replaceChild through shared tree validation and replacement (#982)",
+      "url": "https://github.com/HelgeSverre/browser/commit/fceaa5f6b7dcfa909ecd2f03385ff6ed4510bb93"
     },
     {
       "id": "commit:HelgeSverre/browser:6eb60facacbce967d71fea9e4d4bfa5c65d5cc98",
@@ -7021,36 +7061,12 @@
       "url": "https://github.com/HelgeSverre/browser/commit/d5db9b95852fe90e8f0dbb3476ce72956e6865c9"
     },
     {
-      "id": "commit:HelgeSverre/browser:62f104ba06db3b555ee0c2f0921c00900dcb4714",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T07:25:10.000+01:00",
-      "title": "Integrate tree comparison with generated element wrappers (#545)",
-      "url": "https://github.com/HelgeSverre/browser/commit/62f104ba06db3b555ee0c2f0921c00900dcb4714"
-    },
-    {
       "id": "pr:HelgeSverre/browser:565",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-17T07:25:07Z",
       "title": "Preserve a bounded finer image level for unaligned cover crops",
       "url": "https://github.com/HelgeSverre/browser/pull/565"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:4b59fc4cd4ff0cd850c72f79aa95e047bb498fbc",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T07:25:01.000+01:00",
-      "title": "Evaluate nested JavaScript lists without recursive operand frames (#542)",
-      "url": "https://github.com/HelgeSverre/browser/commit/4b59fc4cd4ff0cd850c72f79aa95e047bb498fbc"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:93bfe5653241896d899ca6b5b2f123938a9f6d65",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T07:21:05.000+01:00",
-      "title": "Compare DOM nodes by identity and ordered subtree structure (#545)",
-      "url": "https://github.com/HelgeSverre/browser/commit/93bfe5653241896d899ca6b5b2f123938a9f6d65"
     },
     {
       "id": "pr:HelgeSverre/browser:561",
@@ -7067,14 +7083,6 @@
       "at": "2026-12-17T07:19:51Z",
       "title": "Trace suspended streams and promise reactions during cycle collection",
       "url": "https://github.com/HelgeSverre/browser/pull/560"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f23f71e8c369068427d7b15c1f92db1aeb331d84",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T07:11:42.000+01:00",
-      "title": "Serialize live element markup for innerHTML and outerHTML reads (#544)",
-      "url": "https://github.com/HelgeSverre/browser/commit/f23f71e8c369068427d7b15c1f92db1aeb331d84"
     },
     {
       "id": "pr:HelgeSverre/browser:558",
@@ -7107,14 +7115,6 @@
       "at": "2026-12-17T06:56:52Z",
       "title": "Support script-driven updates with HTML interfaces, live options and nested expressions",
       "url": "https://github.com/HelgeSverre/browser/pull/538"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:52e7bbf9956433e29537b1231308d382de5721c7",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T06:54:44.000+01:00",
-      "title": "Check element creation against JavaScript invocation boundaries (#538)",
-      "url": "https://github.com/HelgeSverre/browser/commit/52e7bbf9956433e29537b1231308d382de5721c7"
     },
     {
       "id": "pr:HelgeSverre/browser:551",
