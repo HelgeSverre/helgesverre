@@ -1,9 +1,297 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-20T12:13:47.313Z",
-  "since": "2026-12-06T12:13:47.313Z",
+  "fetchedAt": "2026-12-20T18:13:40.175Z",
+  "since": "2026-12-06T18:13:40.175Z",
   "partial": true,
   "events": [
+    {
+      "id": "commit:HelgeSverre/browser:4fe8045f2043732ac370d297d53790349c7f681c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T18:20:57.000+01:00",
+      "title": "Share sequential focus traversal with automated keyboard input",
+      "url": "https://github.com/HelgeSverre/browser/commit/4fe8045f2043732ac370d297d53790349c7f681c"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:af6c8a7ea66b70fc32196049278bf56bd56657d6",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T18:11:07.000+01:00",
+      "title": "Reuse synchronous layout for attributes with no style dependencies",
+      "url": "https://github.com/HelgeSverre/browser/commit/af6c8a7ea66b70fc32196049278bf56bd56657d6"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1388",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T18:04:21Z",
+      "title": "Connect canvas and Web Audio streams to WebRTC and negotiate capture constraints",
+      "url": "https://github.com/HelgeSverre/browser/pull/1388"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1382",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T17:22:13Z",
+      "title": "Share Tab and Shift-Tab traversal with document automation",
+      "url": "https://github.com/HelgeSverre/browser/pull/1382"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:10a7ed49a9ecb7375ff9d49ce7df37e16aceff22",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T17:18:35.000+01:00",
+      "title": "Complete iframe document stream readiness and load events",
+      "url": "https://github.com/HelgeSverre/browser/commit/10a7ed49a9ecb7375ff9d49ce7df37e16aceff22"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1380",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T17:13:34Z",
+      "title": "Reuse provisional layout across unrelated attribute writes",
+      "url": "https://github.com/HelgeSverre/browser/pull/1380"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1379",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T17:07:46Z",
+      "title": "Select camera formats and apply live media constraints",
+      "url": "https://github.com/HelgeSverre/browser/pull/1379"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:3f8cc1d1a4b4caf42908f045ce523a9030d4a319",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:40:00.000+01:00",
+      "title": "Fix relative script URL normalization",
+      "url": "https://github.com/HelgeSverre/browser/commit/3f8cc1d1a4b4caf42908f045ce523a9030d4a319"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:de2c22969c11ad6314f9c839786d0d4dece0118e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:33:47.000+01:00",
+      "title": "Reuse computed ancestor styles when traversing rendered text",
+      "url": "https://github.com/HelgeSverre/browser/commit/de2c22969c11ad6314f9c839786d0d4dece0118e"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1378",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:28:51Z",
+      "title": "Select requested media input by device ID",
+      "url": "https://github.com/HelgeSverre/browser/pull/1378"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:31b5e2ba1d052dbb4716ca57fecb92d0f03e1be1",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:21:30.000+01:00",
+      "title": "Replace HTML element children when assigning innerText",
+      "url": "https://github.com/HelgeSverre/browser/commit/31b5e2ba1d052dbb4716ca57fecb92d0f03e1be1"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1377",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:19:09Z",
+      "title": "Complete iframe document stream load events",
+      "url": "https://github.com/HelgeSverre/browser/pull/1377"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:4685365d2bd944b7f810332b97afc9e9111cb0b8",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:14:50.000+01:00",
+      "title": "Keep fullscreen callbacks ordered across a reversal",
+      "url": "https://github.com/HelgeSverre/browser/commit/4685365d2bd944b7f810332b97afc9e9111cb0b8"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1376",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:07:23Z",
+      "title": "Honor offer-to-receive options in WebRTC offers",
+      "url": "https://github.com/HelgeSverre/browser/pull/1376"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:9dc1d0333ad70a402b9252ee4ea88ac169ea8c3b",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:02:38.000+01:00",
+      "title": "Drive retained video sampling from native playback state",
+      "url": "https://github.com/HelgeSverre/browser/commit/9dc1d0333ad70a402b9252ee4ea88ac169ea8c3b"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:784db2e068f1f6622f8a53410403448fa996e9a0",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T16:00:17.000+01:00",
+      "title": "Expose default box geometry through computed style",
+      "url": "https://github.com/HelgeSverre/browser/commit/784db2e068f1f6622f8a53410403448fa996e9a0"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:445045ab340ca747f385240378ba32f800bfb01e",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:56:39.000+01:00",
+      "title": "Keep parsed stylesheets across fullscreen transitions",
+      "url": "https://github.com/HelgeSverre/browser/commit/445045ab340ca747f385240378ba32f800bfb01e"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:df052fb52aac95ef9257dd036eaf7cc7340ada97",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:56:39.000+01:00",
+      "title": "Coalesce pending viewport frames during native fullscreen transitions",
+      "url": "https://github.com/HelgeSverre/browser/commit/df052fb52aac95ef9257dd036eaf7cc7340ada97"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:cf073f0cbdcf1d2868fddc9d75c247b495608b6d",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:54:12.000+01:00",
+      "title": "Measure client rectangles through connected shadow hosts",
+      "url": "https://github.com/HelgeSverre/browser/commit/cf073f0cbdcf1d2868fddc9d75c247b495608b6d"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1372",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:51:32Z",
+      "title": "Fix browser WebRTC candidate connectivity",
+      "url": "https://github.com/HelgeSverre/browser/pull/1372"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1359",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:41:49Z",
+      "title": "Fix repeated player text, reduce fullscreen work and follow native playback",
+      "url": "https://github.com/HelgeSverre/browser/pull/1359"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1371",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:41:26Z",
+      "title": "Fix relative script URL normalization",
+      "url": "https://github.com/HelgeSverre/browser/pull/1371"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1370",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:34:32Z",
+      "title": "Preserve capture permissions for CDP navigation",
+      "url": "https://github.com/HelgeSverre/browser/pull/1370"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:563642309decdfaebd8c8e261103915cb962e4fe",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:29:46.000+01:00",
+      "title": "Defer console row construction while its tool is hidden",
+      "url": "https://github.com/HelgeSverre/browser/commit/563642309decdfaebd8c8e261103915cb962e4fe"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1364",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:15:44Z",
+      "title": "test: add opt-in coturn TURN interop coverage",
+      "url": "https://github.com/HelgeSverre/browser/pull/1364"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1362",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:11:30Z",
+      "title": "Expose WebRTC DTLS and ICE transport objects",
+      "url": "https://github.com/HelgeSverre/browser/pull/1362"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:4d6f5fea45dcadb387cc24894fe42627a2a7bc0b",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:09:43.000+01:00",
+      "title": "Deliver fullscreen resize events after the request promise resolves",
+      "url": "https://github.com/HelgeSverre/browser/commit/4d6f5fea45dcadb387cc24894fe42627a2a7bc0b"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:810e3e3b907c91f8c8e87af36679bd885021ffc7",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:09:43.000+01:00",
+      "title": "Match :defined and invalidate styles on custom element upgrade",
+      "url": "https://github.com/HelgeSverre/browser/commit/810e3e3b907c91f8c8e87af36679bd885021ffc7"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1358",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T15:03:01Z",
+      "title": "Expose negotiated SCTP transports to scripts",
+      "url": "https://github.com/HelgeSverre/browser/pull/1358"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1350",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:42:24Z",
+      "title": "Fix remote ICE candidate error mapping",
+      "url": "https://github.com/HelgeSverre/browser/pull/1350"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1349",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:41:39Z",
+      "title": "Harden WebRTC transport lifecycle recovery",
+      "url": "https://github.com/HelgeSverre/browser/pull/1349"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1343",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:38:11Z",
+      "title": "Fix fullscreen resize timing, restyle upgraded elements and defer hidden console work",
+      "url": "https://github.com/HelgeSverre/browser/pull/1343"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1348",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:36:15Z",
+      "title": "Avoid empty WebRTC BUNDLE groups",
+      "url": "https://github.com/HelgeSverre/browser/pull/1348"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1344",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:23:38Z",
+      "title": "Add RFC 8842 tls-id SDP support",
+      "url": "https://github.com/HelgeSverre/browser/pull/1344"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1342",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:14:16Z",
+      "title": "Extend WebRTC WPT data channel coverage",
+      "url": "https://github.com/HelgeSverre/browser/pull/1342"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1339",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-20T14:13:26Z",
+      "title": "test: exercise relay-only ICE through TURN",
+      "url": "https://github.com/HelgeSverre/browser/pull/1339"
+    },
     {
       "id": "commit:HelgeSverre/browser:77b7d7c78440edbada2c8ebc700ac78110c7566d",
       "kind": "commit",
@@ -6741,156 +7029,12 @@
       "url": "https://github.com/HelgeSverre/browser/commit/0b21e9f24bf5b32f43be8c07ef7147b526fd9ed7"
     },
     {
-      "id": "commit:HelgeSverre/browser:2e9a5529d84a73960496e7856a72c8139844282d",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:12:51.000+01:00",
-      "title": "Condense the README around launch commands, profiles and shortcuts (#712)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2e9a5529d84a73960496e7856a72c8139844282d"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d5561784dd805412ed5c4c9efacdf517e9423c0a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:10:41.000+01:00",
-      "title": "Resolve and rank document icon links before fetching",
-      "url": "https://github.com/HelgeSverre/browser/commit/d5561784dd805412ed5c4c9efacdf517e9423c0a"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:4a7a287834faf24d67ce9ec3065f30e6584cef12",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:09:20.000+01:00",
-      "title": "Keep the typed-address placeholder stable while editing (#705)",
-      "url": "https://github.com/HelgeSverre/browser/commit/4a7a287834faf24d67ce9ec3065f30e6584cef12"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1128e52ab12b5df879e610da9f28400742c8d075",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:07:31.000+01:00",
-      "title": "Apply page and field selection to the integrated editor (#697, #698, #699)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1128e52ab12b5df879e610da9f28400742c8d075"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a3e2f51d0a0e0f3550a3a66d22f33280837e8c4f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:07:30.000+01:00",
-      "title": "Verify listbox and range input behavior with the integrated edit commands (#652, #653)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a3e2f51d0a0e0f3550a3a66d22f33280837e8c4f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:10affc5d3d4977ee64002f01d6ff81e2b29339a2",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:07:30.000+01:00",
-      "title": "Route Select All to the focused multiple listbox (#653)",
-      "url": "https://github.com/HelgeSverre/browser/commit/10affc5d3d4977ee64002f01d6ff81e2b29339a2"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:592b3d1367585a41befac7a12c159f73d694fd8a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:02:15.000+01:00",
-      "title": "Resolve selection after pending keyboard focus changes (#698, #699)",
-      "url": "https://github.com/HelgeSverre/browser/commit/592b3d1367585a41befac7a12c159f73d694fd8a"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1a31db9cc26b5274b31cc7c2396ce4b34204d8b7",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:02:15.000+01:00",
-      "title": "Use common word and paragraph boundaries for page and field selection (#697, #698, #699)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1a31db9cc26b5274b31cc7c2396ce4b34204d8b7"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0852538af7a215aae3a3cf5310bd022a92f5621b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:02:15.000+01:00",
-      "title": "Exercise shared text movement in the page selection suite (#697)",
-      "url": "https://github.com/HelgeSverre/browser/commit/0852538af7a215aae3a3cf5310bd022a92f5621b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:24341be996bfc3ce85bd8450a8c7c4bef8369666",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T15:00:58.000+01:00",
-      "title": "Select rendered words and paragraphs across inline runs and extend the nearer edge with Shift",
-      "url": "https://github.com/HelgeSverre/browser/commit/24341be996bfc3ce85bd8450a8c7c4bef8369666"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:181ec3a51a95257c980ebfe6e0519d5bbcfe59c3",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:59:05.000+01:00",
-      "title": "Ignore unchanged console snapshots within the same feed (#703)",
-      "url": "https://github.com/HelgeSverre/browser/commit/181ec3a51a95257c980ebfe6e0519d5bbcfe59c3"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:63891f7dbd5ac0183c0b027ab46b4843cf73c8e2",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:57:12.000+01:00",
-      "title": "Exercise grapheme, word and paragraph selection at UTF-16 boundaries",
-      "url": "https://github.com/HelgeSverre/browser/commit/63891f7dbd5ac0183c0b027ab46b4843cf73c8e2"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b267e82dc1f30d412000be82cbaf4ac5f7926f9b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:57:07.000+01:00",
-      "title": "Select, navigate and delete text by word and visual line in editors (#699)",
-      "url": "https://github.com/HelgeSverre/browser/commit/b267e82dc1f30d412000be82cbaf4ac5f7926f9b"
-    },
-    {
       "id": "pr:HelgeSverre/browser:731",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-17T14:52:44Z",
       "title": "Make background icon loading compile with Apple Swift 6.2",
       "url": "https://github.com/HelgeSverre/browser/pull/731"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:f17662918670c6d7948f856a475e71445b7de69a",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:51:30.000+01:00",
-      "title": "Preserve SVG and MathML attribute names when parsing HTML (#694)",
-      "url": "https://github.com/HelgeSverre/browser/commit/f17662918670c6d7948f856a475e71445b7de69a"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:70b3327f5128aca946f04e848c48df0ede27ef7c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:51:00.000+01:00",
-      "title": "Align form control commands with the editor review (#653)",
-      "url": "https://github.com/HelgeSverre/browser/commit/70b3327f5128aca946f04e848c48df0ede27ef7c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9138b559717ef04af39aeaa88de922d62a47f334",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:51:00.000+01:00",
-      "title": "Apply delayed field focus when dispatching selection commands (#653, #690)",
-      "url": "https://github.com/HelgeSverre/browser/commit/9138b559717ef04af39aeaa88de922d62a47f334"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:32dc93637914ebfb0bd64db3568308ec6e72e06f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:51:00.000+01:00",
-      "title": "Use native NSString selection ranges and treat CRLF as one grapheme",
-      "url": "https://github.com/HelgeSverre/browser/commit/32dc93637914ebfb0bd64db3568308ec6e72e06f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:a26856dd34bbd9d804c01100ef00e3a67548fb2b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-17T14:50:20.000+01:00",
-      "title": "Align the editor command review with the merged selection support (#690)",
-      "url": "https://github.com/HelgeSverre/browser/commit/a26856dd34bbd9d804c01100ef00e3a67548fb2b"
     },
     {
       "id": "pr:HelgeSverre/browser:730",
