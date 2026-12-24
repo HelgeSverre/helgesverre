@@ -1,9 +1,201 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-23T18:13:49.332Z",
-  "since": "2026-12-09T18:13:49.332Z",
+  "fetchedAt": "2026-12-24T00:28:36.117Z",
+  "since": "2026-12-10T00:28:36.117Z",
   "partial": true,
   "events": [
+    {
+      "id": "commit:HelgeSverre/browser:a5663f6bc2d18bad99a79357f255a3d37623568b",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-24T01:13:33.000+01:00",
+      "title": "Fix the remote control defects that the review found",
+      "url": "https://github.com/HelgeSverre/browser/commit/a5663f6bc2d18bad99a79357f255a3d37623568b"
+    },
+    {
+      "id": "commit:HelgeSverre/mizzle:06eab3966bbe762321d6cd8ccb9ea84b5e6048c7",
+      "kind": "commit",
+      "repo": "HelgeSverre/mizzle",
+      "at": "2026-12-24T00:53:12.000+01:00",
+      "title": "Add gameplay screenshot to README",
+      "url": "https://github.com/HelgeSverre/mizzle/commit/06eab3966bbe762321d6cd8ccb9ea84b5e6048c7"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:cf5b95aa03fde136c9b1888ff1833dbfe3620842",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-24T00:47:27.000+01:00",
+      "title": "Document the remote control protocol, its limits and the clients that were checked",
+      "url": "https://github.com/HelgeSverre/browser/commit/cf5b95aa03fde136c9b1888ff1833dbfe3620842"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:fe732ed9a31a5983307297dc374dc532d0adbe6c",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-24T00:45:09.000+01:00",
+      "title": "Harden remote control: refuse web pages, limit clients, end their changes and report what the user does",
+      "url": "https://github.com/HelgeSverre/browser/commit/fe732ed9a31a5983307297dc374dc532d0adbe6c"
+    },
+    {
+      "id": "commit:HelgeSverre/terminal:686cc7c3b498f8ae0fdba63ab4a82cfaff255bf3",
+      "kind": "commit",
+      "repo": "HelgeSverre/terminal",
+      "at": "2026-12-24T00:37:54.000+01:00",
+      "title": "feat: scaled text in the text sizing protocol (OSC 66)",
+      "url": "https://github.com/HelgeSverre/terminal/commit/686cc7c3b498f8ae0fdba63ab4a82cfaff255bf3"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:4882a5c45b1baf343e50e061899c27942e552b41",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-24T00:25:09.000+01:00",
+      "title": "Finish downloads through remote control: frames, WebDriver BiDi and contexts",
+      "url": "https://github.com/HelgeSverre/browser/commit/4882a5c45b1baf343e50e061899c27942e552b41"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:42c2662755c55ceb2788feb5bac648797166ccb5",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-24T00:18:21.000+01:00",
+      "title": "diskfull 0.1.8",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/42c2662755c55ceb2788feb5bac648797166ccb5"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1608",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-24T00:15:39Z",
+      "title": "Finish downloads and harden remote control",
+      "url": "https://github.com/HelgeSverre/browser/pull/1608"
+    },
+    {
+      "id": "commit:HelgeSverre/diskfull:6ba977b4a938c520ee12dbb29d4af9f879f7c045",
+      "kind": "commit",
+      "repo": "HelgeSverre/diskfull",
+      "at": "2026-12-24T00:13:22.000+01:00",
+      "title": "Bump version to 0.1.8",
+      "url": "https://github.com/HelgeSverre/diskfull/commit/6ba977b4a938c520ee12dbb29d4af9f879f7c045"
+    },
+    {
+      "id": "commit:HelgeSverre/diskfull:9407723852260e44721ffffb02ace86311c73422",
+      "kind": "commit",
+      "repo": "HelgeSverre/diskfull",
+      "at": "2026-12-24T00:13:22.000+01:00",
+      "title": "Catalog: command-line trash, AgentsView, SidePulse, Unsloth Studio and XDG data folders",
+      "url": "https://github.com/HelgeSverre/diskfull/commit/9407723852260e44721ffffb02ace86311c73422"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:6d3c12bfc251963116524120ac0213e849f8295f",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-24T00:09:19.000+01:00",
+      "title": "Download files opened through remote control",
+      "url": "https://github.com/HelgeSverre/browser/commit/6d3c12bfc251963116524120ac0213e849f8295f"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:41dbb911f568050482bcf78b3094f05f548fb846",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T23:41:02.000+01:00",
+      "title": "Scroll Settings to the control that has the keyboard",
+      "url": "https://github.com/HelgeSverre/browser/commit/41dbb911f568050482bcf78b3094f05f548fb846"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:ceac304f76c657f0cb5cd4d53efec7ac5ab53184",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T23:34:44.000+01:00",
+      "title": "Open settings from automation, use saved logins without a window and mark Gemini lists and quotes",
+      "url": "https://github.com/HelgeSverre/browser/commit/ceac304f76c657f0cb5cd4d53efec7ac5ab53184"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:76a0e44368673b8558539976d3fdef9b30228c13",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T23:28:47.000+01:00",
+      "title": "Fix FTP, Gemini and image loading on macOS",
+      "url": "https://github.com/HelgeSverre/browser/commit/76a0e44368673b8558539976d3fdef9b30228c13"
+    },
+    {
+      "id": "commit:HelgeSverre/helge-launcher:ed749beb48ef78035c78242761085651a38bffbc",
+      "kind": "commit",
+      "repo": "HelgeSverre/helge-launcher",
+      "at": "2026-12-23T23:25:17.000+01:00",
+      "title": "Release 0.3.0",
+      "url": "https://github.com/HelgeSverre/helge-launcher/commit/ed749beb48ef78035c78242761085651a38bffbc"
+    },
+    {
+      "id": "commit:HelgeSverre/helge-launcher:4622ae6acb5db16f9aa3b26fa97464faa312ea72",
+      "kind": "commit",
+      "repo": "HelgeSverre/helge-launcher",
+      "at": "2026-12-23T23:22:31.000+01:00",
+      "title": "README screenshots",
+      "url": "https://github.com/HelgeSverre/helge-launcher/commit/4622ae6acb5db16f9aa3b26fa97464faa312ea72"
+    },
+    {
+      "id": "commit:HelgeSverre/helge-launcher:0a8bfcc1f5ce2a2a0ddfe10ec8415c8295cf6b5d",
+      "kind": "commit",
+      "repo": "HelgeSverre/helge-launcher",
+      "at": "2026-12-23T23:22:31.000+01:00",
+      "title": "Storage: Docker, Homebrew, Yarn and Go",
+      "url": "https://github.com/HelgeSverre/helge-launcher/commit/0a8bfcc1f5ce2a2a0ddfe10ec8415c8295cf6b5d"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:72aed015e2e61ded23d5a11ed332d10f8073b785",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T23:15:36.000+01:00",
+      "title": "Fix the Gopher and Gemini build, certificate dates and profile lock on macOS",
+      "url": "https://github.com/HelgeSverre/browser/commit/72aed015e2e61ded23d5a11ed332d10f8073b785"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1604",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T23:11:20Z",
+      "title": "Download files opened through remote control",
+      "url": "https://github.com/HelgeSverre/browser/pull/1604"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:45051a2c2af5b69d9e253569876f7a6935946e98",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2026-12-23T22:45:33.000Z",
+      "title": "helge-launcher 0.3.0",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/45051a2c2af5b69d9e253569876f7a6935946e98"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1598",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T22:43:12Z",
+      "title": "Support FTP, FTPS and SFTP with saved logins",
+      "url": "https://github.com/HelgeSverre/browser/pull/1598"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1593",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T22:42:50Z",
+      "title": "Support Gopher and Gemini",
+      "url": "https://github.com/HelgeSverre/browser/pull/1593"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:1595",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T22:28:18Z",
+      "title": "Define interface members on prototypes and name host functions",
+      "url": "https://github.com/HelgeSverre/browser/pull/1595"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:c2c998be8d83ea0b8c79afb0d0d024302cca5795",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2026-12-23T18:44:33.000+01:00",
+      "title": "Define interface members on prototypes and name host functions",
+      "url": "https://github.com/HelgeSverre/browser/commit/c2c998be8d83ea0b8c79afb0d0d024302cca5795"
+    },
     {
       "id": "commit:HelgeSverre/browser:7232fe1fa89a0df19c1fc1f8efee028ca58a8654",
       "kind": "commit",
@@ -6821,132 +7013,12 @@
       "url": "https://github.com/HelgeSverre/browser/commit/025398905c9fbcbb22adb71cfa8023f06da80747"
     },
     {
-      "id": "commit:HelgeSverre/browser:e7c813148d5cf1e788c2576023ce83bc0d90fbbb",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:34:36.000+01:00",
-      "title": "Expose live DOMQuad corners and preserve host references across clones (#978)",
-      "url": "https://github.com/HelgeSverre/browser/commit/e7c813148d5cf1e788c2576023ce83bc0d90fbbb"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0a65cfb5082894bda57fb4c21a203ef5bf120eb7",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:33:26.000+01:00",
-      "title": "Use snapped scroll limits for wheel targeting and text blending",
-      "url": "https://github.com/HelgeSverre/browser/commit/0a65cfb5082894bda57fb4c21a203ef5bf120eb7"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ca3040f4d7f3eec26dcc280c52a660265c49b6b6",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:32:43.000+01:00",
-      "title": "Check header pair lengths after Web IDL conversion finishes (#972)",
-      "url": "https://github.com/HelgeSverre/browser/commit/ca3040f4d7f3eec26dcc280c52a660265c49b6b6"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0671faad2535230167e917eed66ad23f58a64061",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:32:34.000+01:00",
-      "title": "Preserve layout-unit advances at intrinsic text run boundaries (#975)",
-      "url": "https://github.com/HelgeSverre/browser/commit/0671faad2535230167e917eed66ad23f58a64061"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:1e0000317fd4fbfa84c414e915e67f44546935a5",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:31:21.000+01:00",
-      "title": "Honor the testharness opt-in for uncaught exceptions on passing tests (#974)",
-      "url": "https://github.com/HelgeSverre/browser/commit/1e0000317fd4fbfa84c414e915e67f44546935a5"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:edb494ab8667197cab682042c48daa2bf74ee14b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:31:10.000+01:00",
-      "title": "Partition CORS preflights by top-level site and enforce opaque sender policy (#958)",
-      "url": "https://github.com/HelgeSverre/browser/commit/edb494ab8667197cab682042c48daa2bf74ee14b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:d43488f963571284de8eeb217df0f1d078a99e30",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:30:43.000+01:00",
-      "title": "Run requested and implicit form submissions through validated submitter events (#969)",
-      "url": "https://github.com/HelgeSverre/browser/commit/d43488f963571284de8eeb217df0f1d078a99e30"
-    },
-    {
       "id": "pr:HelgeSverre/browser:1016",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
       "at": "2026-12-18T13:30:39Z",
       "title": "Connect document visibility, dedicated worker frame callbacks and exception reporting",
       "url": "https://github.com/HelgeSverre/browser/pull/1016"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:dc97b4e8a08449627d6a56b57316d3a038bc30f8",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:30:17.000+01:00",
-      "title": "Report uncaught Window callback exceptions through cancelable error events (#974)",
-      "url": "https://github.com/HelgeSverre/browser/commit/dc97b4e8a08449627d6a56b57316d3a038bc30f8"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:ad25b30de629d9a3c4e2a12e4e8c88453c349048",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:29:58.000+01:00",
-      "title": "Convert inherited postMessage transfer entries before targetOrigin",
-      "url": "https://github.com/HelgeSverre/browser/commit/ad25b30de629d9a3c4e2a12e4e8c88453c349048"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:58f7ee7117f20135b62f93021c64f36a97d78556",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:29:35.000+01:00",
-      "title": "Expose document visibility and queue tab and frame transitions (#971)",
-      "url": "https://github.com/HelgeSverre/browser/commit/58f7ee7117f20135b62f93021c64f36a97d78556"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:07f021b15c93ce36ec32d7ff15386fb23d1fa073",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:29:31.000+01:00",
-      "title": "Connect generated style reads to the document animation timeline",
-      "url": "https://github.com/HelgeSverre/browser/commit/07f021b15c93ce36ec32d7ff15386fb23d1fa073"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6f8008bf39867e26cdb8dfc1aeabcb8a70c6771c",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:29:30.000+01:00",
-      "title": "Check adjacent insertion order, conversion, and fragment context (#977)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6f8008bf39867e26cdb8dfc1aeabcb8a70c6771c"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:9d96916ce5c8731f870898b86ea8dd8bfb792f0b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:29:11.000+01:00",
-      "title": "Expose DOMMatrix interfaces and reconstruct 2D clones from affine components (#968)",
-      "url": "https://github.com/HelgeSverre/browser/commit/9d96916ce5c8731f870898b86ea8dd8bfb792f0b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:787e944cbad28b4fde8fbeda89eb680d5ae4cbee",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:28:51.000+01:00",
-      "title": "Allocate fractional table column shares in layout units (#975)",
-      "url": "https://github.com/HelgeSverre/browser/commit/787e944cbad28b4fde8fbeda89eb680d5ae4cbee"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:63c43343dbd79eab0bf011bc7b2659d31653f455",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-18T13:28:24.000+01:00",
-      "title": "Implement Element adjacent HTML, element and text insertion (#977)",
-      "url": "https://github.com/HelgeSverre/browser/commit/63c43343dbd79eab0bf011bc7b2659d31653f455"
     },
     {
       "id": "pr:HelgeSverre/browser:1014",
@@ -8989,6 +9061,14 @@
       "url": "https://github.com/HelgeSverre/terminal/releases/tag/v0.7.0"
     },
     {
+      "id": "release:HelgeSverre/diskfull:495364373",
+      "kind": "release",
+      "repo": "HelgeSverre/diskfull",
+      "at": "2026-12-23T23:17:52Z",
+      "title": "v0.1.8",
+      "url": "https://github.com/HelgeSverre/diskfull/releases/tag/v0.1.8"
+    },
+    {
       "id": "release:HelgeSverre/diskfull:493873235",
       "kind": "release",
       "repo": "HelgeSverre/diskfull",
@@ -9051,6 +9131,14 @@
       "at": "2026-12-22T12:18:03Z",
       "title": "v0.1.0",
       "url": "https://github.com/HelgeSverre/diskfull/releases/tag/v0.1.0"
+    },
+    {
+      "id": "release:HelgeSverre/helge-launcher:495334307",
+      "kind": "release",
+      "repo": "HelgeSverre/helge-launcher",
+      "at": "2026-12-23T22:45:32Z",
+      "title": "v0.3.0",
+      "url": "https://github.com/HelgeSverre/helge-launcher/releases/tag/v0.3.0"
     },
     {
       "id": "release:HelgeSverre/receipt-scanner:493764491",
