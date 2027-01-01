@@ -1,9 +1,33 @@
 {
   "version": 1,
-  "fetchedAt": "2027-01-01T00:31:50.250Z",
-  "since": "2026-12-18T00:31:50.250Z",
+  "fetchedAt": "2027-01-01T06:19:58.504Z",
+  "since": "2026-12-18T06:19:58.504Z",
   "partial": true,
   "events": [
+    {
+      "id": "commit:HelgeSverre/browser:457ed86e8b8416abe7ddfb2a15c80b8e65b7f9bd",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2027-01-01T02:29:59.000+01:00",
+      "title": "Reuse layout for moving clipped controls and sample resize-only headless frames (#3109)",
+      "url": "https://github.com/HelgeSverre/browser/commit/457ed86e8b8416abe7ddfb2a15c80b8e65b7f9bd"
+    },
+    {
+      "id": "commit:HelgeSverre/blood-dsp:5907eefeffa882377384407297cb098cb1770a79",
+      "kind": "commit",
+      "repo": "HelgeSverre/blood-dsp",
+      "at": "2027-01-01T01:33:27.000+01:00",
+      "title": "Skip the default install in the public SDK check while the installers default to an unpublished version",
+      "url": "https://github.com/HelgeSverre/blood-dsp/commit/5907eefeffa882377384407297cb098cb1770a79"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:3109",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2027-01-01T01:29:59Z",
+      "title": "Reuse layout for moving clipped controls and sample resize-only headless frames",
+      "url": "https://github.com/HelgeSverre/browser/pull/3109"
+    },
     {
       "id": "commit:HelgeSverre/browser:16e3a808f4ee22759d6d05f0f23daca7796c16da",
       "kind": "commit",
@@ -10837,30 +10861,6 @@
       "url": "https://github.com/HelgeSverre/browser/commit/b241474a02ab4579e5660650a6c762628de63bed"
     },
     {
-      "id": "commit:HelgeSverre/browser:43bc701c8fbbee1e6f14737f23fc1d02476e9164",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:35.000+01:00",
-      "title": "Support CSS Fragmentation 3 break-before/break-after avoidance in Multi-column Layout (#2335)",
-      "url": "https://github.com/HelgeSverre/browser/commit/43bc701c8fbbee1e6f14737f23fc1d02476e9164"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2e89007a70ae17ed5ddc1cf7149da5edf4812bfe",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:32.000+01:00",
-      "title": "Support CSS Motion Path 1 <coord-box> and shape() in offset-path and offset shorthand (#2329)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2e89007a70ae17ed5ddc1cf7149da5edf4812bfe"
-    },
-    {
-      "id": "commit:HelgeSverre/terminal:42befabb3fdd66d09c1cc7388f27d745bb093201",
-      "kind": "commit",
-      "repo": "HelgeSverre/terminal",
-      "at": "2026-12-26T23:27:52.000+01:00",
-      "title": "docs: add README embedding section, expand DocC guides, and fix stale references",
-      "url": "https://github.com/HelgeSverre/terminal/commit/42befabb3fdd66d09c1cc7388f27d745bb093201"
-    },
-    {
       "id": "pr:HelgeSverre/browser:2355",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
@@ -15531,14 +15531,6 @@
       "at": "2026-12-19T10:19:32Z",
       "title": "Recover XHR bodies, DOM compareDocumentPosition/Document(), same-origin WindowProxy and WebRTC value/event types",
       "url": "https://github.com/HelgeSverre/browser/pull/1062"
-    },
-    {
-      "id": "pr:HelgeSverre/browser:1042",
-      "kind": "merge",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-19T01:13:10Z",
-      "title": "Fix shadow frame lifetime, performance observers and Web Crypto view handling",
-      "url": "https://github.com/HelgeSverre/browser/pull/1042"
     },
     {
       "id": "release:HelgeSverre/blood-dsp:505198406",
