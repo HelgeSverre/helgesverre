@@ -1,9 +1,57 @@
 {
   "version": 1,
-  "fetchedAt": "2027-01-01T06:19:58.504Z",
-  "since": "2026-12-18T06:19:58.504Z",
+  "fetchedAt": "2027-01-02T00:26:28.692Z",
+  "since": "2026-12-19T00:26:28.692Z",
   "partial": true,
   "events": [
+    {
+      "id": "commit:HelgeSverre/browser:dc8a489d3ca4d6d5ea96fff9bf194cb1c988fea5",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2027-01-01T10:23:30.000+01:00",
+      "title": "Define Web MIDI device sessions and test ordered I/O with a manual clock (#3085) (#3108)",
+      "url": "https://github.com/HelgeSverre/browser/commit/dc8a489d3ca4d6d5ea96fff9bf194cb1c988fea5"
+    },
+    {
+      "id": "commit:HelgeSverre/malm:cb2f0e63c7d3f9a1e6f35ec0d32361f716df5914",
+      "kind": "commit",
+      "repo": "HelgeSverre/malm",
+      "at": "2027-01-01T10:21:52.000+01:00",
+      "title": "Release v0.6.4: Heretic-v3 variant selector, APFS delta-fetch, and Malm.app switcher",
+      "url": "https://github.com/HelgeSverre/malm/commit/cb2f0e63c7d3f9a1e6f35ec0d32361f716df5914"
+    },
+    {
+      "id": "commit:HelgeSverre/browser:3b7767090af6c7ea55320fb691e5876bed385d05",
+      "kind": "commit",
+      "repo": "HelgeSverre/browser",
+      "at": "2027-01-01T10:04:20.000+01:00",
+      "title": "Keep WebRTC file transfers moving while the page is busy (#3111)",
+      "url": "https://github.com/HelgeSverre/browser/commit/3b7767090af6c7ea55320fb691e5876bed385d05"
+    },
+    {
+      "id": "commit:HelgeSverre/homebrew-tap:a2432d8336a600646d006ecd1d7a7140a7d66ab3",
+      "kind": "commit",
+      "repo": "HelgeSverre/homebrew-tap",
+      "at": "2027-01-01T09:24:34.000Z",
+      "title": "malm 0.6.4",
+      "url": "https://github.com/HelgeSverre/homebrew-tap/commit/a2432d8336a600646d006ecd1d7a7140a7d66ab3"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:3108",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2027-01-01T09:23:31Z",
+      "title": "Define Web MIDI device sessions and test ordered I/O with a manual clock",
+      "url": "https://github.com/HelgeSverre/browser/pull/3108"
+    },
+    {
+      "id": "pr:HelgeSverre/browser:3111",
+      "kind": "merge",
+      "repo": "HelgeSverre/browser",
+      "at": "2027-01-01T09:04:21Z",
+      "title": "Keep WebRTC file transfers moving while the page is busy",
+      "url": "https://github.com/HelgeSverre/browser/pull/3111"
+    },
     {
       "id": "commit:HelgeSverre/browser:457ed86e8b8416abe7ddfb2a15c80b8e65b7f9bd",
       "kind": "commit",
@@ -11,6 +59,22 @@
       "at": "2027-01-01T02:29:59.000+01:00",
       "title": "Reuse layout for moving clipped controls and sample resize-only headless frames (#3109)",
       "url": "https://github.com/HelgeSverre/browser/commit/457ed86e8b8416abe7ddfb2a15c80b8e65b7f9bd"
+    },
+    {
+      "id": "commit:HelgeSverre/malm:95ea779765d3fa5d0a022f5a3543ff0a37e6aded",
+      "kind": "commit",
+      "repo": "HelgeSverre/malm",
+      "at": "2027-01-01T01:46:30.000+01:00",
+      "title": "feat(app): add one-click Heretic-v3 install, live progress, menubar switcher, and uninstall",
+      "url": "https://github.com/HelgeSverre/malm/commit/95ea779765d3fa5d0a022f5a3543ff0a37e6aded"
+    },
+    {
+      "id": "commit:HelgeSverre/malm:a176d80171b544e7f97408ac73397046f5c9f45b",
+      "kind": "commit",
+      "repo": "HelgeSverre/malm",
+      "at": "2027-01-01T01:38:34.000+01:00",
+      "title": "feat: add opt-in Heretic-v3 model variant selector and APFS delta-fetch",
+      "url": "https://github.com/HelgeSverre/malm/commit/a176d80171b544e7f97408ac73397046f5c9f45b"
     },
     {
       "id": "commit:HelgeSverre/blood-dsp:5907eefeffa882377384407297cb098cb1770a79",
@@ -10789,78 +10853,6 @@
       "url": "https://github.com/HelgeSverre/browser/commit/79fcbcff334ffa35a114122303fff50a7eb1a3be"
     },
     {
-      "id": "commit:HelgeSverre/browser:610db4026d4c813f8526e38d12ad76b2f02aa222",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:56:01.000+01:00",
-      "title": "Support CSS Scoping :host-context(), Selectors 4 :target-within, and Selectors 5 :heading / :heading() (#2351)",
-      "url": "https://github.com/HelgeSverre/browser/commit/610db4026d4c813f8526e38d12ad76b2f02aa222"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:0560064db80e67cc2e61e9a5f28fb4001ac17ac1",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:58.000+01:00",
-      "title": "Implement CSS Typed OM CSSColor interface and wide-gamut conversions (#2298) (#2345)",
-      "url": "https://github.com/HelgeSverre/browser/commit/0560064db80e67cc2e61e9a5f28fb4001ac17ac1"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:210b6bcd9c2eea669864ca17005be7898bfdf8c3",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:56.000+01:00",
-      "title": "Implement W3C XPath 1.0 / DOM XPath completeness (#2297) (#2337)",
-      "url": "https://github.com/HelgeSverre/browser/commit/210b6bcd9c2eea669864ca17005be7898bfdf8c3"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:2acc3e1bcd31a108a593df0aca190ef1b296d8c0",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:53.000+01:00",
-      "title": "Support CSS Ruby Layout 1 structured <rb>/<rtc> containers and dual-sided tracks (#2352)",
-      "url": "https://github.com/HelgeSverre/browser/commit/2acc3e1bcd31a108a593df0aca190ef1b296d8c0"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b631607f9dfe00e44965ec5ac086bd656da6e24f",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:50.000+01:00",
-      "title": "Support CSS Scroll Snap 1 large snap areas and 2D correlated snapping (#2344)",
-      "url": "https://github.com/HelgeSverre/browser/commit/b631607f9dfe00e44965ec5ac086bd656da6e24f"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:6d44d471248c6261dc042d1e1c3830ed12e1acc7",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:48.000+01:00",
-      "title": "Support CSS Scroll-Driven Animations 1 named timeline range keyframe selectors (#2343)",
-      "url": "https://github.com/HelgeSverre/browser/commit/6d44d471248c6261dc042d1e1c3830ed12e1acc7"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:53b9d527587a55e983ab11657bb672f4196f2901",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:45.000+01:00",
-      "title": "Implement WebAssembly Threads & Atomic Memory Instructions (#2293) (#2327)",
-      "url": "https://github.com/HelgeSverre/browser/commit/53b9d527587a55e983ab11657bb672f4196f2901"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:deefdde8f7e5546c67ecd386497fa98ef7a9073b",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:42.000+01:00",
-      "title": "Support text-decoration-skip-ink and text-underline-position in SVG <text> painting (#2336)",
-      "url": "https://github.com/HelgeSverre/browser/commit/deefdde8f7e5546c67ecd386497fa98ef7a9073b"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:b241474a02ab4579e5660650a6c762628de63bed",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:55:39.000+01:00",
-      "title": "Support <text>/<tspan> children and per-child geometric union in HTML SVG clip-path (#2328)",
-      "url": "https://github.com/HelgeSverre/browser/commit/b241474a02ab4579e5660650a6c762628de63bed"
-    },
-    {
       "id": "pr:HelgeSverre/browser:2355",
       "kind": "merge",
       "repo": "HelgeSverre/browser",
@@ -15517,36 +15509,12 @@
       "url": "https://github.com/HelgeSverre/browser/pull/1064"
     },
     {
-      "id": "pr:HelgeSverre/browser:1063",
-      "kind": "merge",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-19T10:38:28Z",
-      "title": "Evaluate @supports, grid placement shorthands, legacy gaps and replaced-item grid sizing (#1048)",
-      "url": "https://github.com/HelgeSverre/browser/pull/1063"
-    },
-    {
-      "id": "pr:HelgeSverre/browser:1062",
-      "kind": "merge",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-19T10:19:32Z",
-      "title": "Recover XHR bodies, DOM compareDocumentPosition/Document(), same-origin WindowProxy and WebRTC value/event types",
-      "url": "https://github.com/HelgeSverre/browser/pull/1062"
-    },
-    {
-      "id": "release:HelgeSverre/blood-dsp:505198406",
+      "id": "release:HelgeSverre/malm:506311897",
       "kind": "release",
-      "repo": "HelgeSverre/blood-dsp",
-      "at": "2026-12-31T10:11:02Z",
-      "title": "v0.2.0",
-      "url": "https://github.com/HelgeSverre/blood-dsp/releases/tag/v0.2.0"
-    },
-    {
-      "id": "release:HelgeSverre/blood-dsp:503935210",
-      "kind": "release",
-      "repo": "HelgeSverre/blood-dsp",
-      "at": "2026-12-30T12:59:53Z",
-      "title": "v0.1.0",
-      "url": "https://github.com/HelgeSverre/blood-dsp/releases/tag/v0.1.0"
+      "repo": "HelgeSverre/malm",
+      "at": "2027-01-01T09:24:33Z",
+      "title": "v0.6.4",
+      "url": "https://github.com/HelgeSverre/malm/releases/tag/v0.6.4"
     },
     {
       "id": "release:HelgeSverre/malm:505163806",
@@ -15715,6 +15683,22 @@
       "at": "2026-12-28T18:21:10Z",
       "title": "v0.1.0",
       "url": "https://github.com/HelgeSverre/malm/releases/tag/v0.1.0"
+    },
+    {
+      "id": "release:HelgeSverre/blood-dsp:505198406",
+      "kind": "release",
+      "repo": "HelgeSverre/blood-dsp",
+      "at": "2026-12-31T10:11:02Z",
+      "title": "v0.2.0",
+      "url": "https://github.com/HelgeSverre/blood-dsp/releases/tag/v0.2.0"
+    },
+    {
+      "id": "release:HelgeSverre/blood-dsp:503935210",
+      "kind": "release",
+      "repo": "HelgeSverre/blood-dsp",
+      "at": "2026-12-30T12:59:53Z",
+      "title": "v0.1.0",
+      "url": "https://github.com/HelgeSverre/blood-dsp/releases/tag/v0.1.0"
     },
     {
       "id": "release:HelgeSverre/fsdb:505089691",
