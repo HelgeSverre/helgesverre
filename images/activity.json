@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fetchedAt": "2027-01-02T00:26:28.692Z",
-  "since": "2026-12-19T00:26:28.692Z",
+  "fetchedAt": "2027-01-02T06:17:27.649Z",
+  "since": "2026-12-19T06:17:27.649Z",
   "partial": true,
   "events": [
     {
@@ -10843,14 +10843,6 @@
       "at": "2026-12-26T23:56:06.000+01:00",
       "title": "Support vertical writing-mode range/progress/meter rendering, interaction, and datalist ticks (#2356)",
       "url": "https://github.com/HelgeSverre/browser/commit/effd38f548a790f2fc1c0b91ad64981d3da32c41"
-    },
-    {
-      "id": "commit:HelgeSverre/browser:79fcbcff334ffa35a114122303fff50a7eb1a3be",
-      "kind": "commit",
-      "repo": "HelgeSverre/browser",
-      "at": "2026-12-26T23:56:04.000+01:00",
-      "title": "Support CSS Fonts 4 font-synthesis-position and font-variant-emoji (#2354)",
-      "url": "https://github.com/HelgeSverre/browser/commit/79fcbcff334ffa35a114122303fff50a7eb1a3be"
     },
     {
       "id": "pr:HelgeSverre/browser:2355",
